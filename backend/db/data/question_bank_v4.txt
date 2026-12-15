@@ -622,3 +622,83 @@ California, New York, Florida | Hawaii, Nevada | Arizona, Colorado, Ohio, Michig
 !Name a US state whose listed English name does not contain the letter T.
 California, New York, Florida, Hawaii | Alaska, Nevada, Arizona, Colorado | Illinois, Pennsylvania, Ohio, Michigan, New Jersey, Georgia | Virginia, Louisiana, Oregon, New Mexico, Oklahoma, Alabama | Mississippi, Wisconsin, Indiana, Maryland, Missouri | Iowa, Kansas, Maine, Nebraska, Arkansas, Idaho, New Hampshire, Delaware, Rhode Island, Wyoming
 
+[Pop Culture & Entertainment]
+Name a movie where the main character is an animal that can talk.
+The Lion King, Toy Story, Shrek | Finding Nemo, Zootopia | Ratatouille, Kung Fu Panda, Babe, Stuart Little | Paddington, Fantastic Mr. Fox, Charlotte's Web | Who Framed Roger Rabbit, Rango, The Secret of NIMH | Watership Down, All Dogs Go to Heaven, Fritz the Cat
+
+Name a famous video game villain.
+Bowser, Ganondorf, Dr. Eggman=Dr. Robotnik | Sephiroth, GLaDOS | Joker, M. Bison, Shao Kahn, Ridley | Albert Wesker, Handsome Jack, Vaas Montenegro | Kefka Palazzo, Liquid Snake, Arthas Menethil | SHODAN, Luca Blight, Lavos
+
+Name a TV show with a one-word title that aired for at least five seasons.
+Friends, Seinfeld, Lost | Supernatural, Dexter | Cheers, Frasier, Arrow, House | Shameless, Vikings, Fargo | Smallville, Psych, Monk | Farscape, Babylon 5, Columbo
+
+Name a musical or stage play that was adapted into a major film.
+Hamilton, Wicked, The Phantom of the Opera | Les Miserables, Grease | Chicago, West Side Story, Cats, Mamma Mia! | Rent, Sweeney Todd, Into the Woods | Little Shop of Horrors, Cabaret, Hairspray | Hedwig and the Angry Inch, Reefer Madness, Newsies
+
+Name a fictional detective or investigator.
+Sherlock Holmes, Batman, Scooby-Doo | Nancy Drew, Hercule Poirot | Inspector Gadget, Columbo, Veronica Mars, Jessica Fletcher | Miss Marple, Sam Spade, Philip Marlowe | Benoit Blanc, Monk, Shawn Spencer | Auguste Dupin, Father Brown, Dirk Gently
+
+[Geography & Landmarks]
+Name an island nation.
+Japan, United Kingdom, Australia | Iceland, Cuba | Madagascar, New Zealand, Ireland, Jamaica | Sri Lanka, Singapore, Fiji | Malta, Bahrain, Seychelles | Tuvalu, Nauru, Palau
+
+Name a famous waterfall.
+Niagara Falls, Victoria Falls, Angel Falls | Iguazu Falls, Yosemite Falls | Multnomah Falls, Gullfoss, Dettifoss, Sutherland Falls | Kaieteur Falls, Plitvice Waterfalls, Rhine Falls | Havasu Falls, Jog Falls, Tugela Falls | Browne Falls, Olo'upena Falls, Ban Gioc Falls
+
+Name a mountain range outside of North America and Asia.
+Andes, Alps, Ural Mountains | Atlas Mountains, Pyrenees | Dolomites, Carpathian Mountains, Scottish Highlands, Southern Alps | Pennines, Drakensberg, Apennines | Caucasus Mountains, Scandinavian Mountains, Grampians | Rwenzori Mountains, Simien Mountains, Transantarctic Mountains
+
+Name a U.S. state that borders only one other U.S. state.
+Maine | Alaska, Hawaii | Florida, California | Washington, New York | Rhode Island, Delaware | Michigan, New Hampshire
+
+Name a strait or narrow body of water separating two landmasses.
+Strait of Gibraltar, Bering Strait, English Channel | Strait of Hormuz, Strait of Malacca | Bosphorus, Dardanelles, Taiwan Strait, Cook Strait | Strait of Magellan, Bass Strait, Bab-el-Mandeb | Torres Strait, Davis Strait, Messina Strait | Sunda Strait, Kattegat, Skagerrak
+
+[Science & Human Body]
+Name a bone in the human body.
+Skull, Femur, Rib | Spine, Clavicle=Collarbone | Patella=Kneecap, Sternum, Tibia, Fibula | Humerus, Radius, Ulna, Pelvis | Scapula, Mandible, Coccyx | Stapes, Hyoid, Scaphoid
+
+Name a type of cloud.
+Cumulus, Cirrus, Stratus | Cumulonimbus, Nimbus | Nimbostratus, Altocumulus, Altostratus, Stratocumulus | Cirrocumulus, Cirrostratus, Mammatus | Lenticular, Noctilucent, Pileus | Kelvin-Helmholtz, Asperitas, Pyrocumulus
+
+Name a constellation visible in the night sky.
+Orion, Ursa Major=Big Dipper, Cassiopeia | Scorpius, Leo | Taurus, Gemini, Andromeda, Pegasus | Cygnus, Lyra, Draco, Centaurus | Perseus, Aquila, Canis Major | Bootes, Ophiuchus, Vela
+
+Name a noble gas or other gas that makes up Earth's atmosphere.
+Oxygen, Nitrogen, Carbon dioxide | Helium, Argon | Neon, Krypton, Xenon, Methane | Ozone, Water vapor, Hydrogen | Radon, Nitrous oxide, Sulfur hexafluoride | Oganesson, Carbon monoxide, Ammonia
+
+Name a venomous snake.
+King cobra, Rattlesnake, Black mamba | Copperhead, Cottonmouth=Water moccasin | Puff adder, Coral snake, Viper, Bushmaster | Taipan, Fer-de-lance, Boomslang | Gaboon viper, Saw-scaled viper, Sea snake | Inland taipan, Russell's viper, Tiger snake
+
+[History & Mythology]
+Name a Greek god or goddess from the Twelve Olympians.
+Zeus, Poseidon, Athena | Apollo, Hades | Hera, Ares, Aphrodite, Hermes | Artemis, Hephaestus, Demeter | Dionysus, Hestia, Persephone | Hebe, Iris, Nike
+
+Name an ancient civilization.
+Ancient Egypt, Roman Empire, Ancient Greece | Maya, Inca | Aztec, Mesopotamia, Babylon, Sumer | Indus Valley Civilization, Persia, Phoenicia | Hittites, Minoans, Mycenaeans | Olmec, Aksum, Nabataeans
+
+Name a famous ship from history or legend.
+Titanic, Mayflower, Noah's Ark | Santa Maria, USS Constitution | HMS Victory, Lusitania, Bismark=Bismarck, Black Pearl | Flying Dutchman, Queen Anne's Revenge, HMS Beagle | Endurance, Mary Rose, Vasa | Argo, Kon-Tiki, Fram
+
+Name a medieval weapon or piece of armor.
+Sword, Bow and arrow, Shield | Crossbow, Spear | Mace, Halberd, Trebuchet, Catapult | Lance, Morning star, Flail, Dagger | Warhammer, Pike, Longbow | Bardiche, Glaive, Misericorde
+
+Name a currency currently in use around the world.
+United States dollar, Euro, Japanese yen | British pound, Canadian dollar | Swiss franc, Indian rupee, Australian dollar, Mexican peso | South Korean won, Brazilian real, Swedish krona | Thai baht, Polish zloty, Israeli shekel | Hungarian forint, Bangladeshi taka, Botswanan pula
+
+[Everyday Things & Wordplay]
+Name a pasta shape.
+Spaghetti, Macaroni, Penne | Fettuccine, Lasagna | Fusilli, Rigatoni, Farfalle=Bowtie pasta, Linguine | Tortellini, Orzo, Tagliatelle | Cavatappi, Bucatini, Pappardelle | Orecchiette, Trofie, Strozzapreti
+
+Name a card game played with a standard 52-card deck.
+Poker, Blackjack, Go Fish | Solitaire, Uno | War, Crazy Eights, Hearts, Spades | Rummy, Bridge, Gin Rummy | Euchre, Cribbage, Old Maid | Canasta, Pinochle, Baccarat
+
+Name a piece of clothing worn on the head or neck.
+Hat, Scarf, Tie | Beanie, Baseball cap | Fedora, Turban, Bandana, Beret | Bow tie, Balaclava, Sombrero | Ascot, Ushanka, Fez | Kufiya, Cravat, Fascinator
+
+Name a natural disaster or severe weather event.
+Earthquake, Hurricane, Tornado | Tsunami, Flood | Wildfire, Blizzard, Volcanic eruption, Drought | Avalanche, Landslide, Hailstorm | Heatwave, Cyclone, Typhoon | Derecho, Lahar, Seiche
+
+Name a compound word that starts with the word "sun" or "moon".
+Sunflower, Sunshine, Moonlight | Sunglasses, Sunscreen | Sunburn, Sunset, Sunrise, Moonwalk | Sunbeam, Moonbeam, Sunroof | Sundial, Moonstone, Sunfish | Sunspot, Moonshine, Moonscape
+
