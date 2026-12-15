@@ -118,3 +118,4 @@ Name an empire from world history.
 Roman Empire, British Empire, Mongol Empire | Ottoman Empire, Persian Empire | Byzantine Empire, Aztec Empire, Inca Empire, Spanish Empire | Russian Empire, Austro-Hungarian Empire, French Empire | Qing Dynasty, Mughal Empire, Mali Empire | Khmer Empire, Srivijaya, Sassanid Empire
 
 Name a famous painting.
+Mona Lisa, The Starry Night, The Last Supper | The Scream, Girl with a Pearl Earring | American Gothic, Guernica, The Persistence of Memory, Sunflowers | The Birth of Venus, Nighthawks, The Great Wave off Kanagawa | Las Meninas, The Kiss, Whistler's Mother | Saturn Devouring His Son, The Garden of Earthly Delights, Christina's World
