@@ -11,8 +11,7 @@ from typing import Any
 
 from aiohttp import ClientError, ClientSession, ClientTimeout
 
-OPENAI_RESPONSES_URL = "https://api.openai.com/v1/responses"
-OPENAI_MODEL = "gpt-6-luna"
+GEMINI_URL = "https://googleapis.com"
 ANSWER_TIERS = {"plankton", "too_clever", "schooler", "rare", "deep_cut", "krillion"}
 TIER_GUIDE = """
 Rank by the chance that an ordinary, broadly educated player would think of the answer quickly. Rarity means
