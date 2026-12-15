@@ -35,7 +35,7 @@ async def ensure_admin(db: aiosqlite.Connection, settings: Settings) -> None:
 async def seed_startup_data(db: aiosqlite.Connection, settings: Settings) -> None:
     if settings.mode == "dev" and not await user_exists(db, "user"):
         await create_user_if_missing(db, "user", hash_password("user"), False)
-    if PACK_V5.exists():
+    if settings.mode != "test" and PACK_V5.exists():
         with sqlite3.connect(settings.db_path) as sync_db:
             _install_new_prompts(sync_db, PACK_V5)
             sync_db.commit()
