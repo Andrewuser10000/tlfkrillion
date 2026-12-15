@@ -18,7 +18,7 @@ GEMINI_API_URL = (
 )
 
 # Use a Gemini model available on your Google AI Studio account.
-GEMINI_MODEL = "gemini-3.8-flash"
+GEMINI_MODEL = "gemini-4-hydrogen"
 
 ANSWER_TIERS = {
     "plankton",
