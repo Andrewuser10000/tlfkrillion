@@ -1,1 +1,120 @@
+[Pop Culture & Movies]
+Name a movie directed by Christopher Nolan.
+Inception, Oppenheimer, The Dark Knight | Interstellar, Dunkirk | Tenet, Memento, The Prestige, Batman Begins | Insomnia, Following, The Dark Knight Rises | Doodlebug, Quay, Tarantella | Larceny, Cinema 16, Next
 
+Name a Pixar movie released before 2015.
+Toy Story, Finding Nemo, Monsters Inc. | The Incredibles, Up | WALL-E, Ratatouille, Cars, Brave | A Bug's Life, Toy Story 2, Toy Story 3, Monsters University | Finding Dory, Inside Out | Coco, Soul, Luca
+
+Name a movie featuring a robot or artificial intelligence as a major character.
+WALL-E, The Terminator, Star Wars | Blade Runner, Ex Machina | The Iron Giant, Transformers, Robocop, Big Hero 6 | Her, Short Circuit, Metropolis, Chappie | Westworld, Bicentennial Man, Alita Battle Angel | Moon, Saturn 3, Silent Running
+
+Name a band or musical artist named after a city, state, or geographic place.
+Boston, Chicago, Kansas | Alabama, Asia | Europe, America, Berlin, Florida Georgia Line | Nazareth, Tijuana Brass, Portishead | Beirut, Phoenix, Adelaide | Calexico, Of Montreal, Sufjan Stevens
+
+Name a superhero whose secret identity is a billionaire.
+Batman, Iron Man | Green Arrow, Professor X | Black Panther, Moon Knight, Blue Beetle, Nighthawk | Ozymandias, Archangel, Mister Terrific | Booster Gold, Steel, Sunspot | Night Thrasher, Rocket Racer, Cardiac
+
+[Television & Animation]
+Name an animated TV show aimed primarily at adults.
+The Simpsons, Family Guy, South Park | Rick and Morty, Futurama | Bob's Burgers, BoJack Horseman, Archer, King of the Hill | American Dad!, Invincible, Arcane | The Venture Bros., Metalocalypse, Smiling Friends | Moral Orel, Primal, Duckman
+
+Name a TV game show that has aired for more than 20 years.
+Jeopardy!, Wheel of Fortune, The Price Is Right | Family Feud, Who Wants to Be a Millionaire | Deal or No Deal, Let's Make a Deal, Survivor, The Amazing Race | Countdown, Mastermind, University Challenge | The Newlywed Game, Password, Match Game | What's My Line?, I've Got a Secret, Blockbusters
+
+Name a fictional town or city from a TV show.
+Springfield, Gotham City, Metropolis | Bikini Bottom, Hawkins | Pawnee, Quahog, South Park, Twin Peaks | Stars Hollow, Sunnydale, Scranton | Westeros, Cabot Cove, Schitt's Creek | Cicely, Night Vale, Royston Vasey
+
+Name a TV show where the main character is a doctor or surgeon.
+Grey's Anatomy, House, Scrubs | The Good Doctor, ER | Doogie Howser M.D., Chicago Med, New Amsterdam, General Hospital | M*A*S*H, Nip/Tuck, Nurse Jackie | Doctor Who, Patch Adams, Quincy M.E. | The Knick, Dr. Quinn Medicine Woman, St. Elsewhere
+
+Name a cartoon character who wears gloves.
+Mickey Mouse, Bugs Bunny, SpongeBob SquarePants | Mario, Sonic the Hedgehog | Goofy, Donald Duck, Tom, Jerry | Popeye, Felix the Cat, Woody Woodpecker | Oswald the Lucky Rabbit, Cuphead, Rayman | Yakko Warner, Wakko Warner, Dot Warner
+
+[Video Games & Board Games]
+Name a playable character from the original Super Smash Bros. on Nintendo 64.
+Mario, Pikachu, Link | Kirby, Donkey Kong | Yoshi, Fox, Samus, Captain Falcon | Ness, Luigi, Jigglypuff | Star Fox, Master Hand | Polygon Team, Giga Bowser, Sandbag
+
+Name a video game series created by Nintendo.
+Super Mario, The Legend of Zelda, Pokemon | Animal Crossing, Mario Kart | Metroid, Kirby, Splatoon, Fire Emblem | Star Fox, Pikmin, F-Zero | EarthBound=Mother, Xenoblade Chronicles, Kid Icarus | Punch-Out!!, WarioWare, Golden Sun
+
+Name a classic arcade game from the 1970s or 1980s.
+Pac-Man, Donkey Kong, Space Invaders | Galaga, Tetris | Frogger, Asteroids, Street Fighter, Centipede | Pong, Dig Dug, Q*bert | Defender, Joust, Tempest | Missile Command, BurgerTime, Robotron 2084
+
+Name a resource or item you can mine in Minecraft.
+Diamond, Iron, Coal | Gold, Emerald | Redstone, Lapis Lazuli, Copper, Obsidian | Quartz, Ancient Debris, Glowstone | Amethyst Shard, Clay, Gravel | Gilded Blackstone, Sculk, End Stone
+
+Name a piece used in a standard game of chess.
+King, Queen, Pawn | Rook=Castle, Knight=Horse | Bishop | White King, Black Queen | Castling Rook, En Passant Pawn | Xiangqi General, Shogi Gold General, Checkers King
+
+[Geography & World]
+Name a country through which the Equator passes.
+Brazil, Ecuador, Kenya | Colombia, Indonesia | Uganda, Democratic Republic of the Congo, Somalia, Maldives | Gabon, Republic of the Congo, Sao Tome and Principe | Kiribati, Baker Island, Howland Island | Jarvis Island, Pontianak, Quito
+
+Name a major river that flows into the Mediterranean Sea.
+Nile, Tiber, Rhone | Ebro, Po | Jordan River, Arno, Orontes, Seyhan | Guadalhorce, Segura, Jucar | Moulouya, Medjerda, Neretva | Evros, Struma, Vardar
+
+Name a U.S. state that shares a border with Canada.
+New York, Michigan, Washington | Maine, Minnesota | Montana, North Dakota, Alaska, Vermont | New Hampshire, Idaho, Ohio, Pennsylvania | Indiana, Illinois, Wisconsin | Erie County, Aroostook County, Point Roberts
+
+Name a famous bridge.
+Golden Gate Bridge, Brooklyn Bridge, Tower Bridge | London Bridge, Sydney Harbour Bridge | Millau Viaduct, Mackinac Bridge, Chesapeake Bay Bridge, George Washington Bridge | Rialto Bridge, Ponte Vecchio, Akashi Kaikyo Bridge | Forth Bridge, Charles Bridge, Clifton Suspension Bridge | Seven Mile Bridge, Øresund Bridge, Confederation Bridge
+
+Name a country that has won the FIFA World Cup.
+Brazil, Argentina, France | Germany, Italy | Spain, England, Uruguay | West Germany, Netherlands | Croatia, Portugal, Belgium | Hungary, Czechoslovakia, Sweden
+
+[Science & Space]
+Name a spacecraft or rover that has explored Mars.
+Curiosity, Perseverance, Opportunity | Spirit, Viking 1 | Pathfinder, Sojourner, InSight, Ingenuity | Mariner 4, Mars Reconnaissance Orbiter, Phoenix | Schiaparelli, Beagle 2, Zhurong | Mars 3, Mangalyaan, ExoMars
+
+Name a human organ.
+Heart, Brain, Lungs | Liver, Stomach | Kidneys, Skin, Pancreas, Small intestine | Spleen, Gallbladder, Bladder | Appendix, Esophagus, Thyroid | Pineal gland, Thymus, Pituitary gland
+
+Name a unit of measurement for distance or length.
+Meter, Mile, Kilometer | Inch, Foot | Yard, Centimeter, Millimeter, Light-year | Astronomical unit, Parsec, Nautical mile | Furlong, League, Fathom | Angstrom, Cubit, Smoot
+
+Name a type of renewable energy.
+Solar power, Wind power, Hydroelectric power | Geothermal energy, Biomass | Tidal power, Wave power, Biofuel, Nuclear fusion | Concentrated solar power, Run-of-the-river hydroelectricity | Osmotic power, Ocean thermal energy | Piezoelectric energy, Airborne wind energy, Heliostat power
+
+Name a dinosaur.
+Tyrannosaurus rex, Triceratops, Velociraptor | Stegosaurus, Brachiosaurus | Pterodactyl, Brontosaurus, Ankylosaurus, Spinosaurus | Diplodocus, Allosaurus, Parasaurolophus | Iguanodon, Deinonychus, Pachycephalosaurus | Therizinosaurus, Carnotaurus, Compsognathus
+
+[Animals & Nature]
+Name a big cat (member of the genus Panthera or closely related).
+Lion, Tiger, Cheetah | Leopard, Jaguar | Snow leopard, Cougar=Mountain lion, Lynx, Bobcat | Clouded leopard, Ocelot, Serval | Caracal, Margay, Pallas's cat | Jaguarundi, Kodkod, Sunda clouded leopard
+
+Name an animal that hibernates or enters torpor in winter.
+Bear, Squirrel, Bat | Hedgehog, Groundhog | Chipmunk, Skunk, Frog, Turtle | Dormouse, Marmot, Raccoon | Poorwill, Fat-tailed dwarf lemur, Box turtle | Gila monster, Wood frog, Arctic ground squirrel
+
+Name a tree that produces acorns, pinecones, or edible nuts.
+Oak tree, Pine tree, Walnut tree | Chestnut tree, Pecan tree | Hazelnut tree, Almond tree, Spruce, Fir | Cedar, Beech tree, Hickory | Macadamia tree, Cashew tree, Pistachio tree | Monkey puzzle tree, Ginkgo, Brazil nut tree
+
+Name a marine mammal.
+Dolphin, Whale, Seal | Sea lion, Walrus | Manatee, Otter, Orca=Killer whale, Narwhal | Beluga whale, Porpoise, Dugong | Polar bear, Elephant seal, Leopard seal | Vaquita, Hooded seal, Ribbon seal
+
+Name a flower commonly given as a gift.
+Rose, Tulip, Sunflower | Lily, Daisy | Orchid, Carnation, Peony, Hydrangea | Chrysanthemum, Daffodil, Iris | Gardenia, Hibiscus, Gerbera | Ranunculus, Freesia, Protea
+
+[Food & Cuisine]
+Name a type of cheese.
+Cheddar, Mozzarella, Parmesan | Swiss cheese, Brie | Gouda, Feta, Blue cheese, Provolone | Camembert, Ricotta, Monterey Jack | Gruyere, Gorgonzola, Manchego | Roquefort, Halloumi, Limburger
+
+Name a spice or herb commonly used in cooking.
+Salt, Black pepper, Cinnamon | Basil, Oregano | Garlic powder, Paprika, Cumin, Thyme | Rosemary, Ginger, Turmeric | Nutmeg, Saffron, Cloves | Cardamom, Fenugreek, Sumac
+
+Name a breakfast food.
+Eggs, Pancakes, Bacon | Waffles, Cereal | Oatmeal, French toast, Toast, Bagel | Croissant, Hash browns, Sausage | Omelet, Crepes, Muffin | Shakshuka, Congee, Kedgeree
+
+Name a citrus fruit.
+Orange, Lemon, Lime | Grapefruit, Tangerine | Clementine, Mandarin, Kumquat, Pomelo | Yuzu, Blood orange, Bergamot | Calamansi, Citron, Key lime | Finger lime, Sudachi, Ugli fruit
+
+Name a condiment or sauce.
+Ketchup, Mustard, Mayonnaise | Ranch dressing, BBQ sauce | Hot sauce, Soy sauce, Salsa, Tartar sauce | Relish, Aioli, Pesto | Sriracha, Worcestershire sauce, Hollandaise | Tahini, Chimichurri, Harissa
+
+[History & Famous People]
+Name a scientist who won a Nobel Prize.
+Albert Einstein, Marie Curie, Richard Feynman | Niels Bohr, Alexander Fleming | Max Planck, Werner Heisenberg, Enrico Fermi, Linus Pauling | James Watson, Francis Crick, Pierre Curie | Guglielmo Marconi, Ivan Pavlov, Erwin Schrodinger | Lise Meitner, Subrahmanyan Chandrasekhar, Hideki Yukawa
+
+Name an empire from world history.
+Roman Empire, British Empire, Mongol Empire | Ottoman Empire, Persian Empire | Byzantine Empire, Aztec Empire, Inca Empire, Spanish Empire | Russian Empire, Austro-Hungarian Empire, French Empire | Qing Dynasty, Mughal Empire, Mali Empire | Khmer Empire, Srivijaya, Sassanid Empire
+
+Name a famous painting.
