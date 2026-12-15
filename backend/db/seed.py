@@ -19,7 +19,11 @@ PACK_V5 = PACK_V1.with_name("question_bank_v5.txt")
 
 
 async def ensure_admin(db: aiosqlite.Connection, settings: Settings) -> None:
-    """Make sure user "admin" exists, is an admin, and uses ADMIN_PASSWORD."""
+    """Make sure user "admin" exists, is an admin, and uses ADMIN_PASSWORD.
+
+    Changing ADMIN_PASSWORD and restarting the backend resets the admin password.
+    Backend unit tests (mode "test") create their own users instead.
+    """
     if settings.mode == "test":
         return
     row = await get_user_by_username(db, ADMIN_USERNAME)
@@ -35,7 +39,9 @@ async def ensure_admin(db: aiosqlite.Connection, settings: Settings) -> None:
 async def seed_startup_data(db: aiosqlite.Connection, settings: Settings) -> None:
     if settings.mode == "dev" and not await user_exists(db, "user"):
         await create_user_if_missing(db, "user", hash_password("user"), False)
+    print("PACK_V5 check:", PACK_V5, PACK_V5.exists(), flush=True)
     if settings.mode != "test" and PACK_V5.exists():
         with sqlite3.connect(settings.db_path) as sync_db:
             _install_new_prompts(sync_db, PACK_V5)
             sync_db.commit()
+        print("PACK_V5 installed!", flush=True)
