@@ -13,12 +13,8 @@ from typing import Any
 
 from aiohttp import ClientError, ClientSession, ClientTimeout
 
-GEMINI_API_URL = (
-    "https://generativelanguage.googleapis.com/v1beta/models/"
-)
-
-# Use a Gemini model available on your Google AI Studio account.
-GEMINI_MODEL = "gemini-4-hydrogen"
+GROQ_API_URL = "https://api.groq.com/openai/v1/chat/completions"
+GROQ_MODEL = "openai/gpt-oss-120b"
 
 ANSWER_TIERS = {
     "plankton",
