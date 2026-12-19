@@ -20,7 +20,7 @@ Name a person who walked on the Moon.
 Neil Armstrong=Armstrong, Buzz Aldrin=Aldrin | | Alan Shepard=Shepard, Pete Conrad=Charles Conrad, Gene Cernan=Eugene Cernan | Alan Bean, Edgar Mitchell, David Scott, John Young, Harrison Schmitt | Charles Duke=Charlie Duke, James Irwin=Jim Irwin |
 
 [Geography]
-!Name a country that borders Germany.
+Name a country that borders Germany.
 France, Poland, Austria | | Netherlands=The Netherlands=Holland, Switzerland, Belgium, Czechia=Czech Republic, Denmark | Luxembourg | |
 
 Name a country with a coastline on the Mediterranean Sea.
@@ -29,7 +29,7 @@ Italy, Spain, Greece, France | United Kingdom=UK=Britain | Turkey=Türkiye, Croa
 Name a country crossed by the equator, including through its territorial waters.
 Ecuador, Brazil, Kenya | | Indonesia, Colombia, Uganda, Democratic Republic of the Congo=DR Congo=DRC=Congo-Kinshasa | Somalia, Gabon, Republic of the Congo=Congo-Brazzaville, São Tomé and Príncipe=Sao Tome and Principe | Maldives, Kiribati |
 
-!Name a country that shares a land border with China.
+Name a country that shares a land border with China.
 India, Russia, Mongolia, North Korea=DPRK | | Nepal, Pakistan, Vietnam, Myanmar=Burma, Kazakhstan | Bhutan, Laos, Afghanistan | Kyrgyzstan, Tajikistan |
 
 Name a landlocked country in Africa.
@@ -92,14 +92,8 @@ Name a piece of music by Beethoven.
 Für Elise=Fur Elise, Moonlight Sonata, Fifth Symphony=Symphony No. 5=Beethoven's Fifth, Ode to Joy, Ninth Symphony=Symphony No. 9 | | Eroica=Third Symphony=Symphony No. 3, Pastoral Symphony=Sixth Symphony=Symphony No. 6, Seventh Symphony=Symphony No. 7, Pathétique Sonata, Fidelio, Emperor Concerto=Piano Concerto No. 5 | Egmont=Egmont Overture, Kreutzer Sonata, Appassionata, Waldstein Sonata, Violin Concerto, Diabelli Variations, Missa solemnis | Große Fuge, Hammerklavier Sonata, Coriolan Overture, Triple Concerto, Choral Fantasy | Wellington's Victory, Rage Over a Lost Penny, The Ruins of Athens, The Creatures of Prometheus
 
 [Science]
-!Name a chemical element.
+Name a chemical element.
 Hydrogen=H, Helium=He, Oxygen=O, Carbon=C, Nitrogen=N, Iron=Fe, Gold=Au, Silver=Ag, Copper=Cu, Sodium=Na, Chlorine=Cl, Calcium=Ca, Potassium=K, Mercury=Hg, Lead=Pb, Uranium=U |  | Lithium=Li, Boron=B, Beryllium=Be, Neon=Ne, Magnesium=Mg, Aluminium=Aluminum=Al, Silicon=Si, Phosphorus=P, Sulfur=Sulphur=S, Fluorine=F, Argon=Ar, Titanium=Ti, Zinc=Zn, Nickel=Ni, Tin=Sn, Platinum=Pt, Tungsten=Wolfram=W, Iodine=I, Bromine=Br | Scandium=Sc, Vanadium=V, Chromium=Cr, Manganese=Mn, Cobalt=Co, Gallium=Ga, Germanium=Ge, Arsenic=As, Selenium=Se, Krypton=Kr, Rubidium=Rb, Strontium=Sr, Yttrium=Y, Zirconium=Zr, Niobium=Nb, Molybdenum=Mo, Palladium=Pd, Cadmium=Cd, Indium=In, Antimony=Sb, Xenon=Xe, Caesium=Cesium=Cs, Barium=Ba, Cerium=Ce, Neodymium=Nd, Bismuth=Bi, Radon=Rn, Radium=Ra, Plutonium=Pu, Americium=Am | Technetium=Tc, Ruthenium=Ru, Rhodium=Rh, Tellurium=Te, Lanthanum=La, Praseodymium=Pr, Samarium=Sm, Europium=Eu, Gadolinium=Gd, Terbium=Tb, Dysprosium=Dy, Holmium=Ho, Erbium=Er, Ytterbium=Yb, Lutetium=Lu, Hafnium=Hf, Tantalum=Ta, Rhenium=Re, Osmium=Os, Iridium=Ir, Thallium=Tl, Polonium=Po, Astatine=At, Francium=Fr, Actinium=Ac, Thorium=Th, Protactinium=Pa, Neptunium=Np, Curium=Cm, Californium=Cf, Einsteinium=Es, Fermium=Fm, Lawrencium=Lawrentium=Lr | Promethium=Pm, Thulium=Tm, Berkelium=Bk, Mendelevium=Md, Nobelium=No, Rutherfordium=Rf, Dubnium=Db, Seaborgium=Sg, Bohrium=Bh, Hassium=Hs, Meitnerium=Mt, Darmstadtium=Ds, Roentgenium=Rg, Copernicium=Cn, Nihonium=Nh, Flerovium=Fl, Moscovium=Mc, Livermorium=Lv, Tennessine=Ts, Oganesson=Og
-
-Name a human bone.
-Skull=Cranium, Femur=Thigh bone, Tibia, Rib, Humerus, Jaw=Mandible | Patella=Kneecap, Vertebra=Vertebrae | Fibula, Radius, Ulna, Clavicle=Collarbone, Scapula=Shoulder blade, Sternum=Breastbone, Coccyx=Tailbone, Sacrum, Metatarsal, Phalanx=Phalanges | Talus, Calcaneus=Heel bone, Ilium, Ischium, Pubis, Maxilla, Stapes, Incus, Malleus, Metacarpal, Hyoid | Scaphoid, Lunate, Triquetrum, Hamate, Pisiform, Trapezium, Trapezoid, Capitate, Navicular, Cuboid, Sphenoid, Ethmoid, Vomer | Lacrimal bone, Inferior nasal concha, Medial cuneiform, Intermediate cuneiform, Lateral cuneiform
-
-Name a gas found naturally in Earth's atmosphere.
-Oxygen=O2, Nitrogen=N2, Carbon dioxide=CO2 | Water vapor=Water vapour=H2O | Argon=Ar, Ozone=O3, Methane=CH4, Helium=He, Hydrogen=H2, Neon=Ne | Krypton=Kr, Xenon=Xe, Nitrous oxide=N2O, Carbon monoxide=CO, Sulfur dioxide=Sulphur dioxide=SO2 | Radon=Rn, Hydrogen sulfide=Hydrogen sulphide=H2S | Carbonyl sulfide=COS
 
 Name a mineral commonly used as a gemstone.
 Diamond, Ruby=Red corundum, Sapphire=Corundum, Emerald=Green beryl, Quartz | Amethyst, Citrine, Rose quartz | Garnet, Topaz, Tourmaline, Aquamarine=Beryl, Peridot=Olivine, Opal, Turquoise, Spinel, Jadeite, Nephrite | Tanzanite=Zoisite, Alexandrite=Chrysoberyl, Moonstone, Labradorite, Zircon, Morganite, Iolite=Cordierite | Andalusite, Kyanite, Sphene=Titanite, Kunzite=Spodumene, Sillimanite, Rhodochrosite | Benitoite, Grandidierite, Taaffeite, Jeremejevite, Painite
@@ -114,7 +108,7 @@ Visible light=Light, Radio waves=Radio, X-rays=X ray=XRays, Ultraviolet=UV | Las
 Name a Shakespeare play.
 Hamlet, Macbeth, Romeo and Juliet=Romeo & Juliet, Othello, A Midsummer Night's Dream=Midsummer Night's Dream, King Lear | | The Tempest=Tempest, Julius Caesar, Twelfth Night, Much Ado About Nothing, The Taming of the Shrew=Taming of the Shrew, The Merchant of Venice=Merchant of Venice, Richard III, Henry V, Antony and Cleopatra=Anthony and Cleopatra | As You Like It, The Winter's Tale=Winter's Tale, The Comedy of Errors=Comedy of Errors, The Merry Wives of Windsor=Merry Wives of Windsor, Richard II, Henry IV Part 1=1 Henry IV, Henry IV Part 2=2 Henry IV, Titus Andronicus, Measure for Measure | Coriolanus, Cymbeline, Pericles=Pericles Prince of Tyre, King John, Henry VIII, Henry VI Part 1=1 Henry VI, Henry VI Part 2=2 Henry VI, Henry VI Part 3=3 Henry VI, All's Well That Ends Well, Love's Labour's Lost=Love's Labor's Lost, Troilus and Cressida | The Two Gentlemen of Verona=Two Gentlemen of Verona, The Two Noble Kinsmen=Two Noble Kinsmen, Timon of Athens, Cardenio
 
-!Name a letter of the Greek alphabet.
+Name a letter of the Greek alphabet.
 Alpha=Α, Beta=Β, Gamma=Γ, Delta=Δ, Omega=Ω, Pi=Π | | Epsilon=Ε, Zeta=Ζ, Theta=Θ, Lambda=Λ, Mu=Μ, Sigma=Σ, Phi=Φ, Psi=Ψ | Eta=Η, Iota=Ι, Kappa=Κ, Nu=Ν, Xi=Ξ, Omicron=Ο, Rho=Ρ, Tau=Τ, Upsilon=Υ, Chi=Χ | |
 
 Name a language written primarily in Cyrillic today.
@@ -130,9 +124,6 @@ Name a figure of speech.
 Metaphor, Simile, Hyperbole, Personification | Oxymoron, Onomatopoeia | Alliteration, Irony, Euphemism, Understatement, Pun, Paradox, Rhetorical question | Metonymy, Synecdoche, Anaphora, Apostrophe, Antithesis, Chiasmus, Litotes | Zeugma, Hendiadys, Aposiopesis, Epistrophe, Asyndeton, Polysyndeton | Antanaclasis, Anadiplosis, Antimetabole, Hypophora
 
 [Sports]
-!Name a country whose men's team won the FIFA World Cup through 2022.
-Brazil, Argentina, Germany=West Germany, France | | Spain, England, Italy | Uruguay | |
-
 Name a city that hosted the Summer Olympics before 2025.
 Paris, London, Tokyo, Beijing, Los Angeles=LA, Athens | Stockholm | Melbourne, Atlanta, Sydney, Rio de Janeiro=Rio, Barcelona, Seoul, Rome, Berlin, Mexico City, Moscow, Munich | Montreal, Helsinki, Amsterdam, Antwerp, St Louis=Saint Louis | |
 
@@ -165,7 +156,7 @@ Great Pyramid of Giza=Pyramid of Giza=Great Pyramid, Hanging Gardens of Babylon=
 Name a ruler of ancient Egypt.
 Tutankhamun=King Tut=Tutankhamen, Cleopatra VII=Cleopatra, Ramesses II=Ramses II=Rameses II, Hatshepsut | Alexander the Great=Alexander III of Macedon | Akhenaten=Amenhotep IV, Thutmose III=Thutmosis III, Khufu=Cheops, Khafre=Chephren, Djoser=Zoser, Seti I, Amenhotep III, Ptolemy I=Ptolemy I Soter | Sneferu=Snofru, Menkaure=Mykerinos, Narmer=Menes, Ramesses III=Ramses III, Ahmose I, Pepi II, Psamtik I, Shoshenq I | Sobekneferu, Horemheb, Smenkhkare, Mentuhotep II, Senusret III | Intef II, Neferirkare Kakai, Unas, Nectanebo II
 
-!Name one of the thirteen original American colonies.
+Name one of the thirteen original American colonies.
 Virginia, Massachusetts, New York, Pennsylvania | | Connecticut, Rhode Island, New Jersey, Maryland, North Carolina, South Carolina, Georgia | New Hampshire, Delaware | |
 
 Name a European dynasty or royal house.
