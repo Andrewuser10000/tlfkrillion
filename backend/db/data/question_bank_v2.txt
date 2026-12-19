@@ -35,15 +35,15 @@ Name a lake that lies at least partly in Canada.
 Lake Superior=Superior, Lake Ontario=Ontario, Lake Erie=Erie, Lake Huron=Huron | Great Slave Lake, Great Bear Lake | Lake Winnipeg, Lake Winnipegosis, Lake Manitoba, Lake of the Woods, Lake Athabasca, Lake Nipigon | Lake Simcoe, Lake Nipissing, Lake Champlain, Lake Memphremagog, Lake Okanagan=Okanagan Lake | Lake Mistassini, Wollaston Lake, Nonacho Lake, Reindeer Lake, Lake Amadjuak | Nettilling Lake, Lac la Martre, Dubawnt Lake, Kasba Lake
 
 > Name a country that shares a land border with China.
-!Name a country in Asia with a coastline on the Indian Ocean or one of its connected seas or gulfs, including the Red Sea.
+Name a country in Asia with a coastline on the Indian Ocean or one of its connected seas or gulfs, including the Red Sea.
 India, Pakistan, Thailand, Indonesia | Israel, Jordan | Bangladesh, Sri Lanka, Maldives, Myanmar=Burma, Malaysia, Singapore, Saudi Arabia, Iran, Iraq, United Arab Emirates=UAE, Oman, Yemen | Bahrain, Qatar, Kuwait, Timor-Leste=East Timor | |
 
 > Name a country on the mainland of South America.
-!Name an independent country in Latin America.
+Name an independent country in Latin America.
 Mexico, Brazil, Argentina, Chile, Peru | Haiti | Colombia, Venezuela, Ecuador, Bolivia, Uruguay, Paraguay, Cuba, Dominican Republic=DR, Costa Rica, Panama | Nicaragua, Guatemala, Honduras, El Salvador | |
 
 > Name a country through which the Danube flows or forms a border.
-!Name an independent country in Asia.
+Name an independent country in Asia.
 China, Japan, India, South Korea=Republic of Korea, Indonesia, Thailand | Cyprus, Turkey=Türkiye, Russia | Malaysia, Singapore, Vietnam, Philippines=The Philippines, Pakistan, Nepal, Bangladesh, Sri Lanka, Afghanistan, Iran, Iraq, Israel, Saudi Arabia, United Arab Emirates=UAE, Qatar, Jordan, Lebanon, Syria, North Korea=DPRK, Mongolia | Cambodia, Laos, Myanmar=Burma, Bhutan, Maldives, Kuwait, Bahrain, Oman, Yemen, Kazakhstan, Uzbekistan, Armenia, Georgia, Azerbaijan | Brunei, Timor-Leste=East Timor, Kyrgyzstan, Tajikistan, Turkmenistan, Palestine=State of Palestine |
 
 > Name a province or territory of Canada.
@@ -54,7 +54,7 @@ New York, Ohio, New Jersey, Ontario, Maine | Nunavut, Northwest Territories=NWT 
 Name a country whose official currency has the word dollar in its name.
 United States=USA=US, Canada, Australia, New Zealand | Ecuador, El Salvador, Panama | Singapore, Jamaica, Bahamas=The Bahamas, Barbados, Fiji, Namibia, Belize, Trinidad and Tobago=Trinidad & Tobago, Guyana, Liberia | Suriname, Brunei, Antigua and Barbuda=Antigua & Barbuda, Dominica, Grenada, Saint Kitts and Nevis=St Kitts and Nevis, Saint Lucia=St Lucia, Saint Vincent and the Grenadines=St Vincent and the Grenadines | East Timor=Timor-Leste, Palau, Marshall Islands, Federated States of Micronesia=Micronesia, Nauru, Tuvalu, Kiribati |
 
-!Name an independent country in Africa.
+Name an independent country in Africa.
 Egypt, South Africa, Kenya, Nigeria, Morocco, Ethiopia, Ghana | | Algeria, Tunisia, Libya, Sudan, Somalia, Senegal, Cameroon, Tanzania, Uganda, Rwanda, Zimbabwe, Zambia, Madagascar, Mozambique, Mali, Chad | Benin, Togo, Burundi, Burkina Faso, Namibia, Botswana, Angola, Niger, Liberia, Sierra Leone, Eritrea, Djibouti, South Sudan, Central African Republic=CAR, Democratic Republic of the Congo=DR Congo=DRC, Republic of the Congo=Congo-Brazzaville, Côte d'Ivoire=Ivory Coast | Mauritania, Guinea, Guinea-Bissau, Gambia=The Gambia, Gabon, Malawi, Lesotho, Eswatini=Swaziland, Seychelles, Mauritius, Equatorial Guinea, Cape Verde=Cabo Verde | São Tomé and Príncipe, Comoros
 
 Name a country with no coastline on an ocean or connected sea.
@@ -85,7 +85,7 @@ Name a moon of Uranus or Neptune.
 Triton, Titania, Oberon | | Miranda, Ariel, Umbriel, Nereid | Proteus, Puck, Portia, Juliet, Cordelia, Ophelia, Larissa, Galatea, Naiad, Thalassa, Despina | Bianca, Desdemona, Cressida, Rosalind, Belinda, Caliban, Sycorax, Halimede, Sao, Laomedeia, Psamathe, Neso | Hippocamp, Cupid, Mab, Perdita, Stephano, Prospero, Setebos, Trinculo, Francisco, Margaret, Ferdinand
 
 > Name a person who walked on the Moon.
-!Name a person who flew to or around the Moon on an Apollo mission.
+Name a person who flew to or around the Moon on an Apollo mission.
 Neil Armstrong=Armstrong, Buzz Aldrin=Aldrin, Jim Lovell=James Lovell=Lovell | Michael Collins=Collins | Alan Shepard=Shepard, Frank Borman, William Anders=Bill Anders, Pete Conrad=Charles Conrad, John Young, Gene Cernan=Eugene Cernan, Jack Swigert, Fred Haise | Alan Bean, Edgar Mitchell, David Scott, Harrison Schmitt, Ken Mattingly=Thomas Mattingly, Stuart Roosa | Charles Duke=Charlie Duke, James Irwin=Jim Irwin, Ronald Evans=Ron Evans, Alfred Worden=Al Worden, Richard Gordon=Dick Gordon, Thomas Stafford=Tom Stafford |
 
 > Name one of NASA's Space Shuttle orbiters.
