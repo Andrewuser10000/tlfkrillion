@@ -8,10 +8,7 @@ Tomato soup, Chicken noodle soup, French onion soup | Minestrone, Miso soup | Pu
 Name a frozen dessert.
 Ice cream, Popsicle, Sorbet | Gelato, Frozen yogurt | Granita, Kulfi, Mochi ice cream, Ice cream sandwich | Semifreddo, Bingsu, Halo-halo | Spaghettieis, Dondurma, Ais kacang | Faludeh, Es doger, Piragua
 
-Name a food commonly made from fermented soybeans.
-Soy sauce, Miso, Tempeh | Natto, Tamari | Doenjang, Gochujang, Douchi, Doubanjiang | Cheonggukjang, Chunjang, Sufu | Kinema, Thua nao, Hawaijar | Axone=Akhuni, Bekang, Tungrymbai
-
-Name a dumpling or a dish consisting mainly of dumplings.
+Name a dumpling dish.
 Potstickers, Wontons, Ravioli | Gyoza, Pierogi | Momo, Mandu, Khinkali, Gnocchi | Pelmeni, Manti, Shumai | Kreplach, Cepelinai, Buuz | Chuchvara, Shish barak, Dushbara
 
 Name a nut or seed commonly used to make an edible oil.
@@ -23,20 +20,8 @@ Lemonade, Iced tea, Orange juice | Milkshake, Iced coffee | Root beer, Ginger al
 Name a traditional Italian food that is neither pasta nor pizza.
 Risotto, Gelato, Tiramisu | Focaccia, Minestrone | Arancini, Polenta, Osso buco, Panna cotta | Saltimbocca, Panzanella, Ribollita | Frico, Bagna càuda, Panelle | Fainà, Ciauscolo, Pani câ meusa
 
-Name a Mexican dish or street food.
-Taco, Quesadilla, Burrito | Enchilada, Tamal=Tamale | Pozole, Tortas, Chilaquiles, Guacamole | Mole poblano, Cochinita pibil, Elote | Tlacoyo, Pambazo, Tlayuda | Zacahuil, Tikin xic, Cahuamanta
-
-Name a Japanese dish other than sushi.
-Ramen, Tempura, Udon | Teriyaki chicken, Yakitori | Tonkatsu, Soba, Okonomiyaki, Takoyaki | Oyakodon, Chawanmushi, Katsu curry | Zōsui, Chikuzenni, Noppe | Hōtō, Keihan, Jibuni
-
-Name a dish often served as a dip.
-Hummus, Guacamole, Salsa | Ranch dip, Cheese dip | Tzatziki, Baba ganoush, Spinach artichoke dip, Queso fundido | Muhammara, Taramosalata, Skordalia | Fava santorinis, Haydari, Shatta | Ktipiti, Zaalouk, Matbucha
-
 Name a variety of cultivated citrus fruit.
 Orange, Lemon, Lime | Grapefruit, Tangerine | Clementine, Mandarin orange, Pomelo, Kumquat | Yuzu, Bergamot orange, Blood orange | Etrog, Calamansi, Sudachi | Hyuganatsu, Kabosu, Hassaku
-
-Name a spice or aromatic seasoning made from a root or rhizome.
-Ginger, Turmeric, Horseradish | Wasabi, Galangal | Garlic, Onion, Ginseng, Licorice root | Fingerroot, Zedoary, Sassafras root | Lovage root, Angelica root, Orris root | Spikenard root, Krachai dam, Mountain celery root
 
 Name a fresh or dried herb used to season savoury food.
 Basil, Parsley, Oregano | Thyme, Rosemary | Dill, Cilantro=Coriander leaf, Mint, Sage | Tarragon, Marjoram, Chervil | Lovage, Summer savory, Epazote | Huacatay, Papalo, Culantro
@@ -47,10 +32,6 @@ Croissant, Éclair, Macaron | Mille-feuille, Madeleine | Pain au chocolat, Profi
 Name a dish made primarily with potatoes.
 French fries, Mashed potatoes, Baked potato | Hash browns, Potato salad | Roast potatoes, Potato soup, Potato pancakes, Potato chips | Gratin dauphinois, Rösti, Patatas bravas | Aloo tikki, Papas arrugadas, Boxty | Himmel und Erde, Truffade, Skordalia
 
-Name a sweet preserve or spread made from fruit.
-Strawberry jam, Orange marmalade, Grape jelly | Raspberry jam, Apple butter | Apricot jam, Plum jam, Fig jam, Blackberry jam | Quince paste=Membrillo, Lemon curd, Cranberry jelly | Rose hip jam, Lingonberry jam, Cloudberry jam | Cornelian cherry jam, Muscadine jelly, Jabuticaba jelly
-
-
 [Animals]
 Name a species of bear or a named subspecies of one.
 Polar bear, Giant panda, Brown bear | American black bear, Grizzly bear | Asiatic black bear, Sun bear, Sloth bear, Spectacled bear | Kodiak bear, Himalayan brown bear, Syrian brown bear | Kermode bear, Tibetan blue bear, Gobi bear | Marsican brown bear, Cinnamon bear, Glacier bear
@@ -58,26 +39,11 @@ Polar bear, Giant panda, Brown bear | American black bear, Grizzly bear | Asiati
 Name a species of owl.
 Barn owl, Snowy owl, Great horned owl | Tawny owl, Burrowing owl | Eurasian eagle-owl, Little owl, Long-eared owl, Short-eared owl | Barred owl, Spotted owl, Elf owl | Northern hawk-owl, Boreal owl, Spectacled owl | Blakiston's fish owl, Forest owlet, Pernambuco pygmy owl
 
-Name a species of bat.
-Common vampire bat, Little brown bat, Large flying fox | Big brown bat, Common pipistrelle | Mexican free-tailed bat, Bumblebee bat=Kitti's hog-nosed bat, Egyptian fruit bat, Grey-headed flying fox | Greater horseshoe bat, Hoary bat, Pallid bat | Honduran white bat, Fishing bat=Greater bulldog bat, Ghost bat | Chapin's free-tailed bat, New Zealand lesser short-tailed bat, Wrinkle-faced bat
-
 Name a species of whale or dolphin.
 Blue whale, Humpback whale, Orca=Killer whale | Beluga, Narwhal | Sperm whale, Bottlenose dolphin=Common bottlenose dolphin, Gray whale, Fin whale | Minke whale=Common minke whale, Bowhead whale, Risso's dolphin | Irrawaddy dolphin, Commerson's dolphin, Pacific white-sided dolphin | Sowerby's beaked whale, Pygmy right whale, Fraser's dolphin
 
-Name a living species of fox.
-Red fox, Arctic fox, Fennec fox | Gray fox, Kit fox | Swift fox, Corsac fox, Cape fox, Bat-eared fox | Tibetan fox, Bengal fox, Blanford's fox | Pale fox, Rüppell's fox, Island fox | Sechuran fox, Darwin's fox, Hoary fox
-
 Name a species of wild cat.
 Lion, Tiger, Leopard | Jaguar, Cheetah | Snow leopard, Cougar=Puma=Mountain lion, Ocelot, Eurasian lynx | Serval, Caracal, Bobcat | Pallas's cat, Fishing cat, Sand cat | Bay cat, Flat-headed cat, Andean mountain cat
-
-Name a living member of the weasel family.
-Badger=European badger, Otter=Eurasian otter, Ferret | Wolverine, Honey badger | Stoat=Ermine, Least weasel, American mink, Pine marten | Sea otter, Fisher, Sable | Tayra, Marbled polecat, African striped weasel | Patagonian weasel, Nilgiri marten, Indonesian mountain weasel
-
-Name a living species of seal or sea lion.
-Harbor seal, California sea lion, Leopard seal | Harp seal, Northern elephant seal | Grey seal, Ringed seal, Weddell seal, Southern elephant seal | Bearded seal, Hooded seal, Steller sea lion | Ross seal, Ribbon seal, Baikal seal | Caspian seal, Juan Fernández fur seal, Mediterranean monk seal
-
-Name a species of parrot.
-African grey parrot, Budgerigar=Budgie, Cockatiel | Scarlet macaw, Blue-and-yellow macaw | Sulphur-crested cockatoo, Kakapo, Kea, Rainbow lorikeet | Monk parakeet, Hyacinth macaw, Eclectus parrot | Red-crowned parakeet, Vasa parrot=Greater vasa parrot, Palm cockatoo | Orange-bellied parrot, Pesquet's parrot, Night parrot
 
 Name a species or recognized group of butterfly.
 Monarch, Painted lady, Cabbage white=Small white | Red admiral, Common blue | Peacock butterfly, Mourning cloak, Orange-tip, Old world swallowtail | Purple emperor, Glasswing butterfly, Malachite | Apollo butterfly, Zebra longwing, Brimstone | Bhutan glory, Kaiser-i-Hind, Queen Alexandra's birdwing
@@ -85,72 +51,15 @@ Monarch, Painted lady, Cabbage white=Small white | Red admiral, Common blue | Pe
 Name a kind of beetle.
 Ladybird=Ladybug, Stag beetle, Dung beetle | Firefly, Weevil | Rhinoceros beetle, Ground beetle, Tiger beetle, Colorado potato beetle | Jewel beetle, Carrion beetle, Click beetle | Whirligig beetle, Rove beetle, Bombardier beetle | Giraffe weevil, Violin beetle, Titan beetle
 
-Name a living species of ratite or tinamou.
-Common ostrich, Emu, Southern cassowary | Greater rhea, North Island brown kiwi | Lesser rhea, Dwarf cassowary, Northern cassowary, Great spotted kiwi | Little spotted kiwi, Southern brown kiwi, Great tinamou | Elegant crested tinamou, Red-winged tinamou, Tataupa tinamou | Taczanowski's tinamou, Dwarf tinamou, Quebracho crested tinamou
-
-Name a living species of sea turtle or freshwater turtle.
-Green sea turtle, Loggerhead sea turtle, Leatherback sea turtle | Hawksbill sea turtle, Red-eared slider | Painted turtle, Common snapping turtle, Alligator snapping turtle, Olive ridley sea turtle | Kemp's ridley sea turtle, Flatback sea turtle, Spiny softshell turtle | Pig-nosed turtle=Fly River turtle, Yellow-spotted river turtle, Mata mata | Roti Island snake-necked turtle, Mary River turtle, Yangtze giant softshell turtle
-
-Name a living species of antelope.
-Impala, Springbok, Common eland | Gemsbok, Common wildebeest=Blue wildebeest | Thomson's gazelle, Greater kudu, Blackbuck, Waterbuck | Bongo, Sable antelope, Addax | Saiga antelope, Hirola, Gerenuk | Beira, Abbott's duiker, Dibatag
-
-Name a type of jellyfish or a named species of jellyfish.
-Moon jellyfish, Lion's mane jellyfish, Box jellyfish | Sea nettle, Barrel jellyfish | Fried egg jellyfish, Upside-down jellyfish, Blue blubber jellyfish, Cannonball jellyfish | Mauve stinger, Crystal jelly, Compass jellyfish | Atolla jellyfish, Crown jellyfish, Purple-striped jellyfish | Deepstaria enigmatica, Stygiomedusa gigantea, Narcomedusa
-
-Name a freshwater fish or a well-known family of freshwater fish.
-Goldfish, Carp, Rainbow trout | Pike, Perch | Catfish, Piranha, Largemouth bass, Tilapia | Alligator gar, Northern snakehead, Electric eel | Bichir, Arapaima, Paddlefish | Candiru, Mekong giant catfish, Freshwater butterflyfish
-
-Name a moth species or named group of moths.
-Luna moth, Clothes moth, Silkworm moth | Atlas moth, Death's-head hawkmoth | Peppered moth, Hummingbird hawkmoth, Cinnabar moth, Puss moth | Elephant hawkmoth, Rosy maple moth, Garden tiger moth | Polyphemus moth, Io moth, Emperor gum moth | Madagascan sunset moth, Spanish moon moth, Black witch moth
-
-Name a species of frog or toad.
-American bullfrog, Cane toad, Common frog | Red-eyed tree frog, Common toad | African clawed frog, Goliath frog, Golden poison frog, Tomato frog | Surinam toad, Fire-bellied toad, Darwin's frog | Purple frog, Hairy frog, Budgett's frog | Titicaca water frog, Seychelles frog, Pebble toad
-
-Name a non-avian theropod dinosaur.
-Tyrannosaurus rex=T. rex, Velociraptor, Spinosaurus | Allosaurus, Carnotaurus | Giganotosaurus, Dilophosaurus, Deinonychus, Utahraptor | Baryonyx, Ceratosaurus, Coelophysis | Majungasaurus, Concavenator, Mononykus | Masiakasaurus, Skorpiovenator, Irritator
-
 
 [Music]
 Name a non-string instrument played in a symphony or opera orchestra.
 Flute, Trumpet, Timpani | Clarinet, Trombone | Oboe, Bassoon, French horn, Tuba | Piccolo, Cor anglais=English horn, Bass clarinet | Contrabassoon, Celesta, Glockenspiel | Cimbasso, Wagner tuba, Heckelphone
 
-Name a composition by Mozart.
-Eine kleine Nachtmusik, The Magic Flute, Requiem | Don Giovanni, The Marriage of Figaro | Symphony No. 40, Jupiter Symphony=Symphony No. 41, The Abduction from the Seraglio, Clarinet Concerto | Così fan tutte, Piano Concerto No. 21, Haffner Symphony=Symphony No. 35 | Gran Partita=Serenade No. 10, Kegelstatt Trio, Sinfonia concertante for violin and viola | Thamos King of Egypt, The Goose of Cairo, The Deluded Bridegroom
-
-Name a work by Johann Sebastian Bach.
-Toccata and Fugue in D minor, Brandenburg Concertos, The Well-Tempered Clavier | Goldberg Variations, Air on the G String | Mass in B minor, St Matthew Passion, St John Passion, Cello Suites | The Art of Fugue, Musical Offering, Italian Concerto | Christmas Oratorio, Coffee Cantata, Peasant Cantata | The Contest Between Phoebus and Pan, Trauer-Ode, Jesu meine Freude
-
-Name a composition by Frédéric Chopin.
-Minute Waltz, Funeral March, Fantaisie-Impromptu | Revolutionary Étude, Nocturne in E-flat major Op. 9 No. 2 | Raindrop Prelude, Ballade No. 1, Heroic Polonaise, Winter Wind Étude | Barcarolle, Berceuse, Scherzo No. 2 | Cello Sonata, March in C minor Op. 72 No. 2, Mazurka in B-flat major Op. 7 No. 1 | Variations on Là ci darem la mano, Allegro de concert, Boléro Op. 19
-
-Name a rock band formed in the United Kingdom.
-The Beatles, Queen, The Rolling Stones | Pink Floyd, Led Zeppelin | The Who, Black Sabbath, Radiohead, Oasis | The Kinks, King Crimson, The Cure | Soft Machine, Van der Graaf Generator, XTC | Cardiacs, This Heat, Henry Cow
-
-Name a jazz saxophonist.
-John Coltrane, Charlie Parker, Sonny Rollins | Stan Getz, Cannonball Adderley | Coleman Hawkins, Lester Young, Ornette Coleman, Wayne Shorter | Dexter Gordon, Art Pepper, Ben Webster | Rahsaan Roland Kirk, Jackie McLean, Yusef Lateef | Tina Brooks, Wardell Gray, Frank Lowe
-
-Name a jazz pianist.
-Duke Ellington, Thelonious Monk, Herbie Hancock | Oscar Peterson, Bill Evans | Count Basie, Chick Corea, Dave Brubeck, Art Tatum | Bud Powell, McCoy Tyner, Ahmad Jamal | Jaki Byard, Mary Lou Williams, Phineas Newborn Jr. | Elmo Hope, Dodo Marmarosa, Hasaan Ibn Ali
-
-Name a genre or subgenre of heavy metal.
-Thrash metal, Death metal, Black metal | Power metal, Doom metal | Progressive metal, Folk metal, Symphonic metal, Industrial metal | Sludge metal, Gothic metal, Speed metal | Funeral doom, Depressive suicidal black metal, Viking metal | Blackened crust, Technical thrash metal, Epic doom metal
-
-Name a named dance style with roots in Latin America.
-Salsa, Tango, Samba | Bachata, Mambo | Merengue, Cumbia, Cha-cha-chá=Cha cha, Rumba | Joropo, Cueca, Forró | Danzón, Bambuco, Marinera | Pericón, Gato, Zapateo tabasqueño
-
-Name a term for the speed or style of playing classical music.
-Allegro, Adagio, Andante | Presto, Largo | Vivace, Lento, Moderato, Prestissimo | Allegretto, Grave, Maestoso | Sostenuto, Agitato, Con brio | Slentando, Piacevole, Tranquillamente
-
 
 [History]
 Name a historical Chinese dynasty.
 Han, Tang, Ming | Qing, Yuan | Song, Qin, Zhou, Shang | Sui, Jin, Liao | Xia, Western Xia, Northern Wei | Later Liang, Later Tang, Southern Qi
-
-Name a Roman emperor who ruled from 200 CE onward.
-Constantine the Great, Diocletian, Justinian I | Theodosius I, Caracalla | Aurelian, Julian, Septimius Severus, Gallienus | Claudius Gothicus=Claudius II, Probus, Constantius Chlorus | Tacitus, Macrinus, Decius | Quintillus, Florianus, Aemilian
-
-Name a named battle of the American Civil War.
-Gettysburg, Antietam, Bull Run=First Bull Run=First Manassas | Shiloh, Vicksburg | Fort Sumter, Fredericksburg, Chancellorsville, Chickamauga | Stones River, Wilderness, Cold Harbor | Wilson's Creek, Pea Ridge, Cedar Creek | Honey Springs, Olustee, Picacho Pass
 
 Name a battle or named military operation of the Second World War.
 Stalingrad, Normandy=D-Day=Operation Overlord, Pearl Harbor | Midway, Battle of Britain | El Alamein=Second Battle of El Alamein, Kursk, Iwo Jima, Battle of the Bulge | Operation Market Garden, Monte Cassino, Guadalcanal | Battle of Hurtgen Forest, Operation Bagration, Battle of Kohima | Operation Dragoon, Battle of Mers-el-Kébir, Battle of the Komandorski Islands
@@ -158,58 +67,20 @@ Stalingrad, Normandy=D-Day=Operation Overlord, Pearl Harbor | Midway, Battle of 
 Name a US president who served before 1900.
 George Washington, Abraham Lincoln, Thomas Jefferson | John Adams, Ulysses S. Grant | Andrew Jackson, James Madison, James Monroe, Grover Cleveland | James K. Polk, John Quincy Adams, William McKinley | Rutherford B. Hayes, Chester A. Arthur, Benjamin Harrison | Millard Fillmore, Franklin Pierce, Zachary Taylor
 
-Name a historical civilization or culture of ancient Mesopotamia or nearby Anatolia.
-Sumer, Babylon, Assyria | Akkad, Hittites | Elam, Urartu, Hurrians, Mitanni | Kassites, Neo-Babylonian Empire, Neo-Assyrian Empire | Gutians, Amorites, Luwians | Kaskians, Early Dynastic Lagash, Wilusa
-
-Name a ruler of the Byzantine Empire from its founding to 1204.
-Constantine I, Justinian I, Theodosius I | Heraclius, Basil II | Leo III, Alexios I Komnenos, Irene of Athens, Constantine VII | Nikephoros II Phokas, John I Tzimiskes, Manuel I Komnenos | Isaac I Komnenos, Romanos IV Diogenes, Zeno | Basiliscus, Artabasdos, Staurakios
-
-Name a historic European kingdom that ceased to exist as an independent state.
-Kingdom of Scotland, Kingdom of England, Kingdom of Prussia | Kingdom of Bavaria, Kingdom of Naples | Kingdom of Sicily, Kingdom of Sardinia, Kingdom of Bohemia, Kingdom of Hungary | Kingdom of Aragon, Kingdom of Navarre, Kingdom of Castile | Kingdom of Galicia, Kingdom of León, Kingdom of Saxony | Kingdom of Westphalia, Kingdom of Galicia and Lodomeria, Kingdom of Etruria
-
 Name a deity from Norse mythology.
 Thor, Odin, Loki | Freyja, Frigg | Baldr, Týr, Heimdall, Freyr | Njörðr, Skaði, Sif | Iðunn, Bragi, Forseti | Ullr, Víðarr, Vé
-
-Name a deity from ancient Egyptian mythology.
-Ra, Anubis, Osiris | Isis, Horus | Set=Seth, Bastet, Thoth, Hathor | Sekhmet, Ptah, Sobek | Nephthys, Khnum, Taweret | Wepwawet, Seshat, Mafdet
-
-!Name a leap year in the Gregorian calendar between 1900 and 2024 inclusive.
-1904, 1908, 1912, 1916 | 1920, 1924, 1928, 1932 | 1936, 1940, 1944, 1948, 1952, 1956 | 1960, 1964, 1968, 1972, 1976, 1980 | 1984, 1988, 1992, 1996, 2000 | 2004, 2008, 2012, 2016, 2020, 2024
 
 
 [Books & language]
 Name a fictional detective.
-Sherlock Holmes, Hercule Poirot, Nancy Drew | Miss Marple, Batman | Columbo, Inspector Morse, Philip Marlowe, Sam Spade | Father Brown, Lord Peter Wimsey, Nero Wolfe | Roderick Alleyn, Gideon Fell, Ellery Queen | Asey Mayo, Dr. Thorndyke, H. M. the King of Detectives
-
-Name a play written by someone other than Shakespeare.
-A Doll's House, Waiting for Godot, The Crucible | Death of a Salesman, A Streetcar Named Desire | Pygmalion, The Importance of Being Earnest, Our Town, The Cherry Orchard | The Glass Menagerie, The Seagull, The Good Person of Szechwan | The Flies, Rhinoceros, The Hairy Ape | The Knight of the Burning Pestle, The Castle of Perseverance, The Shoemaker's Holiday
-
-Name a literary work by Jules Verne.
-Twenty Thousand Leagues Under the Seas=Twenty Thousand Leagues Under the Sea, Around the World in Eighty Days, Journey to the Center of the Earth | From the Earth to the Moon, The Mysterious Island | Five Weeks in a Balloon, In Search of the Castaways, Michael Strogoff, The Steam House | Robur the Conqueror, The Begum's Fortune, The Green Ray | The Carpathian Castle, The Will of an Eccentric, A Floating City | Clovis Dardentor, The Thompson Travel Agency, Mathias Sandorf
-
-Name a work of fiction by H. G. Wells.
-The Time Machine, The War of the Worlds, The Invisible Man | The Island of Doctor Moreau, The First Men in the Moon | The Food of the Gods, The Sleeper Awakes, The War in the Air, The Shape of Things to Come | Kipps, Tono-Bungay, Ann Veronica | The History of Mr Polly, Love and Mr Lewisham, The World Set Free | Christina Alberta's Father, The Dream, The Croquet Player
-
 Name a language in the Germanic language family.
 English, German, Dutch | Swedish, Norwegian | Danish, Icelandic, Afrikaans, Yiddish | Faroese, Luxembourgish, Scots | West Frisian, Low German, Gothic | Elfdalian, Saterland Frisian, Wymysorys
 
 Name a language in the Slavic language family.
-Russian, Polish, Ukrainian | Czech, Serbian | Bulgarian, Croatian, Slovak, Belarusian | Slovenian, Macedonian, Bosnian | Kashubian, Rusyn, Upper Sorbian | Lower Sorbian, Polabian, Church Slavonic
-
-Name a language in the Indo-Aryan branch.
-Hindi, Bengali, Urdu | Punjabi, Marathi | Gujarati, Nepali, Sinhala, Assamese | Odia, Sindhi, Konkani | Romani, Kashmiri, Maithili | Domari, Khowar, Kalasha
-
-Name a novel by an author from the United States first published before 1950.
-Moby-Dick, The Great Gatsby, Little Women | The Scarlet Letter, Adventures of Huckleberry Finn | The Grapes of Wrath, The Call of the Wild, The Awakening, The Sun Also Rises | Their Eyes Were Watching God, The House of Mirth, Main Street | Quicksand, McTeague, The Octopus | Hope Leslie, The Morgesons, The Damnation of Theron Ware
+Russian, Polish, Ukrainian | Czech, Serbian | Bulgarian, Croatian, Slovak, Belarusian | Slovenian, Macedonian, Bosnian | Kashubian, Rusyn, Upper Sorbian | Lower Serbian, Polabian, Church Slavonic
 
 Name a novel with a number in its title.
 Nineteen Eighty-Four=1984, Fahrenheit 451, Catch-22 | Slaughterhouse-Five, The Three Musketeers | The 39 Steps, One Hundred Years of Solitude, The Two Towers, Three Men in a Boat | The House of the Seven Gables, The Crying of Lot 49, The Number of the Beast | The Seven Deaths of an Empire, The Seven Dials Mystery, Five Children and It | Lanark A Life in Four Books, The Five Red Herrings, The Three Impostors
-
-Name a named type of rhyme or metrical foot.
-Perfect rhyme, Iamb, Trochee | Slant rhyme=Near rhyme, Dactyl | Anapest, Spondee, Eye rhyme, Internal rhyme | Feminine rhyme, Masculine rhyme, End rhyme | Amphibrach, Pyrrhic foot, Choriamb | Cretic, Dochmiac, Antispast
-
-Name a work written by Mary Shelley or Percy Bysshe Shelley.
-Frankenstein, Ozymandias, Prometheus Unbound | Ode to the West Wind, The Last Man | Adonais, To a Skylark, Mont Blanc, Queen Mab | The Cenci, Alastor, Valperga | Mathilda, Lodore, Epipsychidion | Swellfoot the Tyrant, Perkin Warbeck, Falkner
 
 
 [Science]
@@ -219,14 +90,8 @@ Quartz, Feldspar, Mica | Olivine, Talc | Garnet, Tourmaline, Beryl, Topaz | Kyan
 Name a named rock or sediment found on Earth.
 Granite, Basalt, Limestone | Marble, Sandstone | Slate, Obsidian, Pumice, Shale | Gabbro, Rhyolite, Breccia | Anorthosite, Eclogite, Phyllite | Larvikite, Unakite, Shonkinite
 
-Name an anatomical muscle in the human body.
+Name a muscle in the human body.
 Biceps brachii=Biceps, Triceps brachii=Triceps, Deltoid | Pectoralis major, Gluteus maximus | Rectus abdominis, Trapezius, Latissimus dorsi, Gastrocnemius | Soleus, Sartorius, Masseter | Piriformis, Coracobrachialis, Subscapularis | Stapedius, Tensor tympani, Opponens digiti minimi
-
-Name a type of cell found in a healthy human body.
-Red blood cell=Erythrocyte, Neuron, Skin cell | Platelet, Muscle cell | T cell, B cell, Adipocyte, Osteocyte | Neutrophil, Macrophage, Hepatocyte | Oligodendrocyte, Schwann cell, Podocyte | Purkinje cell, Paneth cell, Kupffer cell
-
-Name an anatomical artery in a human.
-Aorta, Carotid artery, Pulmonary artery | Coronary artery, Femoral artery | Radial artery, Brachial artery, Ulnar artery, Renal artery | Popliteal artery, Vertebral artery, Basilar artery | Splenic artery, Gastroduodenal artery, Dorsalis pedis artery | Labyrinthine artery, Recurrent artery of Heubner, Pericardiacophrenic artery
 
 Name a named scale or index used to describe a natural phenomenon.
 Richter scale, Beaufort scale, pH scale | Saffir–Simpson scale, Fujita scale | Mohs scale, UV index, Volcanic Explosivity Index, Moment magnitude scale | Mercalli scale, Palmer Drought Severity Index, Heat index | European Macroseismic Scale, Torro scale, Keetch–Byram Drought Index | Shindo scale, Haines index, Kp index
@@ -237,86 +102,38 @@ Microscope, Telescope, Camera | Binoculars, Periscope | Spectrometer, Endoscope,
 Name a unit of time or a conventional division of time.
 Second, Minute, Hour | Day, Week | Month, Year, Decade, Century | Millisecond, Microsecond, Nanosecond | Picosecond, Femtosecond, Sidereal day | Svedberg, Planck time, Jiffy
 
-Name an Earth observation or weather satellite or satellite programme.
-GOES, Meteosat, Terra | Aqua, Landsat | Sentinel-2, Suomi NPP, Himawari, Nimbus | Fengyun, INSAT, MetOp | Elektro-L, Kanopus-V, KOMPSAT-3 | Megha-Tropiques, Oceansat-2, ScatSat-1
-
-Name a laboratory method for separating or purifying a mixture.
-Filtration, Distillation, Evaporation | Centrifugation, Chromatography | Crystallization, Decantation, Magnetic separation, Solvent extraction | Dialysis, Electrophoresis, Fractional distillation | Electrodialysis, Size-exclusion chromatography, Sublimation | Field-flow fractionation, Simulated moving bed chromatography, Countercurrent chromatography
-
-!Name a chemical element whose chemical symbol has two letters.
+Name a chemical element whose chemical symbol has two letters.
 Gold=Au, Silver=Ag, Iron=Fe, Copper=Cu | Helium=He, Neon=Ne, Calcium=Ca, Sodium=Na | Chlorine=Cl, Lead=Pb, Mercury=Hg, Silicon=Si, Aluminum=Aluminium=Al, Zinc=Zn | Magnesium=Mg, Lithium=Li, Tin=Sn, Nickel=Ni, Titanium=Ti, Platinum=Pt | Argon=Ar, Bromine=Br, Krypton=Kr, Xenon=Xe, Radon=Rn | Cobalt=Co, Chromium=Cr, Manganese=Mn, Arsenic=As, Beryllium=Be, Barium=Ba, Cadmium=Cd, Plutonium=Pu, Radium=Ra, Selenium=Se, Strontium=Sr, Antimony=Sb, Bismuth=Bi, Molybdenum=Mo, Zirconium=Zr, Germanium=Ge, Gallium=Ga, Rubidium=Rb, Cesium=Caesium=Cs, Francium=Fr, Scandium=Sc, Hafnium=Hf, Rhodium=Rh, Palladium=Pd, Iridium=Ir, Osmium=Os, Ruthenium=Ru, Niobium=Nb, Tantalum=Ta, Rhenium=Re, Tellurium=Te, Thallium=Tl, Indium=In, Technetium=Tc, Promethium=Pm, Thorium=Th, Actinium=Ac, Neptunium=Np, Americium=Am, Curium=Cm, Berkelium=Bk, Californium=Cf, Einsteinium=Es, Fermium=Fm, Mendelevium=Md, Nobelium=No, Lawrencium=Lr, Rutherfordium=Rf, Dubnium=Db, Seaborgium=Sg, Bohrium=Bh, Hassium=Hs, Meitnerium=Mt, Darmstadtium=Ds, Roentgenium=Rg, Copernicium=Cn, Nihonium=Nh, Flerovium=Fl, Moscovium=Mc, Livermorium=Lv, Tennessine=Ts, Oganesson=Og, Lanthanum=La, Cerium=Ce, Praseodymium=Pr, Neodymium=Nd, Samarium=Sm, Europium=Eu, Gadolinium=Gd, Terbium=Tb, Dysprosium=Dy, Holmium=Ho, Erbium=Er, Thulium=Tm, Ytterbium=Yb, Lutetium=Lu
 
-!Name a chemical element whose chemical symbol is not the first one or two letters of its name.
-Gold=Au, Silver=Ag, Iron=Fe, Copper=Cu | Sodium=Na, Chlorine=Cl, Lead=Pb, Mercury=Hg | Zinc=Zn, Potassium=K, Magnesium=Mg, Tin=Sn, Platinum=Pt, Radon=Rn | Chromium=Cr, Manganese=Mn, Arsenic=As, Cadmium=Cd, Tungsten=W, Plutonium=Pu | Strontium=Sr, Antimony=Sb, Zirconium=Zr, Rubidium=Rb, Cesium=Caesium=Cs | Hafnium=Hf, Palladium=Pd, Niobium=Nb, Rhenium=Re, Thallium=Tl, Technetium=Tc, Promethium=Pm, Neptunium=Np, Curium=Cm, Berkelium=Bk, Californium=Cf, Einsteinium=Es, Fermium=Fm, Mendelevium=Md, Lawrencium=Lr, Rutherfordium=Rf, Dubnium=Db, Seaborgium=Sg, Bohrium=Bh, Hassium=Hs, Meitnerium=Mt, Darmstadtium=Ds, Roentgenium=Rg, Copernicium=Cn, Nihonium=Nh, Moscovium=Mc, Livermorium=Lv, Tennessine=Ts, Neodymium=Nd, Samarium=Sm, Gadolinium=Gd, Terbium=Tb, Thulium=Tm, Ytterbium=Yb
-
-!Name a chemical element whose English name ends in -ium.
+Name a chemical element whose English name ends in -ium.
 Helium=He, Calcium=Ca, Sodium=Na, Uranium=U | Potassium=K, Magnesium=Mg, Lithium=Li, Titanium=Ti | Chromium=Cr, Beryllium=Be, Barium=Ba, Cadmium=Cd, Plutonium=Pu, Radium=Ra | Selenium=Se, Strontium=Sr, Vanadium=V, Zirconium=Zr, Germanium=Ge, Gallium=Ga | Rubidium=Rb, Cesium=Caesium=Cs, Francium=Fr, Scandium=Sc, Yttrium=Y | Hafnium=Hf, Rhodium=Rh, Palladium=Pd, Iridium=Ir, Osmium=Os, Ruthenium=Ru, Niobium=Nb, Rhenium=Re, Tellurium=Te, Thallium=Tl, Indium=In, Technetium=Tc, Promethium=Pm, Thorium=Th, Actinium=Ac, Neptunium=Np, Americium=Am, Curium=Cm, Berkelium=Bk, Californium=Cf, Einsteinium=Es, Fermium=Fm, Mendelevium=Md, Nobelium=No, Lawrencium=Lr, Rutherfordium=Rf, Dubnium=Db, Seaborgium=Sg, Bohrium=Bh, Hassium=Hs, Meitnerium=Mt, Darmstadtium=Ds, Roentgenium=Rg, Copernicium=Cn, Nihonium=Nh, Flerovium=Fl, Moscovium=Mc, Livermorium=Lv, Cerium=Ce, Praseodymium=Pr, Neodymium=Nd, Samarium=Sm, Europium=Eu, Gadolinium=Gd, Terbium=Tb, Dysprosium=Dy, Holmium=Ho, Erbium=Er, Thulium=Tm, Ytterbium=Yb, Lutetium=Lu
 
-!Name a chemical element whose English name does not end in -ium.
+Name a chemical element whose English name does not end in -ium.
 Hydrogen=H, Oxygen=O, Carbon=C, Nitrogen=N | Gold=Au, Silver=Ag, Iron=Fe, Copper=Cu | Neon=Ne, Chlorine=Cl, Lead=Pb, Mercury=Hg, Silicon=Si, Aluminum=Aluminium=Al | Zinc=Zn, Fluorine=F, Boron=B, Sulfur=Sulphur=S, Phosphorus=P, Tin=Sn | Nickel=Ni, Platinum=Pt, Argon=Ar, Iodine=I, Bromine=Br | Krypton=Kr, Xenon=Xe, Radon=Rn, Cobalt=Co, Manganese=Mn, Arsenic=As, Tungsten=W, Antimony=Sb, Bismuth=Bi, Molybdenum=Mo, Tantalum=Ta, Tennessine=Ts, Oganesson=Og, Lanthanum=La
 
-!Name a chemical element whose English name contains the letter R.
+Name a chemical element whose English name contains the letter R.
 Hydrogen=H, Carbon=C, Nitrogen=N, Silver=Ag | Iron=Fe, Copper=Cu, Chlorine=Cl, Mercury=Hg | Uranium=U, Fluorine=F, Boron=B, Sulfur=Sulphur=S, Phosphorus=P, Argon=Ar | Bromine=Br, Krypton=Kr, Radon=Rn, Chromium=Cr, Arsenic=As, Beryllium=Be | Barium=Ba, Radium=Ra, Strontium=Sr, Zirconium=Zr, Germanium=Ge | Rubidium=Rb, Francium=Fr, Yttrium=Y, Rhodium=Rh, Iridium=Ir, Ruthenium=Ru, Rhenium=Re, Tellurium=Te, Promethium=Pm, Thorium=Th, Americium=Am, Curium=Cm, Berkelium=Bk, Californium=Cf, Fermium=Fm, Lawrencium=Lr, Rutherfordium=Rf, Seaborgium=Sg, Bohrium=Bh, Meitnerium=Mt, Darmstadtium=Ds, Roentgenium=Rg, Copernicium=Cn, Flerovium=Fl, Livermorium=Lv, Cerium=Ce, Praseodymium=Pr, Samarium=Sm, Europium=Eu, Terbium=Tb, Dysprosium=Dy, Erbium=Er, Ytterbium=Yb
 
-!Name a chemical element whose English name contains the letter O.
+Name a chemical element whose English name contains the letter O.
 Hydrogen=H, Oxygen=O, Carbon=C, Nitrogen=N | Gold=Au, Iron=Fe, Copper=Cu, Neon=Ne | Sodium=Na, Chlorine=Cl, Silicon=Si, Potassium=K, Fluorine=F, Boron=B | Phosphorus=P, Argon=Ar, Iodine=I, Bromine=Br, Krypton=Kr, Xenon=Xe | Radon=Rn, Cobalt=Co, Chromium=Cr, Plutonium=Pu, Strontium=Sr | Antimony=Sb, Molybdenum=Mo, Zirconium=Zr, Rhodium=Rh, Osmium=Os, Niobium=Nb, Promethium=Pm, Thorium=Th, Californium=Cf, Nobelium=No, Rutherfordium=Rf, Seaborgium=Sg, Bohrium=Bh, Roentgenium=Rg, Copernicium=Cn, Nihonium=Nh, Flerovium=Fl, Moscovium=Mc, Livermorium=Lv, Oganesson=Og, Praseodymium=Pr, Neodymium=Nd, Europium=Eu, Gadolinium=Gd, Dysprosium=Dy, Holmium=Ho
 
-!Name a chemical element whose English name has at least eight letters.
+Name a chemical element whose English name has at least eight letters.
 Hydrogen=H, Nitrogen=N, Chlorine=Cl, Aluminum=Aluminium=Al | Potassium=K, Magnesium=Mg, Fluorine=F, Phosphorus=P | Titanium=Ti, Platinum=Pt, Chromium=Cr, Manganese=Mn, Beryllium=Be, Tungsten=W | Plutonium=Pu, Selenium=Se, Strontium=Sr, Antimony=Sb, Vanadium=V, Molybdenum=Mo | Zirconium=Zr, Germanium=Ge, Rubidium=Rb, Francium=Fr, Scandium=Sc | Palladium=Pd, Ruthenium=Ru, Tantalum=Ta, Tellurium=Te, Thallium=Tl, Technetium=Tc, Promethium=Pm, Actinium=Ac, Neptunium=Np, Americium=Am, Berkelium=Bk, Californium=Cf, Einsteinium=Es, Mendelevium=Md, Nobelium=No, Lawrencium=Lr, Rutherfordium=Rf, Seaborgium=Sg, Meitnerium=Mt, Darmstadtium=Ds, Roentgenium=Rg, Copernicium=Cn, Nihonium=Nh, Flerovium=Fl, Moscovium=Mc, Livermorium=Lv, Tennessine=Ts, Oganesson=Og, Lanthanum=La, Praseodymium=Pr, Neodymium=Nd, Samarium=Sm, Europium=Eu, Gadolinium=Gd, Dysprosium=Dy, Ytterbium=Yb, Lutetium=Lu
 
-!Name a chemical element whose English name has at most six letters.
+Name a chemical element whose English name has at most six letters.
 Oxygen=O, Carbon=C, Gold=Au | Silver=Ag, Iron=Fe | Copper=Cu, Helium=He, Neon=Ne, Sodium=Na | Lead=Pb, Zinc=Zn, Boron=B | Sulfur=Sulphur=S, Tin=Sn | Nickel=Ni, Argon=Ar, Iodine=I, Xenon=Xe, Radon=Rn, Cobalt=Co, Barium=Ba, Radium=Ra, Cesium=Caesium=Cs, Osmium=Os, Indium=In, Curium=Cm, Cerium=Ce, Erbium=Er
 
-!Name a chemical element whose English name starts with a vowel.
+Name a chemical element whose English name starts with a vowel.
 Oxygen=O, Iron=Fe, Uranium=U | Aluminum=Aluminium=Al, Argon=Ar | Iodine=I, Arsenic=As, Antimony=Sb, Iridium=Ir | Osmium=Os, Indium=In, Actinium=Ac | Americium=Am, Einsteinium=Es | Oganesson=Og, Europium=Eu, Erbium=Er
 
-!Name a chemical element with an even atomic number.
+Name a chemical element with an even atomic number.
 Oxygen=O, Carbon=C, Iron=Fe, Helium=He | Neon=Ne, Calcium=Ca, Lead=Pb, Mercury=Hg | Uranium=U, Silicon=Si, Zinc=Zn, Magnesium=Mg, Sulfur=Sulphur=S, Tin=Sn | Nickel=Ni, Titanium=Ti, Platinum=Pt, Argon=Ar, Krypton=Kr, Xenon=Xe | Radon=Rn, Chromium=Cr, Beryllium=Be, Barium=Ba, Cadmium=Cd | Tungsten=W, Plutonium=Pu, Radium=Ra, Selenium=Se, Strontium=Sr, Molybdenum=Mo, Zirconium=Zr, Germanium=Ge, Hafnium=Hf, Palladium=Pd, Osmium=Os, Ruthenium=Ru, Tellurium=Te, Thorium=Th, Curium=Cm, Californium=Cf, Fermium=Fm, Nobelium=No, Rutherfordium=Rf, Seaborgium=Sg, Hassium=Hs, Darmstadtium=Ds, Copernicium=Cn, Flerovium=Fl, Livermorium=Lv, Oganesson=Og, Cerium=Ce, Neodymium=Nd, Samarium=Sm, Gadolinium=Gd, Dysprosium=Dy, Erbium=Er, Ytterbium=Yb, Polonium=Po
 
-!Name a chemical element with an odd atomic number.
+Name a chemical element with an odd atomic number.
 Hydrogen=H, Nitrogen=N, Gold=Au, Silver=Ag | Copper=Cu, Sodium=Na, Chlorine=Cl, Aluminum=Aluminium=Al | Potassium=K, Fluorine=F, Lithium=Li, Boron=B, Phosphorus=P, Iodine=I | Bromine=Br, Cobalt=Co, Manganese=Mn, Arsenic=As, Antimony=Sb, Bismuth=Bi | Vanadium=V, Gallium=Ga, Rubidium=Rb, Cesium=Caesium=Cs, Francium=Fr | Scandium=Sc, Yttrium=Y, Rhodium=Rh, Iridium=Ir, Niobium=Nb, Tantalum=Ta, Rhenium=Re, Thallium=Tl, Indium=In, Technetium=Tc, Promethium=Pm, Actinium=Ac, Neptunium=Np, Americium=Am, Berkelium=Bk, Einsteinium=Es, Mendelevium=Md, Lawrencium=Lr, Dubnium=Db, Bohrium=Bh, Meitnerium=Mt, Roentgenium=Rg, Nihonium=Nh, Moscovium=Mc, Tennessine=Ts, Lanthanum=La, Praseodymium=Pr, Europium=Eu, Terbium=Tb, Holmium=Ho, Thulium=Tm, Lutetium=Lu, Astatine=At, Protactinium=Pa
-
-!Name a chemical element with a prime atomic number.
-Nitrogen=N, Gold=Au, Silver=Ag, Copper=Cu | Helium=He, Sodium=Na, Chlorine=Cl, Aluminum=Aluminium=Al | Potassium=K, Lithium=Li, Boron=B, Iodine=I, Bismuth=Bi, Vanadium=V | Gallium=Ga, Rubidium=Rb, Niobium=Nb, Tantalum=Ta, Technetium=Tc, Promethium=Pm | Actinium=Ac, Berkelium=Bk, Mendelevium=Md, Lawrencium=Lr, Bohrium=Bh | Meitnerium=Mt, Nihonium=Nh, Praseodymium=Pr, Holmium=Ho, Lutetium=Lu
-
-!Name a chemical element with an atomic number between 21 and 50 inclusive.
-Silver=Ag, Iron=Fe, Copper=Cu, Zinc=Zn | Tin=Sn, Nickel=Ni, Titanium=Ti, Bromine=Br | Krypton=Kr, Cobalt=Co, Chromium=Cr, Manganese=Mn, Arsenic=As, Cadmium=Cd | Selenium=Se, Strontium=Sr, Vanadium=V, Molybdenum=Mo, Zirconium=Zr, Germanium=Ge | Gallium=Ga, Rubidium=Rb, Scandium=Sc, Yttrium=Y, Rhodium=Rh | Palladium=Pd, Ruthenium=Ru, Niobium=Nb, Indium=In, Technetium=Tc
-
-!Name a chemical element with an atomic number between 51 and 80 inclusive.
-Gold=Au, Mercury=Hg, Platinum=Pt, Iodine=I | Xenon=Xe, Barium=Ba, Tungsten=W, Antimony=Sb | Cesium=Caesium=Cs, Hafnium=Hf, Iridium=Ir, Osmium=Os, Tantalum=Ta, Rhenium=Re | Tellurium=Te, Promethium=Pm, Lanthanum=La, Cerium=Ce, Praseodymium=Pr, Neodymium=Nd | Samarium=Sm, Europium=Eu, Gadolinium=Gd, Terbium=Tb, Dysprosium=Dy | Holmium=Ho, Erbium=Er, Thulium=Tm, Ytterbium=Yb, Lutetium=Lu
-
-!Name a chemical element with an atomic number above 80.
-Lead=Pb, Uranium=U, Radon=Rn, Plutonium=Pu | Radium=Ra, Bismuth=Bi, Francium=Fr, Thallium=Tl | Thorium=Th, Actinium=Ac, Neptunium=Np, Americium=Am, Curium=Cm, Berkelium=Bk | Californium=Cf, Einsteinium=Es, Fermium=Fm, Mendelevium=Md, Nobelium=No, Lawrencium=Lr | Rutherfordium=Rf, Dubnium=Db, Seaborgium=Sg, Bohrium=Bh, Hassium=Hs | Meitnerium=Mt, Darmstadtium=Ds, Roentgenium=Rg, Copernicium=Cn, Nihonium=Nh, Flerovium=Fl, Moscovium=Mc, Livermorium=Lv, Tennessine=Ts, Oganesson=Og, Polonium=Po, Astatine=At, Protactinium=Pa
-
-!Name a chemical element with an atomic number divisible by 3.
-Carbon=C, Zinc=Zn, Magnesium=Mg, Fluorine=F | Lithium=Li, Phosphorus=P, Platinum=Pt, Argon=Ar | Krypton=Kr, Xenon=Xe, Cobalt=Co, Chromium=Cr, Arsenic=As, Cadmium=Cd | Antimony=Sb, Molybdenum=Mo, Francium=Fr, Scandium=Sc, Yttrium=Y, Hafnium=Hf | Rhodium=Rh, Rhenium=Re, Thallium=Tl, Thorium=Th, Neptunium=Np | Curium=Cm, Einsteinium=Es, Nobelium=No, Dubnium=Db, Hassium=Hs, Roentgenium=Rg, Flerovium=Fl, Tennessine=Ts, Lanthanum=La, Neodymium=Nd, Europium=Eu, Dysprosium=Dy, Thulium=Tm, Polonium=Po
-
-!Name a chemical element with an atomic number divisible by 5.
-Neon=Ne, Calcium=Ca, Mercury=Hg | Zinc=Zn, Boron=B | Phosphorus=P, Tin=Sn, Bromine=Br, Manganese=Mn | Zirconium=Zr, Cesium=Caesium=Cs, Rhodium=Rh | Rhenium=Re, Thorium=Th | Americium=Am, Fermium=Fm, Dubnium=Db, Darmstadtium=Ds, Moscovium=Mc, Neodymium=Nd, Terbium=Tb, Ytterbium=Yb, Astatine=At
-
-!Name a chemical element with an atomic number divisible by 7.
-Nitrogen=N, Silicon=Si, Nickel=Ni | Bromine=Br, Barium=Ba | Molybdenum=Mo, Scandium=Sc, Iridium=Ir, Indium=In | Californium=Cf, Dubnium=Db, Copernicium=Cn | Europium=Eu, Ytterbium=Yb | Polonium=Po, Protactinium=Pa
 
 
 [Space]
-Name a lunar surface feature visible through a small telescope.
-Sea of Tranquility=Mare Tranquillitatis, Tycho, Copernicus | Sea of Serenity=Mare Serenitatis, Sea of Crises=Mare Crisium | Sea of Rain=Mare Imbrium, Ocean of Storms=Oceanus Procellarum, Plato, Aristarchus | Clavius, Kepler, Grimaldi | Bullialdus, Schiller, Petavius | Rima Ariadaeus, Vallis Rheita, Rupes Recta
-
-Name a named feature on the surface of Mars.
-Olympus Mons, Valles Marineris, Gale crater | Jezero crater, Hellas Planitia | Utopia Planitia, Tharsis, Elysium Mons, Ascraeus Mons | Arsia Mons, Pavonis Mons, Gusev crater | Alba Mons, Arcadia Planitia, Medusae Fossae | Hadriacus Mons, Dao Vallis, Argyre Planitia
-
-Name a galaxy other than the Milky Way.
-Andromeda Galaxy, Triangulum Galaxy, Whirlpool Galaxy | Sombrero Galaxy, Large Magellanic Cloud | Small Magellanic Cloud, Pinwheel Galaxy, Cartwheel Galaxy, Black Eye Galaxy | Bode's Galaxy=M81, Cigar Galaxy=M82, Centaurus A | Sculptor Galaxy, Needle Galaxy, Tadpole Galaxy | Wolf–Lundmark–Melotte Galaxy, Hoag's Object, Sextans A
-
-Name a named grouping of stars that is neither a constellation nor a galaxy.
-Big Dipper, Little Dipper, Pleiades | Orion's Belt, Summer Triangle | Winter Triangle, Southern Pointers, Hyades, Beehive Cluster=Praesepe | Double Cluster, Circlet of Pisces, Keystone of Hercules | Kemble's Cascade, Wild Duck Cluster=M11, Christmas Tree Cluster | Brocchi's Cluster=Coathanger asterism, Queen's Kite, Davis's Dog
-
-Name a named nebula visible from Earth.
-Orion Nebula, Crab Nebula, Eagle Nebula | Ring Nebula, Horsehead Nebula | Lagoon Nebula, Trifid Nebula, Helix Nebula, Carina Nebula | Cat's Eye Nebula, Dumbbell Nebula, Rosette Nebula | Bubble Nebula, Veil Nebula, Running Chicken Nebula | Medusa Nebula, Toby Jug Nebula, Fleming 1
-
-Name a specific launch vehicle used to send payloads into space.
-Saturn V, Falcon 9, Space Shuttle | Falcon Heavy, Soyuz | Atlas V, Delta IV Heavy, Ariane 5, Proton | Electron, Ariane 4, Long March 2F | H-IIA, Polar Satellite Launch Vehicle=PSLV, Dnepr | Shavit, Kuaizhou-1A, Tsyklon-2
-
 Name a named comet.
 Halley's Comet=1P/Halley, Hale–Bopp, Shoemaker–Levy 9 | Comet Hyakutake, Comet NEOWISE=C/2020 F3 | Comet ISON, Comet Encke, Comet 67P=Churyumov–Gerasimenko, Comet Tempel 1 | Comet Wild 2, Comet Borrelly, Comet Hartley 2 | Comet Biela, Comet Swift–Tuttle, Comet West | Comet Lexell, Comet Machholz 1, Comet 13P/Olbers
 
@@ -325,23 +142,8 @@ Halley's Comet=1P/Halley, Hale–Bopp, Shoemaker–Levy 9 | Comet Hyakutake, Com
 Name a named opening or defense in chess.
 Sicilian Defense, French Defense, Queen's Gambit | Ruy Lopez, Italian Game | Caro–Kann Defense, King's Indian Defense, English Opening, Scandinavian Defense | Pirc Defense, Alekhine Defense, Nimzo-Indian Defense | Grünfeld Defense, Benko Gambit, Bird's Opening | Latvian Gambit, Orangutan Opening=Sokolsky Opening, Elephant Gambit
 
-Name a recognized cricket bowling delivery.
-Yorker, Bouncer, Full toss | Googly, Leg break | Off break, Slower ball, Cutter, Outswinger | Inswinger, Doosra, Flipper | Carrom ball, Knuckleball, Topspinner | Teesra, Arm ball, Zooter
-
-Name a named basketball play or offensive action.
-Pick and roll, Fast break, Give and go | Isolation, Post-up | Pick and pop, Alley-oop, Backdoor cut, Screen away | Flare screen, Handoff, UCLA cut | Horns, Hammer action, Spain pick and roll | Iverson cut, Chicago action, Ram screen
-
-Name a move or fighting technique used in boxing.
-Jab, Hook, Uppercut | Cross, Body shot | Slip, Bob and weave, Overhand, Clinch | Pull counter, Check hook, Corkscrew punch | Shoulder roll, Gazelle punch, Shovel hook | Bolo punch, Dempsey roll, Shift punch
-
 Name a sporting event contested on a bicycle.
 Road race, Time trial, BMX racing | Mountain bike cross-country, Downhill mountain biking | Cyclocross, Track sprint, Team pursuit, Keirin | Madison, Omnium, Points race | Elimination race, Scratch race, Kilometer time trial | Derny race, Individual pursuit, Cycle speedway
-
-Name a style of rock climbing or a named climbing discipline.
-Bouldering, Lead climbing, Free soloing | Sport climbing, Traditional climbing=Trad climbing | Top roping, Speed climbing, Aid climbing, Ice climbing | Mixed climbing, Deep-water soloing, Alpine climbing | Big wall climbing, Crack climbing, Slab climbing | Dry-tooling, Rope soloing, Clean aid climbing
-
-Name a named technique or skill in artistic gymnastics.
-Cartwheel, Handstand, Backflip | Roundoff, Handspring | Aerial cartwheel, Front tuck, Layout, Kip | Yurchenko vault, Tsukahara vault, Pak salto | Tkatchev, Jaeger, Gienger | Liukin, Gaylord salto, Bhardwaj
 
 
 [Everyday life]
@@ -360,124 +162,14 @@ Watercolour=Watercolor, Oil paint, Acrylic paint | Gouache, Pastel | Tempera, In
 Name a hand tool used for gripping or holding a workpiece.
 Pliers, Vise=Vice, Clamp | Locking pliers, Needle-nose pliers | Slip-joint pliers, C-clamp, Bar clamp, Spring clamp | Toggle clamp, Parallel-jaw pliers, Pin vise | F-clamp, Bench dogs, Holdfast | Knipex pliers wrench, Hand screw clamp, Kant-Twist clamp
 
-Name a type of chair or seat for one person.
-Armchair, Rocking chair, Folding chair | Beanbag, Office chair | Wing chair, Recliner, Director's chair, Deck chair | Windsor chair, Adirondack chair, Bergère | Wassily chair, Egg chair, Barcelona chair | Savonarola chair, Curule chair, Klismos
-
 Name a manually played tabletop game or a family of tabletop games.
 Chess, Monopoly, Scrabble | Checkers, Backgammon | Go, Clue=Cluedo, Risk, Battleship | Mancala, Catan, Carcassonne | Hive, Azul, Tak | Tablut, Yoté, Bagh-Chal
 
 Name a type of traditional or modern footwear.
 Sneaker, Sandal, Boot | Clog, Loafer | Moccasin, Slipper, Oxford shoe, Flip-flop | Brogue, Espadrille, Wedge | Geta, Khussa, Winklepicker | Jutti, Opanka, Poulaine
 
-Name a named decorative technique used on ceramics.
-Glazing, Painting, Incising | Stamping, Slip trailing | Sgraffito, Transfer printing, Underglaze painting, Overglaze enamelling | Mishima, Mocha diffusion, Wax resist | Agateware, Nerikomi, Pâte-sur-pâte | Dipping glaze with dendritic slip, Chattering, Bizen hidasuki
-
-Name a named pattern or design traditionally woven or printed on cloth.
-Stripes, Polka dots, Plaid | Floral print, Checks | Houndstooth, Gingham, Paisley, Herringbone | Argyle, Chevron, Ikat | Madras, Toile de Jouy, Glen check | Seigaiha, Asanoha, Seven treasures pattern
-
-
-[Mathematics]
-Name a standard operation or transformation on sets.
-Union, Intersection, Complement | Set difference, Cartesian product | Symmetric difference, Power set, Image, Preimage | Disjoint union, Projection, Restriction | Quotient set, Pullback, Indexed union | Downward closure, Upward closure, Transitive closure
-
-Name a named sorting algorithm.
-Bubble sort, Quicksort, Merge sort | Insertion sort, Selection sort | Heapsort, Radix sort, Counting sort, Bucket sort | Shellsort, Timsort, Introsort | Comb sort, Cocktail shaker sort, Gnome sort | Smoothsort, Patience sorting, Cycle sort
-
-Name a named numerical method for approximating a solution or integral.
-Newton's method, Bisection method, Trapezoidal rule | Simpson's rule, Euler method | Secant method, Midpoint rule, Runge–Kutta method, Gradient descent | Gauss–Seidel method, Romberg integration, Gaussian quadrature | Brent's method, Adams–Bashforth method, Crank–Nicolson method | Bulirsch–Stoer method, Dormand–Prince method, Tanh–sinh quadrature
-
-Name a mathematical transform named for a person or a technique.
-Fourier transform, Laplace transform, Z-transform | Wavelet transform, Discrete cosine transform | Hilbert transform, Hankel transform, Mellin transform, Radon transform | Legendre transform, Hough transform, Walsh–Hadamard transform | Abel transform, Hartley transform, Borel transform | Bargmann transform, Kontorovich–Lebedev transform, Zak transform
-
-Name a named statistical test.
-Student's t-test=T-test, Chi-squared test, Z-test | ANOVA=Analysis of variance, Fisher's exact test | Mann–Whitney U test, Wilcoxon signed-rank test, Kolmogorov–Smirnov test, Shapiro–Wilk test | Kruskal–Wallis test, Levene's test, McNemar's test | Anderson–Darling test, Durbin–Watson test, Friedman test | Cramér–von Mises test, Page's trend test, Brunner–Munzel test
-
-Name a classical straightedge-and-compass construction or task that can be performed.
-Bisect an angle, Draw a perpendicular bisector, Construct an equilateral triangle | Construct a square, Copy an angle | Draw a parallel line, Draw a perpendicular line, Construct a regular hexagon, Find the midpoint of a segment | Construct a regular pentagon, Find the circumcenter of a triangle, Construct a tangent to a circle | Construct a regular octagon, Construct the geometric mean, Construct a regular decagon | Construct a regular 17-gon, Construct a regular 257-gon, Construct a regular 65537-gon
-
-!Name a prime number less than 100.
-2, 3, 5 | 7, 11 | 13, 17, 19, 23 | 29, 31, 37 | 41, 43 | 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97
-
-!Name a three-digit prime number.
-101, 103, 107, 109 | 113, 127, 131, 137 | 139, 149, 151, 157, 163, 167 | 173, 179, 181, 191, 193, 197 | 199, 211, 223, 227, 229 | 233, 239, 241, 251, 257, 263, 269, 271, 277, 281, 283, 293, 307, 311, 313, 317, 331, 337, 347, 349, 353, 359, 367, 373, 379, 383, 389, 397, 401, 409, 419, 421, 431, 433, 439, 443, 449, 457, 461, 463, 467, 479, 487, 491, 499, 503, 509, 521, 523, 541, 547, 557, 563, 569, 571, 577, 587, 593, 599, 601, 607, 613, 617, 619, 631, 641, 643, 647, 653, 659, 661, 673, 677, 683, 691, 701, 709, 719, 727, 733, 739, 743, 751, 757, 761, 769, 773, 787, 797, 809, 811, 821, 823, 827, 829, 839, 853, 857, 859, 863, 877, 881, 883, 887, 907, 911, 919, 929, 937, 941, 947, 953, 967, 971, 977, 983, 991, 997
-
-!Name a three-digit number that is divisible by 11.
-110, 121, 132, 143 | 154, 165, 176, 187 | 198, 209, 220, 231, 242, 253 | 264, 275, 286, 297, 308, 319 | 330, 341, 352, 363, 374 | 385, 396, 407, 418, 429, 440, 451, 462, 473, 484, 495, 506, 517, 528, 539, 550, 561, 572, 583, 594, 605, 616, 627, 638, 649, 660, 671, 682, 693, 704, 715, 726, 737, 748, 759, 770, 781, 792, 803, 814, 825, 836, 847, 858, 869, 880, 891, 902, 913, 924, 935, 946, 957, 968, 979, 990
-
-!Name a three-digit perfect square.
-100, 121, 144 | 169, 196 | 225, 256, 289, 324 | 361, 400, 441 | 484, 529 | 576, 625, 676, 729, 784, 841, 900, 961
-
-!Name a positive triangular number less than 1000.
-1, 3, 6, 10 | 15, 21, 28, 36 | 45, 55, 66, 78, 91, 105 | 120, 136, 153, 171, 190, 210 | 231, 253, 276, 300, 325 | 351, 378, 406, 435, 465, 496, 528, 561, 595, 630, 666, 703, 741, 780, 820, 861, 903, 946, 990
-
-!Name a positive perfect cube less than 10000.
-1, 8, 27 | 64, 125 | 216, 343, 512, 729 | 1000, 1331, 1728 | 2197, 2744 | 3375, 4096, 4913, 5832, 6859, 8000, 9261
-
-!Name a positive factorial less than one quadrillion.
-1, 2, 6 | 24, 120 | 720, 5040, 40320, 362880 | 3628800, 39916800, 479001600 | 6227020800, 87178291200 | 1307674368000, 20922789888000, 355687428096000
-
-!Name a positive power of two below one million.
-1, 2, 4 | 8, 16 | 32, 64, 128, 256 | 512, 1024, 2048 | 4096, 8192 | 16384, 32768, 65536, 131072, 262144, 524288
-
-!Name a positive Fibonacci number less than 10000.
-1, 2, 3 | 5, 8 | 13, 21, 34, 55 | 89, 144, 233 | 377, 610 | 987, 1597, 2584, 4181, 6765
-
-!Name a positive divisor of 360.
-1, 2, 3 | 4, 5 | 6, 8, 9, 10 | 12, 15, 18 | 20, 24 | 30, 36, 40, 45, 60, 72, 90, 120, 180, 360
-
-!Name a positive divisor of 1000.
-1, 2, 4 | 5, 8 | 10, 20, 25, 40 | 50, 100, 125 | 200, 250 | 500, 1000
-
-!Name a positive divisor of 1728.
-1, 2, 3 | 4, 6 | 8, 9, 12, 16 | 18, 24, 27 | 32, 36 | 48, 54, 64, 72, 96, 108, 144, 192, 216, 288, 432, 576, 864, 1728
-
-!Name a three-digit decimal palindrome.
-101, 111, 121, 131 | 141, 151, 161, 171 | 181, 191, 202, 212, 222, 232 | 242, 252, 262, 272, 282, 292 | 303, 313, 323, 333, 343 | 353, 363, 373, 383, 393, 404, 414, 424, 434, 444, 454, 464, 474, 484, 494, 505, 515, 525, 535, 545, 555, 565, 575, 585, 595, 606, 616, 626, 636, 646, 656, 666, 676, 686, 696, 707, 717, 727, 737, 747, 757, 767, 777, 787, 797, 808, 818, 828, 838, 848, 858, 868, 878, 888, 898, 909, 919, 929, 939, 949, 959, 969, 979, 989, 999
-
-!Name a positive decimal palindrome ending in 7 and below 10000.
-7, 77, 707 | 717, 727 | 737, 747, 757, 767 | 777, 787, 797 | 7007, 7117 | 7227, 7337, 7447, 7557, 7667, 7777, 7887, 7997
-
-!Name a positive integer below 100 relatively prime to 30.
-1, 7, 11 | 13, 17 | 19, 23, 29, 31 | 37, 41, 43 | 47, 49 | 53, 59, 61, 67, 71, 73, 77, 79, 83, 89, 91, 97
-
-!Name a positive integer under 5000 with exactly three positive divisors.
-4, 9, 25 | 49, 121 | 169, 289, 361, 529 | 841, 961, 1369 | 1681, 1849 | 2209, 2809, 3481, 3721, 4489
-
-!Name a positive integer below 400 that is both a multiple of 6 and a multiple of 9.
-18, 36, 54 | 72, 90 | 108, 126, 144, 162 | 180, 198, 216 | 234, 252 | 270, 288, 306, 324, 342, 360, 378, 396
-
-!Name a two-digit positive integer whose digits add to an even number.
-11, 13, 15, 17 | 19, 20, 22, 24 | 26, 28, 31, 33, 35, 37 | 39, 40, 42, 44, 46, 48 | 51, 53, 55, 57, 59 | 60, 62, 64, 66, 68, 71, 73, 75, 77, 79, 80, 82, 84, 86, 88, 91, 93, 95, 97, 99
-
-!Name a two-digit positive integer whose digits multiply to a multiple of 5.
-10, 15, 20 | 25, 30 | 35, 40, 45, 50 | 51, 52, 53 | 54, 55 | 56, 57, 58, 59, 60, 65, 70, 75, 80, 85, 90, 95
-
-!Name a whole number under 200 that leaves a remainder of 2 when divided by 7.
-2, 9, 16 | 23, 30 | 37, 44, 51, 58 | 65, 72, 79 | 86, 93 | 100, 107, 114, 121, 128, 135, 142, 149, 156, 163, 170, 177, 184, 191, 198
-
-!Name a three-digit integer whose digits are strictly increasing.
-123, 124, 125, 126 | 127, 128, 129, 134 | 135, 136, 137, 138, 139, 145 | 146, 147, 148, 149, 156, 157 | 158, 159, 167, 168, 169 | 178, 179, 189, 234, 235, 236, 237, 238, 239, 245, 246, 247, 248, 249, 256, 257, 258, 259, 267, 268, 269, 278, 279, 289, 345, 346, 347, 348, 349, 356, 357, 358, 359, 367, 368, 369, 378, 379, 389, 456, 457, 458, 459, 467, 468, 469, 478, 479, 489, 567, 568, 569, 578, 579, 589, 678, 679, 689, 789
-
-!Name a three-digit integer whose digits are strictly decreasing.
-210, 310, 320, 321 | 410, 420, 421, 430 | 431, 432, 510, 520, 521, 530 | 531, 532, 540, 541, 542, 543 | 610, 620, 621, 630, 631 | 632, 640, 641, 642, 643, 650, 651, 652, 653, 654, 710, 720, 721, 730, 731, 732, 740, 741, 742, 743, 750, 751, 752, 753, 754, 760, 761, 762, 763, 764, 765, 810, 820, 821, 830, 831, 832, 840, 841, 842, 843, 850, 851, 852, 853, 854, 860, 861, 862, 863, 864, 865, 870, 871, 872, 873, 874, 875, 876, 910, 920, 921, 930, 931, 932, 940, 941, 942, 943, 950, 951, 952, 953, 954, 960, 961, 962, 963, 964, 965, 970, 971, 972, 973, 974, 975, 976, 980, 981, 982, 983, 984, 985, 986, 987
-
-!Name a positive multiple of 13 with two or three digits.
-13, 26, 39, 52 | 65, 78, 91, 104 | 117, 130, 143, 156, 169, 182 | 195, 208, 221, 234, 247, 260 | 273, 286, 299, 312, 325 | 338, 351, 364, 377, 390, 403, 416, 429, 442, 455, 468, 481, 494, 507, 520, 533, 546, 559, 572, 585, 598, 611, 624, 637, 650, 663, 676, 689, 702, 715, 728, 741, 754, 767, 780, 793, 806, 819, 832, 845, 858, 871, 884, 897, 910, 923, 936, 949, 962, 975, 988
-
-!Name a positive number under 1000 that is the square of an odd integer.
-1, 9, 25 | 49, 81 | 121, 169, 225, 289 | 361, 441, 529 | 625, 729 | 841, 961
-
-!Name a positive number under 1000 that is the square of an even integer.
-4, 16, 36 | 64, 100 | 144, 196, 256, 324 | 400, 484, 576 | 676, 784 | 900
-
 
 [Geography]
-Name a lake or inland sea in Asia.
-Caspian Sea, Lake Baikal, Dead Sea | Aral Sea, Lake Van | Issyk-Kul, Lake Balkhash, Lake Sevan, Qinghai Lake | Lake Urmia, Tonlé Sap, Lake Khövsgöl | Lake Toba, Lake Poyang, Lake Uvs | Lake Sarygamysh, Lake Aydar, Lake Tere-Khol
-
-Name a major river or named tributary in Europe.
-Thames, Rhine, Danube | Seine, Volga | Loire, Elbe, Tagus, Po | Vistula, Oder, Tiber | Sava, Drava, Prut | Ibar, Morava, Inn
-
 Name an island in the Mediterranean Sea.
 Sicily, Sardinia, Cyprus | Crete, Corsica | Malta, Mallorca, Rhodes, Ibiza | Elba, Lesbos, Menorca | Chios, Djerba, Pantelleria | Kastellorizo, Vis, Ustica
 
@@ -487,140 +179,50 @@ Cuba, Jamaica, Puerto Rico | Hispaniola, Barbados | Trinidad, Tobago, Aruba, Cur
 Name a desert or named desert region on Earth.
 Sahara, Gobi, Kalahari | Atacama, Mojave | Namib, Sonoran Desert, Arabian Desert, Thar Desert | Chihuahuan Desert, Taklamakan, Great Victoria Desert | Karakum, Kyzylkum, Sechura Desert | Dasht-e Lut, Ustyurt Plateau Desert, Little Sandy Desert
 
-!Name a country whose listed English name contains the letters AN together.
+Name a country whose listed English name contains the letters AN together.
 France, Germany, Japan, Canada | Ireland, New Zealand, Finland, Iceland | Poland, Switzerland, Netherlands, Iran, Pakistan, Thailand | Romania, Afghanistan, Sudan, Bangladesh, Sri Lanka, Kazakhstan | Myanmar, Azerbaijan, Uzbekistan, Lithuania, Dominican Republic | Panama, Guyana, Trinidad and Tobago, Saint Kitts and Nevis, Saint Vincent and the Grenadines, Antigua and Barbuda, Vanuatu, Solomon Islands, Marshall Islands, Bhutan, Oman, Jordan, Lebanon, Tajikistan, Kyrgyzstan, Turkmenistan, Bosnia and Herzegovina, Albania, Andorra, San Marino, Angola, Botswana, Tanzania, Uganda, Ghana, South Sudan, Rwanda, Mauritania, Central African Republic, São Tomé and Príncipe
 
-!Name a country whose listed English name contains the letters IA together.
+Name a country whose listed English name contains the letters IA together.
 India, Australia, Russia, Austria | Saudi Arabia, Indonesia, Colombia, Malaysia | Romania, Czechia, Croatia, Serbia, Nigeria, Ethiopia | Tunisia, Algeria, Mongolia, Cambodia, Bulgaria, Georgia | Armenia, Slovakia, Slovenia, Lithuania, Latvia | Estonia, Bolivia, Saint Lucia, Federated States of Micronesia, Syria, Bosnia and Herzegovina, North Macedonia, Albania, Namibia, Zambia, Tanzania, Somalia, Liberia, Equatorial Guinea, Mauritania, Gambia
 
-!Name a country whose listed English name contains the letters ER together.
-Germany, Switzerland, Netherlands | Peru, Serbia | Nigeria, Algeria, Azerbaijan, Federated States of Micronesia | Bosnia and Herzegovina, Eritrea, Liberia | Sierra Leone, Niger | Cameroon, Cabo Verde
-
-!Name a country whose listed English name contains the letters IN together.
+Name a country whose listed English name contains the letters IN together.
 United Kingdom, China, India | Spain, Argentina | Finland, Indonesia, Philippines, Ukraine | Singapore, Dominican Republic, Suriname | Trinidad and Tobago, Saint Lucia | Saint Kitts and Nevis, Saint Vincent and the Grenadines, Dominica, Papua New Guinea, Bahrain, Bosnia and Herzegovina, Liechtenstein, San Marino, Eswatini, Guinea, Guinea-Bissau, Equatorial Guinea, Burkina Faso, Benin
 
-!Name a country whose listed English name contains the letters EN together.
-Argentina, Sweden, Denmark | Venezuela, Kenya | Armenia, Slovenia, Grenada, Saint Vincent and the Grenadines | Yemen, Turkmenistan, Montenegro | Liechtenstein, Senegal | Benin, Central African Republic
-
-!Name a country whose listed English name contains the letters AR together.
-Argentina, Denmark, Saudi Arabia | Hungary, Qatar | United Arab Emirates, Myanmar, Belarus, Bulgaria | Armenia, Nicaragua, Paraguay | Barbados, Antigua and Barbuda | Marshall Islands, San Marino, Madagascar
-
-!Name a country whose listed English name contains the letters AL together.
-Australia, Italy, Portugal | New Zealand, Malaysia | Algeria, Nepal, Malta, Guatemala | El Salvador, Marshall Islands, Palau | Tuvalu, Maldives | Albania, Senegal, Somalia, Malawi, Equatorial Guinea, Mali, Central African Republic
-
-!Name a country whose listed English name contains the letters ST together.
-United States, Australia, Austria | Pakistan, Afghanistan | Kazakhstan, Uzbekistan, Estonia, Costa Rica | Federated States of Micronesia, Timor-Leste, Tajikistan | Kyrgyzstan, Turkmenistan | Liechtenstein
-
-!Name a country whose listed English name contains the letters ON together.
-Indonesia, Mongolia, Estonia | Honduras, Tonga | Solomon Islands, Federated States of Micronesia, Lebanon, Montenegro | North Macedonia, Monaco, Democratic Republic of the Congo | Republic of the Congo, Sierra Leone | Cameroon, Gabon
-
-!Name a country whose listed English name contains the letters OR together.
-Portugal, South Korea, North Korea | Norway, Singapore | Morocco, Georgia, El Salvador, Ecuador | Timor-Leste, Jordan, North Macedonia | Andorra, Equatorial Guinea | Comoros
-
-!Name a country whose listed English name contains the letters RA together.
-France, Brazil, Australia | Saudi Arabia, Israel | Iran, Iraq, Ukraine, United Arab Emirates | Honduras, Nicaragua, Paraguay | Federated States of Micronesia, Bahrain | Andorra, Democratic Republic of the Congo, Sierra Leone, Central African Republic
-
-!Name a country whose listed English name contains the letters LA together.
-Ireland, New Zealand, Finland | Iceland, Poland | Switzerland, Netherlands, Thailand, Venezuela | Malaysia, Bangladesh, Sri Lanka | Laos, Belarus | Latvia, Guatemala, Solomon Islands, Marshall Islands, Palau, Angola, Malawi
-
-!Name a country whose listed English name contains the letters MA together.
-Germany, Denmark, Jamaica | Malaysia, Romania | Myanmar, Malta, Bahamas, Panama | Guatemala, Marshall Islands, Maldives | Oman, North Macedonia | San Marino, Madagascar, Somalia, Malawi, Mauritania, Mali, Mauritius
-
-!Name a country whose listed English name contains the letters NE together.
-New Zealand, Netherlands, Indonesia | Philippines, Ukraine | Venezuela, Nepal, Saint Kitts and Nevis, Saint Vincent and the Grenadines | Papua New Guinea, Federated States of Micronesia, Brunei | Montenegro, Senegal | Sierra Leone, Guinea, Guinea-Bissau, Equatorial Guinea
-
-!Name a country whose listed English name contains the letters NI together.
+Name a country whose listed English name contains the letters NI together.
 United States, United Kingdom, Romania | United Arab Emirates, Afghanistan | Nigeria, Tunisia, Armenia, Slovenia | Lithuania, Estonia, Dominican Republic | Nicaragua, Trinidad and Tobago | Dominica, Turkmenistan, Bosnia and Herzegovina, North Macedonia, Albania, Tanzania, Eswatini, Mauritania, Niger, Benin
 
-!Name a country whose listed English name contains two or more occurrences of the letter A.
+Name a country whose listed English name contains two or more occurrences of the letter A.
 Japan, Canada, Australia, South Africa | Argentina, New Zealand, Austria, Saudi Arabia | Pakistan, Thailand, Jamaica, Malaysia, Romania, Croatia | Qatar, United Arab Emirates, Afghanistan, Algeria, Bangladesh, Sri Lanka | Kazakhstan, Myanmar, Cambodia, Bulgaria, Armenia | Azerbaijan, Slovakia, Lithuania, Latvia, Malta, Bahamas, Costa Rica, Panama, Guatemala, El Salvador, Nicaragua, Paraguay, Guyana, Trinidad and Tobago, Barbados, Grenada, Saint Lucia, Saint Kitts and Nevis, Saint Vincent and the Grenadines, Antigua and Barbuda, Papua New Guinea, Samoa, Vanuatu, Marshall Islands, Palau, Federated States of Micronesia, Bahrain, Tajikistan, Bosnia and Herzegovina, North Macedonia, Albania, Andorra, San Marino, Angola, Namibia, Botswana, Zambia, Madagascar, Tanzania, Uganda, Ghana, Somalia, Rwanda, Malawi, Guinea-Bissau, Equatorial Guinea, Mauritania, Burkina Faso, Central African Republic, Gambia
 
-!Name a country whose listed English name contains two or more occurrences of the letter E.
+Name a country whose listed English name contains two or more occurrences of the letter E.
 United States, Greece, New Zealand | Sweden, Netherlands | Venezuela, United Arab Emirates, Belize, Saint Vincent and the Grenadines | Papua New Guinea, Federated States of Micronesia, Timor-Leste | Yemen, Bosnia and Herzegovina | Montenegro, Liechtenstein, Holy See, Democratic Republic of the Congo, Republic of the Congo, Senegal, Eritrea, Sierra Leone, Equatorial Guinea, Central African Republic, Côte d’Ivoire, Cabo Verde, Seychelles
 
-!Name a country whose listed English name contains two or more occurrences of the letter I.
-United Kingdom, India, Saudi Arabia, Indonesia | Philippines, United Arab Emirates, Nigeria, Ethiopia | Tunisia, Lithuania, Haiti, Dominican Republic, Bolivia, Trinidad and Tobago | Saint Lucia, Saint Kitts and Nevis, Saint Vincent and the Grenadines, Dominica, Fiji, Kiribati | Federated States of Micronesia, Tajikistan, Bosnia and Herzegovina, Liechtenstein, Democratic Republic of the Congo | Namibia, Djibouti, Eswatini, Liberia, Guinea-Bissau, Equatorial Guinea, Mauritania, Central African Republic, Côte d’Ivoire, Mauritius
-
-!Name a country whose listed English name contains two or more occurrences of the letter O.
-South Korea, North Korea, Colombia | Morocco, Mongolia | Trinidad and Tobago, Solomon Islands, Federated States of Micronesia, Bosnia and Herzegovina | Montenegro, North Macedonia, Moldova | Monaco, Democratic Republic of the Congo | Republic of the Congo, Lesotho, Togo, Cameroon, Comoros, São Tomé and Príncipe
-
-!Name a country whose listed English name contains two or more occurrences of the letter N.
+Name a country whose listed English name contains two or more occurrences of the letter N.
 United Kingdom, Argentina, New Zealand | Finland, Netherlands | Indonesia, Afghanistan, Dominican Republic, Trinidad and Tobago | Saint Kitts and Nevis, Saint Vincent and the Grenadines, Antigua and Barbuda | Papua New Guinea, Solomon Islands | Lebanon, Turkmenistan, Bosnia and Herzegovina, Montenegro, North Macedonia, Liechtenstein, San Marino, Tanzania, Benin, Central African Republic, São Tomé and Príncipe
 
-!Name a country whose listed English name has exactly 5 letters, ignoring spaces and punctuation.
+Name a country whose listed English name has exactly 5 letters.
 China, Japan, India | Italy, Spain | Egypt, Chile, Qatar, Kenya | Libya, Sudan, Nepal | Malta, Haiti | Samoa, Tonga, Palau, Nauru, Yemen, Syria, Ghana, Niger, Benin, Gabon
 
-!Name a country whose listed English name has exactly 6 letters, ignoring spaces and punctuation.
+Name a country whose listed English name has exactly 6 letters.
 France, Brazil, Canada, Mexico | Russia, Greece, Norway, Sweden | Poland, Turkey, Israel, Serbia, Latvia, Cyprus | Belize, Panama, Guyana, Tuvalu, Brunei, Bhutan | Kuwait, Jordan, Monaco, Angola, Zambia | Uganda, Rwanda, Malawi, Guinea, Gambia
 
-!Name a country whose listed English name has exactly 7 letters, ignoring spaces and punctuation.
+Name a country whose listed English name has exactly 7 letters.
 Germany, Ireland, Denmark, Finland | Iceland, Austria, Belgium, Vietnam | Ukraine, Jamaica, Romania, Czechia, Hungary, Croatia | Nigeria, Morocco, Tunisia, Algeria, Myanmar, Belarus | Georgia, Armenia, Estonia, Bahamas, Ecuador | Bolivia, Uruguay, Grenada, Vanuatu, Bahrain, Lebanon, Albania, Moldova, Andorra, Holy See, Namibia, Senegal, Somalia, Eritrea, Burundi, Lesotho, Liberia, Comoros
 
-!Name a country whose listed English name has exactly 8 letters, ignoring spaces and punctuation.
-Portugal, Pakistan, Thailand | Colombia, Malaysia | Ethiopia, Sri Lanka, Mongolia, Cambodia | Bulgaria, Slovakia, Slovenia | Honduras, Paraguay | Suriname, Barbados, Dominica, Kiribati, Maldives, Botswana, Zimbabwe, Tanzania, Djibouti, Eswatini, Cameroon
-
-!Name a country whose listed English name has exactly 10 letters, ignoring spaces and punctuation.
-South Korea, North Korea, New Zealand | Bangladesh, Kazakhstan | Azerbaijan, Uzbekistan, Luxembourg, El Salvador | Saint Lucia, Timor-Leste, Tajikistan | Kyrgyzstan, Montenegro | Mozambique, Madagascar, South Sudan, Mauritania, Seychelles
-
-!Name a country whose listed English name ends in A.
+Name a country whose listed English name ends in A.
 China, India, Canada, Australia | Russia, South Africa, Argentina, South Korea | North Korea, Austria, Saudi Arabia, Indonesia, Cuba, Jamaica | Colombia, Venezuela, Malaysia, Romania, Czechia, Croatia | Serbia, Nigeria, Kenya, Ethiopia, Tunisia | Algeria, Libya, Sri Lanka, Mongolia, Cambodia, Bulgaria, Georgia, Armenia, Slovakia, Slovenia, Lithuania, Latvia, Estonia, Malta, Costa Rica, Panama, Guatemala, Nicaragua, Bolivia, Guyana, Grenada, Saint Lucia, Antigua and Barbuda, Dominica, Papua New Guinea, Samoa, Tonga, Federated States of Micronesia, Syria, Bosnia and Herzegovina, North Macedonia, Albania, Moldova, Andorra, Angola, Namibia, Botswana, Zambia, Tanzania, Uganda, Ghana, Somalia, Eritrea, Rwanda, Liberia, Guinea, Equatorial Guinea, Mauritania, Gambia
 
-!Name a country whose listed English name ends in E.
-France, Greece, Ukraine | Chile, Singapore | Belize, Suriname, Timor-Leste, Holy See | Zimbabwe, Mozambique, Sierra Leone | Côte d’Ivoire, Cabo Verde | São Tomé and Príncipe
-
-!Name a country whose listed English name ends in N.
-Japan, Spain, Sweden | Iran, Pakistan | Afghanistan, Sudan, Kazakhstan, Azerbaijan | Uzbekistan, Bhutan, Yemen | Oman, Bahrain | Jordan, Lebanon, Tajikistan, Kyrgyzstan, Turkmenistan, Liechtenstein, South Sudan, Benin, Cameroon, Gabon
-
-!Name a country whose listed English name ends in S.
+Name a country whose listed English name ends in S.
 United States, Netherlands, Philippines | United Arab Emirates, Laos | Belarus, Cyprus, Bahamas, Honduras | Barbados, Saint Kitts and Nevis, Saint Vincent and the Grenadines | Solomon Islands, Marshall Islands | Maldives, Comoros, Mauritius, Seychelles
 
-!Name a country whose listed English name ends in IA.
-India, Australia, Russia, Austria | Saudi Arabia, Indonesia, Colombia, Malaysia | Romania, Czechia, Croatia, Serbia, Nigeria, Ethiopia | Tunisia, Algeria, Mongolia, Cambodia, Bulgaria, Georgia | Armenia, Slovakia, Slovenia, Lithuania, Latvia | Estonia, Bolivia, Saint Lucia, Federated States of Micronesia, Syria, North Macedonia, Albania, Namibia, Zambia, Tanzania, Somalia, Liberia, Mauritania, Gambia
-
-!Name a country whose listed English name contains more than one word.
+Name a country whose listed English name contains more than one word.
 United States, United Kingdom, South Africa, South Korea | North Korea, New Zealand, Saudi Arabia, United Arab Emirates | Sri Lanka, Dominican Republic, Costa Rica, El Salvador, Trinidad and Tobago, Saint Lucia | Saint Kitts and Nevis, Saint Vincent and the Grenadines, Antigua and Barbuda, Papua New Guinea, Solomon Islands, Marshall Islands | Federated States of Micronesia, Bosnia and Herzegovina, North Macedonia, San Marino, Holy See | Democratic Republic of the Congo, Republic of the Congo, South Sudan, Sierra Leone, Equatorial Guinea, Burkina Faso, Central African Republic, Côte d’Ivoire, Cabo Verde, São Tomé and Príncipe
 
-!Name a country whose listed English name starts with A, B or C.
-China, Brazil, Canada, Australia | Argentina, Austria, Belgium, Cuba | Colombia, Chile, Czechia, Croatia, Afghanistan, Algeria | Bangladesh, Cambodia, Belarus, Bulgaria, Armenia, Azerbaijan | Cyprus, Belize, Bahamas, Costa Rica, Bolivia | Barbados, Antigua and Barbuda, Brunei, Bhutan, Bahrain, Bosnia and Herzegovina, Albania, Andorra, Angola, Botswana, Burundi, Chad, Burkina Faso, Benin, Cameroon, Central African Republic, Côte d’Ivoire, Cabo Verde, Comoros
-
-!Name a country whose listed English name starts with D, E, F, G or H.
-France, Germany, Egypt, Greece | Denmark, Finland, Hungary, Ethiopia | Georgia, Estonia, Haiti, Dominican Republic, Guatemala, Honduras | El Salvador, Ecuador, Guyana, Grenada, Dominica, Fiji | Federated States of Micronesia, Holy See, Democratic Republic of the Congo, Ghana, Eritrea | Djibouti, Eswatini, Guinea, Guinea-Bissau, Equatorial Guinea, Gabon, Gambia
-
-!Name a country whose listed English name starts with I, J, K, L, M or N.
-Japan, India, Italy, Mexico | Ireland, North Korea, New Zealand, Norway | Iceland, Netherlands, Israel, Iran, Iraq, Indonesia | Jamaica, Malaysia, Nigeria, Kenya, Morocco, Libya | Nepal, Kazakhstan, Mongolia, Myanmar, Laos | Lithuania, Latvia, Luxembourg, Malta, Nicaragua, Marshall Islands, Nauru, Kiribati, Maldives, Kuwait, Jordan, Lebanon, Kyrgyzstan, Montenegro, North Macedonia, Moldova, Monaco, Liechtenstein, Namibia, Mozambique, Madagascar, Malawi, Lesotho, Liberia, Mauritania, Mali, Niger, Mauritius
-
-!Name a US state whose listed English name has eight or more letters.
+Name a US state whose listed English name has eight or more letters.
 California, Washington, Colorado, Illinois | Massachusetts, Pennsylvania, Michigan, New Jersey | Virginia, North Carolina, South Carolina, Tennessee, Kentucky, Louisiana | New Mexico, Oklahoma, Mississippi, Wisconsin, Minnesota, Maryland | Missouri, Connecticut, South Dakota, North Dakota, Nebraska | Arkansas, West Virginia, New Hampshire, Delaware, Rhode Island
 
-!Name a US state whose listed English name contains two or more occurrences of the letter A.
-California, Hawaii, Alaska | Nevada, Arizona | Massachusetts, Pennsylvania, North Carolina, South Carolina | Louisiana, Oklahoma, Alabama | Indiana, Maryland | Kansas, South Dakota, North Dakota, Nebraska, Arkansas, Montana, Delaware
-
-!Name a US state whose listed English name ends in A.
-California, Florida, Alaska | Nevada, Arizona | Pennsylvania, Georgia, Virginia, North Carolina | South Carolina, Louisiana, Oklahoma | Alabama, Minnesota | Indiana, Iowa, South Dakota, North Dakota, Nebraska, Montana, West Virginia
-
-!Name a US state whose listed English name starts with I, J, K, L, M or N.
-New York, Nevada, Illinois | Massachusetts, Michigan | New Jersey, North Carolina, Kentucky, Louisiana | New Mexico, Mississippi, Minnesota | Indiana, Maryland | Missouri, Iowa, Kansas, Maine, North Dakota, Nebraska, Idaho, Montana, New Hampshire
-
-!Name a US state whose listed English name does not contain the letter W.
-California, Texas, Florida, Alaska | Nevada, Arizona, Colorado, Illinois | Massachusetts, Pennsylvania, Ohio, Michigan, Georgia, Virginia | North Carolina, South Carolina, Tennessee, Kentucky, Louisiana, Oregon | Oklahoma, Alabama, Mississippi, Minnesota, Indiana | Maryland, Missouri, Kansas, Utah, Maine, Connecticut, South Dakota, North Dakota, Nebraska, Arkansas, Idaho, Montana, Vermont, Rhode Island
-
-!Name a US state whose listed English name does not contain the letter E.
+Name a US state whose listed English name does not contain the letter E.
 California, Florida, Hawaii, Alaska | Washington, Arizona, Colorado, Illinois | Ohio, Michigan, Virginia, North Carolina, South Carolina, Louisiana | Oklahoma, Alabama, Mississippi, Wisconsin, Indiana, Maryland | Missouri, Iowa, Kansas, Utah, South Dakota | North Dakota, Arkansas, Idaho, Montana, Wyoming
-
-!Name a US state whose listed English name does not contain the letter I.
-New York, Texas, Alaska | Nevada, Colorado | Massachusetts, New Jersey, Tennessee, Kentucky | Oregon, Oklahoma, Alabama | Maryland, Kansas | Utah, South Dakota, North Dakota, Nebraska, Arkansas, Montana, Vermont, Delaware
-
-!Name a US state whose listed English name does not contain the letter O.
-Texas, Hawaii, Alaska | Nevada, Massachusetts | Pennsylvania, Michigan, New Jersey, Virginia | Tennessee, Kentucky, Alabama | Mississippi, Indiana | Maryland, Kansas, Utah, Maine, Nebraska, Arkansas, West Virginia, New Hampshire, Delaware
-
-!Name a US state whose listed English name does not contain the letter N.
-Texas, Florida, Hawaii | Alaska, Colorado | Massachusetts, Ohio, Georgia, Oklahoma | Alabama, Mississippi, Missouri | Iowa, Utah | South Dakota, Idaho, Delaware
-
-!Name a US state whose listed English name does not contain the letter S.
-California, New York, Florida | Hawaii, Nevada | Arizona, Colorado, Ohio, Michigan | Georgia, Virginia, North Carolina | Kentucky, Oregon | New Mexico, Oklahoma, Alabama, Indiana, Maryland, Iowa, Utah, Maine, Connecticut, North Dakota, Idaho, Montana, Vermont, Delaware, Wyoming
-
-!Name a US state whose listed English name does not contain the letter T.
-California, New York, Florida, Hawaii | Alaska, Nevada, Arizona, Colorado | Illinois, Pennsylvania, Ohio, Michigan, New Jersey, Georgia | Virginia, Louisiana, Oregon, New Mexico, Oklahoma, Alabama | Mississippi, Wisconsin, Indiana, Maryland, Missouri | Iowa, Kansas, Maine, Nebraska, Arkansas, Idaho, New Hampshire, Delaware, Rhode Island, Wyoming
 
 [Pop Culture & Entertainment]
 Name a movie where the main character is an animal that can talk.
@@ -632,27 +234,13 @@ Bowser, Ganondorf, Dr. Eggman=Dr. Robotnik | Sephiroth, GLaDOS | Joker, M. Bison
 Name a TV show with a one-word title that aired for at least five seasons.
 Friends, Seinfeld, Lost | Supernatural, Dexter | Cheers, Frasier, Arrow, House | Shameless, Vikings, Fargo | Smallville, Psych, Monk | Farscape, Babylon 5, Columbo
 
-Name a musical or stage play that was adapted into a major film.
-Hamilton, Wicked, The Phantom of the Opera | Les Miserables, Grease | Chicago, West Side Story, Cats, Mamma Mia! | Rent, Sweeney Todd, Into the Woods | Little Shop of Horrors, Cabaret, Hairspray | Hedwig and the Angry Inch, Reefer Madness, Newsies
-
-Name a fictional detective or investigator.
-Sherlock Holmes, Batman, Scooby-Doo | Nancy Drew, Hercule Poirot | Inspector Gadget, Columbo, Veronica Mars, Jessica Fletcher | Miss Marple, Sam Spade, Philip Marlowe | Benoit Blanc, Monk, Shawn Spencer | Auguste Dupin, Father Brown, Dirk Gently
 
 [Geography & Landmarks]
 Name an island nation.
 Japan, United Kingdom, Australia | Iceland, Cuba | Madagascar, New Zealand, Ireland, Jamaica | Sri Lanka, Singapore, Fiji | Malta, Bahrain, Seychelles | Tuvalu, Nauru, Palau
 
-Name a famous waterfall.
-Niagara Falls, Victoria Falls, Angel Falls | Iguazu Falls, Yosemite Falls | Multnomah Falls, Gullfoss, Dettifoss, Sutherland Falls | Kaieteur Falls, Plitvice Waterfalls, Rhine Falls | Havasu Falls, Jog Falls, Tugela Falls | Browne Falls, Olo'upena Falls, Ban Gioc Falls
-
 Name a mountain range outside of North America and Asia.
 Andes, Alps, Ural Mountains | Atlas Mountains, Pyrenees | Dolomites, Carpathian Mountains, Scottish Highlands, Southern Alps | Pennines, Drakensberg, Apennines | Caucasus Mountains, Scandinavian Mountains, Grampians | Rwenzori Mountains, Simien Mountains, Transantarctic Mountains
-
-Name a U.S. state that borders only one other U.S. state.
-Maine | Alaska, Hawaii | Florida, California | Washington, New York | Rhode Island, Delaware | Michigan, New Hampshire
-
-Name a strait or narrow body of water separating two landmasses.
-Strait of Gibraltar, Bering Strait, English Channel | Strait of Hormuz, Strait of Malacca | Bosphorus, Dardanelles, Taiwan Strait, Cook Strait | Strait of Magellan, Bass Strait, Bab-el-Mandeb | Torres Strait, Davis Strait, Messina Strait | Sunda Strait, Kattegat, Skagerrak
 
 [Science & Human Body]
 Name a bone in the human body.
@@ -687,9 +275,6 @@ Name a currency currently in use around the world.
 United States dollar, Euro, Japanese yen | British pound, Canadian dollar | Swiss franc, Indian rupee, Australian dollar, Mexican peso | South Korean won, Brazilian real, Swedish krona | Thai baht, Polish zloty, Israeli shekel | Hungarian forint, Bangladeshi taka, Botswanan pula
 
 [Everyday Things & Wordplay]
-Name a pasta shape.
-Spaghetti, Macaroni, Penne | Fettuccine, Lasagna | Fusilli, Rigatoni, Farfalle=Bowtie pasta, Linguine | Tortellini, Orzo, Tagliatelle | Cavatappi, Bucatini, Pappardelle | Orecchiette, Trofie, Strozzapreti
-
 Name a card game played with a standard 52-card deck.
 Poker, Blackjack, Go Fish | Solitaire, Uno | War, Crazy Eights, Hearts, Spades | Rummy, Bridge, Gin Rummy | Euchre, Cribbage, Old Maid | Canasta, Pinochle, Baccarat
 
