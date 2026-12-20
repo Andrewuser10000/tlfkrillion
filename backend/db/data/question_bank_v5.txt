@@ -379,9 +379,6 @@ Name a famous mathematical paradox.
 Zeno's paradoxes, Monty Hall problem, Birthday paradox | Grandfather paradox, Barber paradox | Russell's paradox, Ship of Theseus, Achilles and the tortoise, Simpson's paradox | Gabriel's horn, Hilbert's paradox of the Grand Hotel, St. Petersburg paradox, Braess's paradox | Newcomb's paradox, Coastline paradox, Two envelopes problem | Skolem's paradox, Smale's paradox, Potato paradox
 
 [Geography]
-Name a capital city in South America.
-Buenos Aires, Brasilia, Lima | Santiago, Bogota | Caracas, Quito, Montevideo, La Paz | Sucre, Asuncion, Georgetown, Paramaribo | Cayenne | Stanley | Grytviken
-
 Name a mountain peak over 8,000 meters (an eight-thousander).
 Mount Everest, K2, Kangchenjunga | Lhotse, Makalu | Cho Oyu, Dhaulagiri, Manaslu, Nanga Parbat | Annapurna, Gasherbrum I, Broad Peak, Gasherbrum II | Shishapangma | Hidden Peak | Chogori
 
