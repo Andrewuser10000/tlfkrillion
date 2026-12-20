@@ -102,6 +102,8 @@ class GameRooms:
             await self.start_room(user, payload.get("code"))
         elif action == "game.answer":
             await self.submit_answer(user, payload.get("code"), payload.get("answer"))
+        elif action == "game.next":
+            await self.next_round(user, payload.get("code"))
         elif action == "game.leave":
             await self.leave_room(user, payload.get("code"))
         elif action == "game.finish":
@@ -414,6 +416,14 @@ class GameRooms:
         if room["status"] == "playing" and round_complete:
             self._schedule_advance(room)
 
+    async def next_round(self, user: dict[str, Any], raw_code: Any) -> None:
+        room = self._find_room(raw_code)
+        if room is None or room["status"] != "playing" or user["id"] not in room["players"]:
+            return
+        if room["mode"] == "multiplayer" or not all(p["answered"] for p in room["players"].values()):
+            return
+        await self._advance(room["code"], room["round"], delay=0)
+
     async def leave_room(self, user: dict[str, Any], raw_code: Any) -> None:
         room = self._find_room(raw_code)
         if room is None or user["id"] not in room["players"]:
@@ -526,6 +536,7 @@ class GameRooms:
         if delay > 0:
             await asyncio.sleep(delay)
         room = self.rooms.get(code)
+
         if room is None or room["status"] != "playing" or room["round"] != expected_round:
             return
         if room["timer"] is not None:
@@ -653,6 +664,7 @@ class GameRooms:
                 room["mode"] != "multiplayer"
                 and all(p["answered"] for p in room["players"].values())
             )
+
         if snapshot["status"] == "finished":
             snapshot["timed_out"] = room["timed_out"]
             snapshot["void"] = room["void"]
