@@ -87,6 +87,9 @@ export type WsMessage =
       deadline?: number | null;
       paused?: boolean;
       remaining_seconds?: number;
+      paused?: boolean;
+      remaining_seconds?: number;
+      waiting_for_next?: boolean;
       timed_out?: boolean;
       void?: boolean;
       rewards?: { id: number; before: number; elo: number; change: number; rank: Rank; unlocked: string[]; unlocked_skins?: Skin[]; outcome: number }[];
