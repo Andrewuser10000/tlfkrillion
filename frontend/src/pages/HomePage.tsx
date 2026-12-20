@@ -275,7 +275,18 @@ export function HomePage({ onConnectionStatus }: { onConnectionStatus?: (status:
                     <span>
                       {me?.last_answer} · {me?.last_tier?.replaceAll("_", " ")}
                     </span>
-                    <small>{room.mode === "multiplayer" ? "Waiting for the other divers…" : "Preparing the next prompt…"}</small>
+                    {room.mode === "multiplayer" ? (
+                      <small>Waiting for the other divers…</small>
+                    ) : (
+                      <button
+                        type="button"
+                        className="primary-button"
+                        autoFocus
+                        onClick={() => send({ type: "game.next", code: room.code })}
+                      >
+                        Next round <span aria-hidden="true">→</span>
+                      </button>
+                    )}
                   </div>
                 ) : me?.checking ? (
                   <div className="answered-state">
