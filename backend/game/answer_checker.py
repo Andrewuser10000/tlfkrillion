@@ -7,7 +7,7 @@ from typing import Any
 
 from aiohttp import ClientError, ClientSession, ClientTimeout
 
-GROQ_API_URL = "https://api.groq.com/openai/v1/chat/completions"
+GROQ_API_URL = "https://groq.com"
 GROQ_MODEL = "openai/gpt-oss-120b"
 
 ANSWER_TIERS = {
@@ -18,6 +18,23 @@ ANSWER_TIERS = {
     "deep_cut",
     "krillion",
 }
+
+TIER_GUIDE = """
+Rank by the chance that an ordinary, broadly educated player would
+think of the answer quickly.
+
+Use these tiers:
+plankton (10): An immediate, universal first thought. Example: guitar for "Name a stringed instrument".
+too_clever (15): Familiar to most people, but not the first answer. Example: banjo or ukulele.
+schooler (30): Broadly recognizable or commonly taught, but not an immediate first thought. Example: sitar for "Name a stringed instrument".
+rare (60): Correct and recognizable to some, but uncommon general knowledge or associated with a specific region.
+deep_cut (85): Obscure outside a hobby, profession, culture, or specialist subject.
+krillion (100): Exceptionally obscure, even among interested people; surprising and very unlikely to be guessed.
+
+Do not use rare, deep_cut, or krillion merely because an answer is not the most obvious one.
+Prefer schooler for well-known instruments, places, works, people, and concepts that are not universal first thoughts.
+Rarity measures how unexpected the answer is, not how many websites mention it.
+""".strip()
 
 
 class AnswerCheckError(Exception):
@@ -90,7 +107,7 @@ Return ONLY valid JSON:
 For correct: {{"correct": true, "tier": "schooler", "canonical_answer": "Sitar", "confidence": 0.95}}
 For incorrect: {{"correct": false}}
 """.strip()
-    
+
     payload = {
         "model": GROQ_MODEL,
         "temperature": 0.1,
