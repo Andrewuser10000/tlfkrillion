@@ -87,8 +87,6 @@ export type WsMessage =
       deadline?: number | null;
       paused?: boolean;
       remaining_seconds?: number;
-      paused?: boolean;
-      remaining_seconds?: number;
       waiting_for_next?: boolean;
       timed_out?: boolean;
       void?: boolean;
