@@ -554,5 +554,116 @@ Polar bear, Penguin, Seal | Walrus, Arctic fox | Reindeer, Narwhal, Beluga whale
 Name an invertebrate (an animal without a backbone).
 Spider, Octopus, Worm=Earthworm | Jellyfish, Crab | Bee, Butterfly, Squid, Snail | Lobster, Starfish, Scorpion, Ant | Sponge, Coral, Clam | Tardigrade, Horseshoe crab, Nautilus
 
-Name a nocturnal animal.
-Owl, Bat, Raccoon | Fox, Hedgehog | Opossum, Badger, Coyote, Hamster | Sugar glider, Skunk, Fireflies, Gecko | Tarsier, Aye-aye, Kiwi | Pangolin, Kinkajou, Potto
+[Science]
+Name a blood type in the ABO and Rh systems.
+O positive, A positive, O negative | B positive, AB positive | A negative, B negative | AB negative | Rh null=Golden blood | Bombay blood group=hh blood group
+
+Name a type of white blood cell or immune cell.
+White blood cell=Leukocyte, T cell, B cell | Macrophage, Neutrophil | Lymphocyte, Natural killer cell, Monocyte, Eosinophil | Basophil, Dendritic cell, Mast cell | Phagocyte, Plasma cell | Langerhans cell, Kupffer cell, Microglia
+
+Name a noble gas or halogen on the periodic table.
+Helium, Neon, Chlorine | Fluorine, Argon | Krypton, Xenon, Bromine, Iodine | Radon, Astatine, Oganesson | Tennessine | Ununoctium
+
+Name a moon of Jupiter or Saturn.
+Europa, Titan, Io | Ganymede, Callisto | Enceladus, Rhea, Mimas, Hyperion | Iapetus, Tethys, Dione, Phoebe | Amalthea, Miranda, Pan | Prometheus, Pandora, Methone
+
+Name a state of matter or phase transition.
+Solid, Liquid, Gas | Plasma, Melting | Freezing, Evaporation, Condensation, Sublimation | Deposition, Bose-Einstein condensate, Superfluid | Quark-gluon plasma, Degenerate matter, Time crystal | Rydberg polaron, Fermionic condensate, Supercritical fluid
+
+[Mathematics]
+Name a famous irrational number or mathematical constant.
+Pi, Golden ratio=Phi, Euler's number=e | Square root of 2 | Square root of 3, Square root of 5 | Tau, Silver ratio | Apery's constant, Catalan's constant | Khinchin's constant, Conway's constant, Plastic ratio
+
+Name a type of graph or chart used to display data.
+Bar chart, Pie chart, Line graph | Scatter plot, Histogram | Box plot, Venn diagram, Area chart, Heat map | Gantt chart, Radar chart, Tree map, Bubble chart | Sankey diagram, Violin plot, Waterfall chart | Candlestick chart, Smith chart, Nomogram
+
+Name a property of addition or multiplication in algebra.
+Commutative property, Associative property, Distributive property | Identity property, Inverse property | Zero property of multiplication, Closure property, Reflexive property | Symmetric property, Transitive property, Substitution property | Trichotomy property, Cancellation property | Idempotent law, Absorption law, De Morgan's laws
+
+Name a type of function in algebra or calculus.
+Linear function, Quadratic function, Exponential function | Logarithmic function, Cubic function | Polynomial function, Rational function, Absolute value function, Step function | Piecewise function, Square root function, Reciprocal function | Gamma function, Zeta function, Bessel function | Weierstrass function, Dirichlet function, Cantor function
+
+Name a famous female mathematician or computer scientist.
+Ada Lovelace, Katherine Johnson, Grace Hopper | Emmy Noether, Hypatia | Maryam Mirzakhani, Sophie Germain, Sofia Kovalevskaya, Dorothy Vaughan | Mary Jackson, Margaret Hamilton, Florence Nightingale | Karen Uhlenbeck, Julia Robinson, Maria Gaetana Agnesi | Émilie du Châtelet, Radia Perlman, Shakuntala Devi
+
+[History]
+Name a famous ship or vessel from space exploration.
+Apollo 11, Space Shuttle Challenger, Sputnik 1 | Voyager 1, International Space Station=ISS | Apollo 13, Space Shuttle Columbia, Hubble Space Telescope, Vostok 1 | Voyager 2, Cassini, New Horizons, Crew Dragon | Mir, Skylab, Friendship 7 | Luna 2, Venera 7, Hayabusa
+
+Name a famous speech or document in American history.
+Declaration of Independence, U.S. Constitution, Bill of Rights | Emancipation Proclamation, Gettysburg Address | I Have a Dream, Articles of Confederation, Federalist Papers, Monroe Doctrine | Mayflower Compact, Seneca Falls Declaration, Common Sense | Truman Doctrine, Marshall Plan, Farewell Address | Morrill Land-Grant Act, Northwest Ordinance, Wilmot Proviso
+
+Name a famous ancient Roman emperor.
+Julius Caesar, Augustus, Nero | Caligula, Marcus Aurelius | Constantine the Great, Trajan, Hadrian, Claudius | Tiberius, Diocletian, Vespasian, Commodus | Titus, Septimius Severus, Antoninus Pius | Caracalla, Aurelian, Justinian I
+
+Name a famous historical clock, calendar, or timekeeping device.
+Sundial, Hourglass, Big Ben | Atomic clock, Stopwatch | Grandfather clock, Pocket watch, Water clock, Mayan calendar | Julian calendar, Gregorian calendar, Antikythera mechanism | Cuckoo clock, Pendulum clock, Marine chronometer | Astrolabe, Nocturnal, Incense clock
+
+[Pop Culture]
+Name a character from SpongeBob SquarePants.
+SpongeBob SquarePants, Patrick Star, Squidward Tentacles | Mr. Krabs, Sandy Cheeks | Plankton, Gary the Snail, Mrs. Puff, Pearl Krabs | Karen Plankton, Larry the Lobster, Mermaid Man, Barnacle Boy | Flying Dutchman, King Neptune, Patchy the Pirate | Man Ray, Dirty Bubble, Squilliam Fancyson
+
+Name a Pixar villain.
+Syndrome, Lotso, Hopper | Randall Boggs, Sid Phillips | Ernesto de la Cruz, Charles Muntz, Auto, Waternoose | Emperor Zurg, Chick Hicks, Chef Skinner | Evelyn Deavor, Stinky Pete, Mor'du | Miles Axlerod, Gabby Gabby, Thunderclap
+
+Name a video game where you build or manage a town, city, or farm.
+Minecraft, Animal Crossing, Stardew Valley | SimCity, The Sims | Cities Skylines, RollerCoaster Tycoon, Terraria, Harvest Moon | Factorio, RimWorld, Zoo Tycoon, Dwarf Fortress | Frostpunk, Banished, Tropico | Planet Coaster, Oxygen Not Included, Satisfactory
+
+Name a character from the Mario franchise.
+Mario, Luigi, Princess Peach | Bowser, Yoshi | Toad, Wario, Waluigi, Donkey Kong | Princess Daisy, Rosalina, Bowser Jr., Koopa Troopa | Shy Guy, Boo, Birdo, Lakitu | Kamek, Petey Piranha, Geno
+
+Name a movie featuring time travel.
+Back to the Future, Avengers Endgame, The Terminator | Interstellar, Looper | Donnie Darko, Bill & Ted's Excellent Adventure, About Time, Twelve Monkeys | The Time Machine, Tenet, Click, X-Men Days of Future Past | Predestination, Primer, Hot Tub Time Machine | La Jetée, Time Bandits, Frequency
+
+[Literature]
+Name a character from Alice's Adventures in Wonderland.
+Alice, Cheshire Cat, Mad Hatter | Queen of Hearts, White Rabbit | Caterpillar, March Hare, Tweedledum, Tweedledee | Dormouse, Jabberwock, Red Queen, White Queen | Mock Turtle, Gryphon, King of Hearts | Knave of Hearts, Humpty Dumpty, Duchess
+
+Name a famous dystopian or science fiction author.
+George Orwell, Ray Bradbury, Isaac Asimov | H.G. Wells, Jules Verne | Aldous Huxley, Margaret Atwood, Suzanne Collins, Philip K. Dick | Frank Herbert, Ursula K. Le Guin, Arthur C. Clarke, Octavia E. Butler | Lois Lowry, Kurt Vonnegut, William Gibson | Stanislaw Lem, Yevgeny Zamyatin, Neal Stephenson
+
+Name a mythological weapon or magical artifact.
+Excalibur, Mjolnir=Thor's hammer, Pandora's box | Trident of Poseidon, Golden Fleece | Aegis, Spear of Destiny, Philosopher's Stone, Holy Grail | Cornucopia, Tarnhelm, Gungnir | Kusanagi-no-Tsurugi, Vajra, Caduceus | Ruyi Jingu Bang, Ambrosia, Draupnir
+
+Name a character from The Lord of the Rings or The Hobbit.
+Frodo Baggins, Gandalf, Gollum | Bilbo Baggins, Aragorn | Legolas, Gimli, Samwise Gamgee, Sauron | Saruman, Boromir, Merry, Pippin | Galadriel, Elrond, Smaug, Treebeard | Tom Bombadil, Éowyn, Faramir
+
+[Food & drink]
+Name a type of pastry or baked sweet.
+Croissant, Donut, Cupcake | Brownie, Cinnamon roll | Eclair, Danish, Macaron, Muffin | Baklava, Cannoli, Tart, Strudel | Profiterole, Mille-feuille, Churro, Scone | Kouign-amann, Sfogliatella, Rugelach
+
+Name a variety of chili pepper.
+Jalapeno, Habanero, Cayenne | Ghost pepper, Poblano | Carolina Reaper, Serrano, Bell pepper, Chipotle | Anaheim pepper, Scotch bonnet, Thai chili, Banana pepper | Pepperoncini, Shishito, Fresno chili | Piri piri, Aji amarillo, Rocoto
+
+Name a cooking method or kitchen technique.
+Baking, Frying, Boiling | Grilling, Roasting | Steaming, Sauteing, Broiling, Poaching | Braising, Simmering, Blanching, Smoking | Sous vide, Flambeing, Tempering | Confit, Brining, Basting
+
+Name a flavor of potato chip or savory snack.
+Original=Plain, Barbecue, Sour cream and onion | Salt and vinegar, Nacho cheese | Cool Ranch, Cheddar and sour cream, Jalapeno, Dill pickle | Honey mustard, Pizza, Sea salt and cracked pepper | Ketchup, Prawn cocktail, All-dressed | Truffle, Wasabi, Worcester sauce
+
+[Sports]
+Name a penalty or foul in American football.
+Offsides, Holding, False start | Pass interference, Facemask | Roughing the passer, Delay of game, Unsportsmanlike conduct, Intentional grounding | Encroachment, Clipping, Chop block, Neutral zone infraction | Horse-collar tackle, Targeting, Illegal formation | Tripping, Ineligible receiver downfield, Palpably unfair act
+
+Name a famous gymnast.
+Simone Biles, Nadia Comaneci, Aly Raisman | Gabby Douglas, Suni Lee | Mary Lou Retton, Kerri Strug, Shawn Johnson, Kohei Uchimura | Nastia Liukin, McKayla Maroney, Jordan Chiles, Olga Korbut | Larisa Latynina, Max Whitlock, Rebeca Andrade | Vitaly Scherbo, Svetlana Khorkina, Shannon Miller
+
+Name a type of pitch in baseball.
+Fastball, Curveball, Slider | Changeup, Knuckleball | Splitter, Sinker, Cutter, Forkball | Sweeper, Screwball, Eephus pitch | slurve, Palmball, Gyroball | Circle changeup, Four-seam fastball, Two-seam fastball
+
+[Music]
+Name a woodwind instrument.
+Flute, Clarinet, Saxophone | Oboe, Bassoon | Piccolo, Recorder, Bagpipes, Harmonica | English horn, Contrabassoon, Bass clarinet | Tin whistle, Pan flute, Fife | Shakuhachi, Duduk, Shawm
+
+Name a famous classical ballet.
+The Nutcracker, Swan Lake, Sleeping Beauty | Romeo and Juliet, Cinderella | Giselle, Don Quixote, Coppelia, Firebird | The Rite of Spring, Spartacus, La Sylphide | Petrushka, Daphnis et Chloe, Sylvia | La Bayadère, Raymonda, Les Sylphides
+
+Name a Beatles song.
+Hey Jude, Let It Be, Yesterday | Yellow Submarine, Here Comes the Sun | Come Together, Help!, Twist and Shout, Strawberry Fields Forever | Eleanor Rigby, Blackbird, In My Life, Penny Lane | A Day in the Life, Lucy in the Sky with Diamonds, Something | While My Guitar Gently Weeps, Norwegian Wood, Helter Skelter
+
+[Animals]
+Name a breed of cat.
+Siamese, Persian, Maine Coon | Sphinx=Sphynx, Ragdoll | British Shorthair, Bengal, Scottish Fold, Tabby | Abyssinian, Russian Blue, Burmese, Calico | Tortoiseshell, Munchkin, Norwegian Forest Cat | Manx, Chartreux, Devon Rex
+
+Name an animal that changes color or uses camouflage.
+Chameleon, Octopus, Cuttlefish | Squid, Arctic fox | Flounder, Gecko, Walking stick=Stick insect, Praying mantis | Snowshoe hare, Tree frog, Seahorse | Ptarmigan, Stoat=Ermine, Stonefish | Mimic octopus, Leaf-tailed gecko, Peppered moth
