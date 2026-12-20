@@ -4,3 +4,111 @@
 [Mathematics]
 Name a method of mathematical proof.
 Proof by induction=Mathematical induction=Induction, Proof by contradiction=Contradiction, Direct proof | Proof by cases=Proof by exhaustion=Exhaustive proof, Proof by contrapositive=Contrapositive | Proof by construction=Constructive proof, Proof by counterexample=Counterexample, Strong induction=Complete induction, Proof by infinite descent=Infinite descent, Proof by double counting=Double counting, Combinatorial proof, Geometric proof | Proof by bijection=Bijective proof, Proof by invariant=Invariant method, Probabilistic proof=Probabilistic method, Proof by minimal counterexample=Minimal counterexample, Proof by extremal principle=Extremal principle, Proof by parity=Parity argument, Proof by the pigeonhole principle=Pigeonhole principle, Proof by symmetry=Symmetry argument | Diagonal argument=Cantor diagonal argument, Transfinite induction, Structural induction, Noetherian induction=Well-founded induction, Proof by generating functions=Generating function proof, Proof by discharging=Discharging method, Proof by compactness=Compactness argument | Proof by forcing=Forcing argument, Proof by the polynomial method=Polynomial method, Proof by the container method=Container method, Proof by the entropy method=Entropy method
+
+[Science]
+Name a gland or part of the human endocrine system.
+Thyroid, Pituitary gland, Adrenal gland | Pancreas, Pineal gland | Hypothalamus, Ovary, Testis, Thymus | Parathyroid gland, Salivary gland, Sweat gland | Sebaceous gland, Mammary gland, Lacrimal gland | Bartholin's gland, Cowper's gland, Brunner's glands
+
+Name a unit of measurement for energy, power, or electricity.
+Watt, Volt, Calorie | Joule, Kilowatt-hour | Ampere, Ohm, Horsepower, Hertz | Electronvolt, British thermal unit=BTU, Kilocalorie | Erg, Coulomb, Farad | Tesla, Weber, Sievert
+
+Name a fossil fuel or non-renewable energy source.
+Coal, Oil=Petroleum, Natural gas | Gasoline, Diesel | Propane, Kerosene, Peat, Uranium | Butane, Jet fuel, Shale oil | Tar sands=Oil sands, Anthracite, Lignite | Bitumen, Methane hydrate, Bunker fuel
+
+Name a type of simple machine in physics.
+Lever, Pulley, Wheel and axle | Inclined plane=Ramp, Wedge | Screw | Block and tackle, Gear | Seesaw, Crowbar, Doorstop | Windlass, Capstan, Jackscrew
+
+Name a part of a flowering plant.
+Petal, Stem, Root | Leaf, Seed | Pollen, Pistil, Stamen, Thorns | Sepal, Anther, Stigma, Nectar | Ovary, Filament, Style | Ovule, Pedicel, Receptacle
+
+[Mathematics]
+Name a symbol used in mathematics or logic (besides +, -, ×, ÷, and =).
+Pi, Infinity, Square root | Percent, Greater than, Less than | Approximately equal, Not equal, Factorial, Integral | Sigma=Summation, Theta, Delta, Alpha | Empty set, Union, Intersection, For all | Therefore, Aleph-null, Nabla=Del
+
+Name a type of angle in geometry.
+Right angle, Acute angle, Obtuse angle | Straight angle, Reflex angle | Complementary angles, Supplementary angles, Vertical angles | Full angle=Complete angle, Adjacent angles, Central angle | Inscribed angle, Dihedral angle, Interior angle | Exterior angle, Coterminal angle, Solid angle
+
+Name a method or rule used in calculus.
+Chain rule, Product rule, Quotient rule | Power rule, Integration by parts | L'Hopital's rule, Fundamental theorem of calculus, U-substitution | Mean value theorem, Squeeze theorem, Implicit differentiation | Taylor series, Riemann sum, Partial fraction decomposition | Green's theorem, Divergence theorem, Leibniz integral rule
+
+Name a probability distribution in statistics.
+Normal distribution=Bell curve, Binomial distribution, Uniform distribution | Poisson distribution, Exponential distribution | Bernoulli distribution, Chi-square distribution, Student's t-distribution | Geometric distribution, Gamma distribution, Beta distribution | Log-normal distribution, Weibull distribution, Hypergeometric distribution | Cauchy distribution, Rayleigh distribution, Pareto distribution
+
+[History]
+Name a famous inventor from the 18th or 19th century.
+Thomas Edison, Alexander Graham Bell, Nikola Tesla | Benjamin Franklin, Eli Whitney | James Watt, Samuel Morse, Johannes Gutenberg, Louis Pasteur | George Washington Carver, Alfred Nobel, Karl Benz | Guglielmo Marconi, Charles Babbage, Michael Faraday | Humphry Davy, Richard Trevithick, Elias Howe
+
+Name a famous painting technique or art movement.
+Impressionism, Cubism, Surrealism | Renaissance, Pop Art | Realism, Baroque, Abstract expressionism, Pointillism | Romanticism, Gothic art, Art Nouveau, Expressionism | Fauvism, Futurism, Dadaism | Mannerism, Rococo, Chiaroscuro
+
+Name a medieval rank or title of nobility.
+King, Queen, Knight | Duke, Prince | Princess, Baron, Earl, Count | Marquis, Lord, Viscount, Squire | Archduke, Regent, Dauphin | Margrave, Palatine, Castellan
+
+Name a famous ancient monument or structure built before 500 AD.
+Great Pyramid of Giza, Colosseum, Stonehenge | Parthenon, Great Wall of China | Sphinx, Pantheon, Aqueduct of Segovia, Terracotta Army | Circus Maximus, Hagia Sophia, Temple of Karnak | Trajan's Column, Lighthouse of Alexandria, Arch of Constantine | Pont du Gard, Ziggurat of Ur, Mausoleum of Augustus
+
+[Pop Culture]
+Name a character from the Toy Story franchise.
+Woody, Buzz Lightyear, Jessie | Rex, Mr. Potato Head | Slinky Dog, Hamm, Bullseye, Bo Peep | Forky, Lotso, Aliens, Andy | Sid, Emperor Zurg, Mrs. Potato Head | Duke Caboom, Wheezy, Stinky Pete
+
+Name a movie featuring dinosaurs or prehistoric creatures.
+Jurassic Park, The Land Before Time, Ice Age | The Lost World, King Kong | Walking with Dinosaurs, Dinosaur, The Good Dinosaur, Night at the Museum | 65, Journey to the Center of the Earth, Godzilla | One Million Years B.C., Fantasia, We're Back! A Dinosaur's Story | Prehistoric Planet, Carnosaur, Valley of Gwangi
+
+Name a classic video game item or power-up.
+Super Mushroom, Fire Flower, Master Sword | Pokeball, Golden Ring | Chaos Emerald, Blue Shell, Starman=Super Star, Triforce | BFG, Portal Gun, Crowbar, Health potion | 1-Up Mushroom, Buster Sword, Energy Tank | Tanooki Suit, Ice Flower, Gravity Gun
+
+Name a famous TV talk show host (past or present).
+Jimmy Fallon, Oprah Winfrey, Jimmy Kimmel | Stephen Colbert, Conan O'Brien | Ellen DeGeneres, Johnny Carson, David Letterman, Jay Leno | Jon Stewart, Trevor Noah, Seth Meyers, Graham Norton | Larry King, Arsenio Hall, Craig Ferguson | Dick Cavett, Jack Paar, Phil Donahue
+
+Name a character from Star Trek.
+Spock, Captain Kirk, Jean-Luc Picard | Data, Worf | Uhura, Scotty, Bones=Leonard McCoy, Sulu | Geordi La Forge, William Riker, Seven of Nine, Q | Kathryn Janeway, Beverly Crusher, Quark | Elim Garak, Hikaru Sulu, Miles O'Brien
+
+[Literature]
+Name a character from Romeo and Juliet.
+Romeo, Juliet, Mercutio | Tybalt, Friar Laurence | Nurse, Benvolio, Paris | Prince Escalus, Lady Capulet, Lord Capulet | Lord Montague, Lady Montague, Rosaline | Balthasar, Abram, Apothecary
+
+Name a famous mythical or legendary sword.
+Excalibur, Sting, Anduril | Masamune, Muramasa | Sword of Gryffindor, Kusanagi, Durandal, Joyeuse | Glamdring, Orcrist, Zulfiqar | Tyrfing, Gram, Vorpal sword | Fragarach, Caladbolg, Dainsleif
+
+Name a literary device or figure of speech.
+Metaphor, Simile, Alliteration | Personification, Hyperbole | Onomatopoeia, Irony, Foreshadowing, Oxymoron | Allegory, Allusion, Symbolism, Idiom | Euphemism, Paradox, Satire | Synecdoche, Metonymy, Anaphora
+
+Name a novel by Ernest Hemingway, F. Scott Fitzgerald, or John Steinbeck.
+The Great Gatsby, Of Mice and Men, The Old Man and the Sea | The Grapes of Wrath, For Whom the Bell Tolls | A Farewell to Arms, East of Eden, The Sun Also Rises, Tender Is the Night | Cannery Row, The Pearl, This Side of Paradise | The Beautiful and Damned, In Dubious Battle, To Have and Have Not | Across the River and Into the Trees, Tortilla Flat, The Last Tycoon
+
+[Food & drink]
+Name a type of pasta dish (prepared recipe, not just the noodle shape).
+Spaghetti and meatballs, Macaroni and cheese, Lasagna | Fettuccine Alfredo, Spaghetti Carbonara | Penne alla vodka, Ravioli, Bolognese, Chicken Parmesan | Cacio e pepe, Pesto pasta, Baked ziti, Pad Thai | Beef Stroganoff, Lo Mein, Pasta Primavera | Putanesca=Pasta alla puttanesca, Aglio e olio, Pasta e fagioli
+
+Name a type of tea or herbal infusion.
+Green tea, Black tea, Chamomile | Peppermint tea, Earl Grey | Matcha, Oolong, Chai, Jasmine tea | White tea, Rooibos, Hibiscus tea, Yerba mate | English Breakfast, Darjeeling, Pu-erh | Genmaicha, Lapsang souchong, Butterfly pea flower tea
+
+Name a kind of mushroom or edible fungus.
+Portobello, Button mushroom, Shiitake | Truffle, Cremini | Chanterelle, Oyster mushroom, Morel, Porcini | Enoki, Maitake, Lion's mane | King oyster mushroom, Matsutake, Beech mushroom | Wood ear, Lobster mushroom, Puffball
+
+Name a type of sandwich.
+Grilled cheese, BLT, Peanut butter and jelly=PB&J | Club sandwich, Cheeseburger, Reuben | Philly cheesesteak, Tuna salad sandwich, Ham and cheese, Pulled pork sandwich | Meatball sub, Po' boy, Cuban sandwich, Bahn mi | Sloppy joe, Monte Cristo, French dip | Muffuletta, Croque monsieur, Pan bagnat
+
+[Sports]
+Name a basketball term or violation.
+Slam dunk, Three-pointer, Free throw | Traveling, Double dribble | Alley-oop, Rebound, Assist, Foul | Air ball, Technical foul, Shot clock violation, Goaltending | Crossover, Euro step, Fadeaway | Flagrant foul, Backcourt violation, Carrying=Palming
+
+Name a piece of equipment used in ice hockey.
+Hockey stick, Puck, Ice skates | Helmet, Goalie mask | Shin guards, Shoulder pads, Hockey net=Goal | Elbow pads, Hockey gloves, Mouthguard | Blocker, Catcher=Trapper, Zamboni | Jockstrap, Neck guard, Blade guard
+
+Name a famous track athlete or sprinter.
+Usain Bolt, Jesse Owens, Carl Lewis | Florence Griffith-Joyner, Noah Lyles | Michael Johnson, Allyson Felix, Mo Farah, Eliud Kipchoge | Haile Gebrselassie, Wilma Rudolph, Justin Gatlin, Sha'Carri Richardson | Roger Bannister, Paavo Nurmi, Emil Zatopek | Asafa Powell, Yohan Blake, Wayde van Niekerk
+
+[Music]
+Name a musical interval or scale degree.
+Octave, Major third, Perfect fifth | Minor third, Perfect fourth | Half step=Semitone, Whole step=Tone, Major seventh, Minor seventh | Tonic, Dominant, Subdominant, Tritone | Major second, Minor second, Major sixth | Minor sixth, Augmented fourth, Diminished fifth
+
+Name a song by Taylor Swift.
+Shake It Off, Blank Space, Love Story | Cruel Summer, Anti-Hero | You Belong with Me, Bad Blood, Look What You Made Me Do, Style | Cardigan, Delicate, Lavender Haze, Enchanted | All Too Well, Karma, Fortnight | Folklore, Champagne Problems, August
+
+Name a keyboard instrument (besides a standard acoustic piano).
+Organ, Synthesizer, Keyboard | Harpsichord, Accordion | Grand piano, Upright piano, Melodica, Keytar | Electric piano, Celesta, Clavichord | Pipe organ, Hammond organ, Mellotron | Ondes Martenot, Virgil clavier, Calliope
+
+[Animals]
+Name a venomous or poisonous frog or amphibian.
+Poison dart frog, Cane toad, Golden poison frog | Blue poison dart frog, Strawberry poison-dart frog | Fire salamander, Rough-skinned newt, Colorado River toad | Dyeing dart frog, Mantella, Green and black poison dart frog | Oriental fire-bellied toad, European common toad | Phantasmal poison frog, Corroboree frog, Taricha
