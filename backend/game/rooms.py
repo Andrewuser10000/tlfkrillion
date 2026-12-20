@@ -649,6 +649,10 @@ class GameRooms:
             snapshot["deadline"] = room["deadline"]
             snapshot["paused"] = room["paused"]
             snapshot["remaining_seconds"] = room["remaining_seconds"]
+            snapshot["waiting_for_next"] = (
+                room["mode"] != "multiplayer"
+                and all(p["answered"] for p in room["players"].values())
+            )
         if snapshot["status"] == "finished":
             snapshot["timed_out"] = room["timed_out"]
             snapshot["void"] = room["void"]
