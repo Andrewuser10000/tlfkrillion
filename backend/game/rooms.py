@@ -517,11 +517,14 @@ class GameRooms:
         room["timer"] = asyncio.create_task(self._round_timeout(room["code"], room["round"], room["remaining_seconds"]))
 
     def _schedule_advance(self, room: dict[str, Any]) -> None:
+        if room["mode"] != "multiplayer":
+            return
         if room["transition"] is None or room["transition"].done():
             room["transition"] = asyncio.create_task(self._advance(room["code"], room["round"]))
 
-    async def _advance(self, code: str, expected_round: int) -> None:
-        await asyncio.sleep(ROUND_TRANSITION_SECONDS)
+    async def _advance(self, code: str, expected_round: int, delay: float = ROUND_TRANSITION_SECONDS) -> None:
+        if delay > 0:
+            await asyncio.sleep(delay)
         room = self.rooms.get(code)
         if room is None or room["status"] != "playing" or room["round"] != expected_round:
             return
