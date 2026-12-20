@@ -380,7 +380,7 @@ Zeno's paradoxes, Monty Hall problem, Birthday paradox | Grandfather paradox, Ba
 
 [Geography]
 Name a mountain peak over 8,000 meters (an eight-thousander).
-Mount Everest, K2, Kangchenjunga | Lhotse, Makalu | Cho Oyu, Dhaulagiri, Manaslu, Nanga Parbat | Annapurna, Gasherbrum I, Broad Peak, Gasherbrum II | Shishapangma | Hidden Peak | Chogori
+Mount Everest, K2, Kangchenjunga | Lhotse, Makalu | Cho Oyu, Dhaulagiri, Manaslu, Nanga Parbat | Annapurna, Gasherbrum I, Broad Peak, Gasherbrum II | Shishapangma | Hidden Peak
 
 Name a U.S. state capital that is NOT the largest city in its state.
 Albany, Sacramento, Austin | Tallahassee, Springfield | Lansing, Columbus, Harrisburg, Jefferson City | Olympia, Salem, Carson City, Baton Rouge | Montpelier, Pierre, Juneau | Frankfort, Augusta, Bismarck
