@@ -1,189 +1,62 @@
-[Pop Culture & Movies]
-Name a movie directed by Christopher Nolan.
+# Six groups: plankton | too clever | schooler | rare | deep cut | krillion.
+# Separate answers with commas and give aliases with =. Empty groups are fine.
+
+[Animals & Nature]
+Name an animal that hibernates or enters torpor in winter.
+Bear, Squirrel, Bat | Hedgehog, Groundhog | Chipmunk, Skunk, Frog, Turtle | Dormouse, Marmot, Raccoon | Poorwill, Fat-tailed dwarf lemur, Box turtle | Gila monster, Wood frog, Arctic ground squirrel
+
+Name a type of tree.
+Oak, Pine, Palm | Family tree | Maple, Birch, Willow, Apple, Christmas tree | Redwood, Cedar, Elm, Spruce, Cherry | Sycamore, Baobab, Ash, Yew, Banyan | Monkey puzzle, Dragon's blood, Wollemi pine
+
+Name a type of flower.
+Rose, Tulip, Daisy, Sunflower | Cauliflower | Lily, Orchid, Daffodil, Carnation, Lavender | Peony, Iris, Poppy, Hydrangea, Marigold | Ranunculus, Freesia, Protea, Foxglove, Aster | Corpse flower, Edelweiss, Jade vine
+
+Name an animal with horns or antlers.
+Deer, Moose, Rhino=Rhinoceros | Bull=Cow, Goat | Ram=Sheep, Elk, Reindeer=Caribou, Antelope | Gazelle, Bison=Buffalo, Ibex, Narwhal | Impala, Wildebeest, Kudu | Saiga antelope, Okapi, Markhor
+
+Name an amphibian.
+Frog, Toad, Salamander | Newt, Axolotl | Tree frog, Bullfrog, Poison dart frog | Cane toad, Tadpole, Tiger salamander | Hellbender, Caecilian, Glass frog | Olm, Surinam toad, Goliath frog
+
+Name a bird known for mimicking sounds or human speech.
+Parrot, Mockingbird, Crow | Raven, Lyrebird | Cockatoo, Parakeet=Budgerigar, Macaw, Starling | Myna bird, Magpie, Blue jay | African grey parrot, Cockatiel, Bowerbird | Catbird, Thrasher, Kookaburra
+
+Name an animal that lives in the Arctic or Antarctica.
+Polar bear, Penguin, Seal | Walrus, Arctic fox | Reindeer, Narwhal, Beluga whale, Snowy owl | Musk ox, Puffin, Harp seal, Emperor penguin | Arctic hare, Leopard seal, Wolverine | Ptarmigan, Weddell seal, Ross seal
+
+Name an animal without legs.
+Snake, Worm, Fish | Seated person | Whale, Snail, Jellyfish, Dolphin, Slug | Eel, Octopus, Starfish, Leech, Oyster | Caecilian, Slow worm, Sea cucumber, Sponge | Ocean quahog, Lancelet, Comb jelly
+
+Name an animal that changes color or uses camouflage.
+Chameleon, Octopus, Cuttlefish | Squid, Arctic fox | Flounder, Gecko, Walking stick=Stick insect, Praying mantis | Snowshoe hare, Tree frog, Seahorse | Ptarmigan, Stoat=Ermine, Stonefish | Mimic octopus, Leaf-tailed gecko, Peppered moth
+
+[Arts & Entertainment]
+Name a Christopher Nolan movie.
 Inception, Oppenheimer, The Dark Knight | Interstellar, Dunkirk | Tenet, Memento, The Prestige, Batman Begins | Insomnia, Following, The Dark Knight Rises | Doodlebug, Quay, Tarantella | Larceny, Cinema 16, Next
 
-Name a Pixar movie released before 2015.
-Toy Story, Finding Nemo, Monsters Inc. | The Incredibles, Up | WALL-E, Ratatouille, Cars, Brave | A Bug's Life, Toy Story 2, Toy Story 3, Monsters University | Finding Dory, Inside Out | Coco, Soul, Luca
-
-Name a movie featuring a robot or artificial intelligence as a major character.
-WALL-E, The Terminator, Star Wars | Blade Runner, Ex Machina | The Iron Giant, Transformers, Robocop, Big Hero 6 | Her, Short Circuit, Metropolis, Chappie | Westworld, Bicentennial Man, Alita Battle Angel | Moon, Saturn 3, Silent Running
+Name a Pixar movie.
+Toy Story, Finding Nemo, Monsters Inc., Cars | Shrek | The Incredibles, Up, Inside Out, Coco, Ratatouille | WALL-E, Brave, A Bug's Life, Finding Dory, Soul | Luca, Turning Red, Monsters University, Lightyear | Onward, The Good Dinosaur, Elemental, Elio
 
 Name a band or musical artist named after a city, state, or geographic place.
 Boston, Chicago, Kansas | Alabama, Asia | Europe, America, Berlin, Florida Georgia Line | Nazareth, Tijuana Brass, Portishead | Beirut, Phoenix, Adelaide | Calexico, Of Montreal, Sufjan Stevens
 
-Name a superhero whose secret identity is a billionaire.
-Batman, Iron Man | Green Arrow, Professor X | Black Panther, Moon Knight, Blue Beetle, Nighthawk | Ozymandias, Archangel, Mister Terrific | Booster Gold, Steel, Sunspot | Night Thrasher, Rocket Racer, Cardiac
+Name a superhero with no superpowers.
+Batman, Iron Man | Edna Mode | Hawkeye, Black Widow, Robin | Green Arrow, Batgirl, Nightwing, Punisher | Kick-Ass, Ozymandias, Mister Terrific | The Question, Night Thrasher, Superbarrio
 
-[Television & Animation]
 Name an animated TV show aimed primarily at adults.
 The Simpsons, Family Guy, South Park | Rick and Morty, Futurama | Bob's Burgers, BoJack Horseman, Archer, King of the Hill | American Dad!, Invincible, Arcane | The Venture Bros., Metalocalypse, Smiling Friends | Moral Orel, Primal, Duckman
 
-Name a TV game show that has aired for more than 20 years.
+Name a TV game show.
 Jeopardy!, Wheel of Fortune, The Price Is Right | Family Feud, Who Wants to Be a Millionaire | Deal or No Deal, Let's Make a Deal, Survivor, The Amazing Race | Countdown, Mastermind, University Challenge | The Newlywed Game, Password, Match Game | What's My Line?, I've Got a Secret, Blockbusters
 
 Name a fictional town or city from a TV show.
 Springfield, Gotham City, Metropolis | Bikini Bottom, Hawkins | Pawnee, Quahog, South Park, Twin Peaks | Stars Hollow, Sunnydale, Scranton | Westeros, Cabot Cove, Schitt's Creek | Cicely, Night Vale, Royston Vasey
 
-Name a TV show where the main character is a doctor or surgeon.
-Grey's Anatomy, House, Scrubs | The Good Doctor, ER | Doogie Howser M.D., Chicago Med, New Amsterdam, General Hospital | M*A*S*H, Nip/Tuck, Nurse Jackie | Doctor Who, Patch Adams, Quincy M.E. | The Knick, Dr. Quinn Medicine Woman, St. Elsewhere
+Name a TV show set in a hospital.
+Grey's Anatomy, House, Scrubs | M*A*S*H | ER, The Good Doctor, The Pitt, Chicago Med | New Amsterdam, General Hospital, Nurse Jackie, The Resident | St. Elsewhere, Casualty, Call the Midwife, Children's Hospital | Cardiac Arrest, Green Wing, Getting On
 
 Name a cartoon character who wears gloves.
 Mickey Mouse, Bugs Bunny, SpongeBob SquarePants | Mario, Sonic the Hedgehog | Goofy, Donald Duck, Tom, Jerry | Popeye, Felix the Cat, Woody Woodpecker | Oswald the Lucky Rabbit, Cuphead, Rayman | Yakko Warner, Wakko Warner, Dot Warner
 
-[Video Games & Board Games]
-Name a playable character from the original Super Smash Bros. on Nintendo 64.
-Mario, Pikachu, Link | Kirby, Donkey Kong | Yoshi, Fox, Samus, Captain Falcon | Ness, Luigi, Jigglypuff | Star Fox, Master Hand | Polygon Team, Giga Bowser, Sandbag
-
-Name a video game series created by Nintendo.
-Super Mario, The Legend of Zelda, Pokemon | Animal Crossing, Mario Kart | Metroid, Kirby, Splatoon, Fire Emblem | Star Fox, Pikmin, F-Zero | EarthBound=Mother, Xenoblade Chronicles, Kid Icarus | Punch-Out!!, WarioWare, Golden Sun
-
-Name a classic arcade game from the 1970s or 1980s.
-Pac-Man, Donkey Kong, Space Invaders | Galaga, Tetris | Frogger, Asteroids, Street Fighter, Centipede | Pong, Dig Dug, Q*bert | Defender, Joust, Tempest | Missile Command, BurgerTime, Robotron 2084
-
-Name a resource or item you can mine in Minecraft.
-Diamond, Iron, Coal | Gold, Emerald | Redstone, Lapis Lazuli, Copper, Obsidian | Quartz, Ancient Debris, Glowstone | Amethyst Shard, Clay, Gravel | Gilded Blackstone, Sculk, End Stone
-
-Name a piece used in a standard game of chess.
-King, Queen, Pawn | Rook=Castle, Knight=Horse | Bishop | White King, Black Queen | Castling Rook, En Passant Pawn | Xiangqi General, Shogi Gold General, Checkers King
-
-[Geography & World]
-Name a country through which the Equator passes.
-Brazil, Ecuador, Kenya | Colombia, Indonesia | Uganda, Democratic Republic of the Congo, Somalia, Maldives | Gabon, Republic of the Congo, Sao Tome and Principe | Kiribati, Baker Island, Howland Island | Jarvis Island, Pontianak, Quito
-
-Name a major river that flows into the Mediterranean Sea.
-Nile, Tiber, Rhone | Ebro, Po | Jordan River, Arno, Orontes, Seyhan | Guadalhorce, Segura, Jucar | Moulouya, Medjerda, Neretva | Evros, Struma, Vardar
-
-Name a U.S. state that shares a border with Canada.
-New York, Michigan, Washington | Maine, Minnesota | Montana, North Dakota, Alaska, Vermont | New Hampshire, Idaho, Ohio, Pennsylvania | Indiana, Illinois, Wisconsin | Erie County, Aroostook County, Point Roberts
-
-Name a famous bridge.
-Golden Gate Bridge, Brooklyn Bridge, Tower Bridge | London Bridge, Sydney Harbour Bridge | Millau Viaduct, Mackinac Bridge, Chesapeake Bay Bridge, George Washington Bridge | Rialto Bridge, Ponte Vecchio, Akashi Kaikyo Bridge | Forth Bridge, Charles Bridge, Clifton Suspension Bridge | Seven Mile Bridge, Øresund Bridge, Confederation Bridge
-
-Name a country that has won the FIFA World Cup.
-Brazil, Argentina, France | Germany, Italy | Spain, England, Uruguay | West Germany, Netherlands | Croatia, Portugal, Belgium | Hungary, Czechoslovakia, Sweden
-
-[Science & Space]
-Name a spacecraft or rover that has explored Mars.
-Curiosity, Perseverance, Opportunity | Spirit, Viking 1 | Pathfinder, Sojourner, InSight, Ingenuity | Mariner 4, Mars Reconnaissance Orbiter, Phoenix | Schiaparelli, Beagle 2, Zhurong | Mars 3, Mangalyaan, ExoMars
-
-Name a human organ.
-Heart, Brain, Lungs | Liver, Stomach | Kidneys, Skin, Pancreas, Small intestine | Spleen, Gallbladder, Bladder | Appendix, Esophagus, Thyroid | Pineal gland, Thymus, Pituitary gland
-
-Name a unit of measurement for distance or length.
-Meter, Mile, Kilometer | Inch, Foot | Yard, Centimeter, Millimeter, Light-year | Astronomical unit, Parsec, Nautical mile | Furlong, League, Fathom | Angstrom, Cubit, Smoot
-
-Name a type of renewable energy.
-Solar power, Wind power, Hydroelectric power | Geothermal energy, Biomass | Tidal power, Wave power, Biofuel, Nuclear fusion | Concentrated solar power, Run-of-the-river hydroelectricity | Osmotic power, Ocean thermal energy | Piezoelectric energy, Airborne wind energy, Heliostat power
-
-Name a dinosaur.
-Tyrannosaurus rex, Triceratops, Velociraptor | Stegosaurus, Brachiosaurus | Pterodactyl, Brontosaurus, Ankylosaurus, Spinosaurus | Diplodocus, Allosaurus, Parasaurolophus | Iguanodon, Deinonychus, Pachycephalosaurus | Therizinosaurus, Carnotaurus, Compsognathus
-
-[Animals & Nature]
-Name a big cat (member of the genus Panthera or closely related).
-Lion, Tiger, Cheetah | Leopard, Jaguar | Snow leopard, Cougar=Mountain lion, Lynx, Bobcat | Clouded leopard, Ocelot, Serval | Caracal, Margay, Pallas's cat | Jaguarundi, Kodkod, Sunda clouded leopard
-
-Name an animal that hibernates or enters torpor in winter.
-Bear, Squirrel, Bat | Hedgehog, Groundhog | Chipmunk, Skunk, Frog, Turtle | Dormouse, Marmot, Raccoon | Poorwill, Fat-tailed dwarf lemur, Box turtle | Gila monster, Wood frog, Arctic ground squirrel
-
-Name a tree that produces acorns, pinecones, or edible nuts.
-Oak tree, Pine tree, Walnut tree | Chestnut tree, Pecan tree | Hazelnut tree, Almond tree, Spruce, Fir | Cedar, Beech tree, Hickory | Macadamia tree, Cashew tree, Pistachio tree | Monkey puzzle tree, Ginkgo, Brazil nut tree
-
-Name a marine mammal.
-Dolphin, Whale, Seal | Sea lion, Walrus | Manatee, Otter, Orca=Killer whale, Narwhal | Beluga whale, Porpoise, Dugong | Polar bear, Elephant seal, Leopard seal | Vaquita, Hooded seal, Ribbon seal
-
-Name a flower commonly given as a gift.
-Rose, Tulip, Sunflower | Lily, Daisy | Orchid, Carnation, Peony, Hydrangea | Chrysanthemum, Daffodil, Iris | Gardenia, Hibiscus, Gerbera | Ranunculus, Freesia, Protea
-
-[Food & Cuisine]
-Name a type of cheese.
-Cheddar, Mozzarella, Parmesan | Swiss cheese, Brie | Gouda, Feta, Blue cheese, Provolone | Camembert, Ricotta, Monterey Jack | Gruyere, Gorgonzola, Manchego | Roquefort, Halloumi, Limburger
-
-Name a spice or herb commonly used in cooking.
-Salt, Black pepper, Cinnamon | Basil, Oregano | Garlic powder, Paprika, Cumin, Thyme | Rosemary, Ginger, Turmeric | Nutmeg, Saffron, Cloves | Cardamom, Fenugreek, Sumac
-
-Name a breakfast food.
-Eggs, Pancakes, Bacon | Waffles, Cereal | Oatmeal, French toast, Toast, Bagel | Croissant, Hash browns, Sausage | Omelet, Crepes, Muffin | Shakshuka, Congee, Kedgeree
-
-Name a citrus fruit.
-Orange, Lemon, Lime | Grapefruit, Tangerine | Clementine, Mandarin, Kumquat, Pomelo | Yuzu, Blood orange, Bergamot | Calamansi, Citron, Key lime | Finger lime, Sudachi, Ugli fruit
-
-Name a condiment or sauce.
-Ketchup, Mustard, Mayonnaise | Ranch dressing, BBQ sauce | Hot sauce, Soy sauce, Salsa, Tartar sauce | Relish, Aioli, Pesto | Sriracha, Worcestershire sauce, Hollandaise | Tahini, Chimichurri, Harissa
-
-[History & Famous People]
-Name a scientist who won a Nobel Prize.
-Albert Einstein, Marie Curie, Richard Feynman | Niels Bohr, Alexander Fleming | Max Planck, Werner Heisenberg, Enrico Fermi, Linus Pauling | James Watson, Francis Crick, Pierre Curie | Guglielmo Marconi, Ivan Pavlov, Erwin Schrodinger | Lise Meitner, Subrahmanyan Chandrasekhar, Hideki Yukawa
-
-Name an empire from world history.
-Roman Empire, British Empire, Mongol Empire | Ottoman Empire, Persian Empire | Byzantine Empire, Aztec Empire, Inca Empire, Spanish Empire | Russian Empire, Austro-Hungarian Empire, French Empire | Qing Dynasty, Mughal Empire, Mali Empire | Khmer Empire, Srivijaya, Sassanid Empire
-
-Name a famous painting.
-Mona Lisa, The Starry Night, The Last Supper | The Scream, Girl with a Pearl Earring | American Gothic, Guernica, The Persistence of Memory, Sunflowers | The Birth of Venus, Nighthawks, The Great Wave off Kanagawa | Las Meninas, The Kiss, Whistler's Mother | Saturn Devouring His Son, The Garden of Earthly Delights, Christina's World
-
-Name a key on a keyboard. Question is not done, type 'page down' for One in Krillion.
-1, 2, 3, 4, 5, 6, 7, 8, 9, 0, q, w, e, r, t, y, u, i, o, p, a, s, d, f, g, h, j, k, l, z, x, c, v, b, n, m, space, enter | Windows, -, equals=equal, backspace, escape, back, forward, reload, fullscreen, window switcher, brightness down, brightness up, mute, sound down, sound up, lock, tab, search, shift, Ctrl, alt | slash, left bracket, right bracket | backslash, semicolon | page up | page down
-
-[Science]
-Name a subatomic particle.
-Proton, Neutron, Electron | Photon, Quark | Neutrino, Positron, Boson, Higgs boson | Muon, Gluon, Alpha particle, Graviton | Pion, Kaon, Tachyon | Strange quark, Tau neutrino, Axion
-
-Name a bone in the human arm or hand.
-Humerus, Radius, Ulna | Phalanges, Carpals | Metacarpals, Scaphoid, Lunate, Pisiform | Trapezium, Capitate, Hamate, Triquetrum | Trapezoid, Sesamoid | Ossicle, Styloid process, Olecranon
-
-Name a type of rock.
-Igneous, Sedimentary, Metamorphic | Granite, Limestone | Basalt, Sandstone, Marble, Obsidian | Slate, Quartzite, Pumice, Chalk | Shale, Gneiss, Schist | Gabbro, Diorite, Kimberlite
-
-Name a layer of Earth's atmosphere or interior.
-Crust, Mantle, Core | Troposphere, Stratosphere | Mesosphere, Thermosphere, Exosphere, Outer core | Inner core, Ozone layer, Ionosphere, Lithosphere | Asthenosphere, Magnetosphere, Tropopause | Mesopause, Stratopause, Gutenberg discontinuity
-
-Name a scientific law or principle named after a person.
-Newton's laws of motion, Ohm's law, Boyle's law | Archimedes' principle, Bernoulli's principle | Heisenberg uncertainty principle, Hooke's law, Coulomb's law, Mendel's laws | Pascal's principle, Avogadro's law, Faraday's law, Kepler's laws | Hubble's law, Le Chatelier's principle, Pauli exclusion principle | Wien's displacement law, Snell's law, Beer-Lambert law
-
-Name a three-dimensional geometric shape.
-Cube, Sphere, Cylinder | Cone, Pyramid | Rectangular prism, Triangular prism, Torus, Tetrahedron | Octahedron, Dodecahedron, Icosahedron, Hemisphere | Ellipsoid, Frustum, Parallelepiped | Mobius strip, Klein bottle, Rhombicuboctahedron
-
-Name a famous mathematician.
-Pythagoras, Isaac Newton, Albert Einstein | Euclid, Archimedes | Leonhard Euler, Carl Friedrich Gauss, Alan Turing, Blaise Pascal | Rene Descartes, Fibonacci, Pierre de Fermat, Ada Lovelace | Bernhard Riemann, Srinivasa Ramanujan, Emmy Noether | Evariste Galois, Kurt Godel, Hypatia
-
-Name a branch or field of mathematics.
-Algebra, Geometry, Calculus | Trigonometry, Statistics | Arithmetic, Probability, Number theory, Linear algebra | Topology, Combinatorics, Differential equations, Game theory | Logic, Set theory, Graph theory | Group theory, Category theory, Algebraic topology
-
-Name a mathematical constant or special number.
-Pi, Zero, One | Infinity, Euler's number | Golden ratio, Imaginary unit, Avogadro's number | Planck constant, Speed of light, Googol | Googolplex, Graham's number, Tau | Euler-Mascheroni constant, Feigenbaum constant, Apéry's constant
-
-[Geography]
-Name a desert in Africa or Asia.
-Sahara Desert, Gobi Desert, Arabian Desert | Kalahari Desert, Thar Desert | Namib Desert, Taklamakan Desert, Karakum Desert, Syrian Desert | Kyzylkum Desert, Negev Desert, Rub' al Khali, Sinai Desert | Ordos Desert, Dasht-e Kavir, Dasht-e Lut | Lop Desert, Badain Jaran Desert, Danakil Desert
-
-Name a sea that is part of the Atlantic or Arctic Ocean.
-Caribbean Sea, Mediterranean Sea, North Sea | Baltic Sea, Black Sea | Norwegian Sea, Barents Sea, Labrador Sea, Sargasso Sea | Irish Sea, Beaufort Sea, Chukchi Sea, Greenland Sea | White Sea, Kara Sea, Laptev Sea | Irminger Sea, Lincoln Sea, Wandel Sea
-
-Name a U.S. national park.
-Yellowstone, Yosemite, Grand Canyon | Zion, Joshua Tree | Glacier, Rocky Mountain, Acadia, Everglades | Olympic, Sequoia, Denali, Arches | Bryce Canyon, Mammoth Cave, Badlands | Dry Tortugas, Isle Royale, Gates of the Arctic
-
-Name a country that has more than one official language.
-Canada, Switzerland, Belgium | India, South Africa | Singapore, Finland, Ireland, New Zealand | Spain, Peru, Bolivia, Luxembourg | Afghanistan, Philippines, Sri Lanka | Seychelles, Vanuatu, Eritrea
-
-Name a volcano (active or dormant).
-Mount Vesuvius, Mount Fuji, Mount St. Helens | Krakatoa, Mount Etna | Mauna Loa, Kilauea, Mount Kilimanjaro, Mount Rainier | Eyjafjallajokull, Mount Pinatubo, Popocatepetl, Cotopaxi | Mount Tambora, Stromboli, Mount Erebus | Mount Nyiragongo, Ol Doinyo Lengai, Mount Unzen
-
-[History]
-Name a Pharaoh of Ancient Egypt.
-Tutankhamun, Cleopatra, Ramses II | Akhenaten, Nefertiti | Hatshepsut, Khufu, Seti I, Thutmose III | Amenhotep III, Ptolemy I, Djoser, Sneferu | Menes, Narmer, Pepi II | Psamtik I, Ahmose I, Mentuhotep II
-
-Name a medieval castle or fortress.
-Tower of London, Windsor Castle, Edinburgh Castle | Neuschwanstein Castle, Alhambra | Bran Castle, Himeji Castle, Mont-Saint-Michel, Krak des Chevaliers | Warwick Castle, Prague Castle, Alcazar of Segovia, Malbork Castle | Dover Castle, Hohenzollern Castle, Bodiam Castle | Matsumoto Castle, Predjama Castle, Eltz Castle
-
-Name a famous speech in history.
-I Have a Dream, Gettysburg Address | Give me liberty or give me death, Blood toil tears and sweat | Tear down this wall, We shall fight on the beaches, Ask not what your country can do for you | Ain't I a Woman, Day of Infamy, Cross of Gold | Quit India, Checkers speech, Tryst with Destiny | Duties of American Citizenship, Appeal of 18 June, St. Crispin's Day Speech
-
-Name a naval battle from history.
-Battle of Trafalgar, Battle of Midway, Battle of Pearl Harbor | Battle of Salamis, Battle of Jutland | Battle of Leyte Gulf, Spanish Armada, Battle of Actium, Battle of Lepanto | Battle of the Coral Sea, Battle of Tsushima, Battle of Hampton Roads | Battle of the Nile, Battle of Red Cliffs, Battle of Chesma | Battle of Lake Erie, Battle of Myeongnyang, Battle of Aegospotami
-
-Name a writing system or ancient script.
-Latin alphabet, Hieroglyphics, Cuneiform | Cyrillic, Arabic script | Chinese characters, Hangul, Greek alphabet, Kanji | Sanskrit=Devanagari, Hebrew alphabet, Runes, Hiragana | Katakana, Phoenician alphabet, Maya script | Linear B, Ogham, Glagolitic script
-
-[Pop Culture]
 Name a character from the Star Wars franchise.
 Darth Vader, Luke Skywalker, Yoda | Princess Leia, Han Solo | Obi-Wan Kenobi, Chewbacca, R2-D2, C-3PO | Boba Fett, Emperor Palpatine, Grogu=Baby Yoda, Kylo Ren | Darth Maul, Ahsoka Tano, Mace Windu | Grand Admiral Thrawn, Wedge Antilles, Plo Koon
 
@@ -199,100 +72,6 @@ Cinderella, Snow White, Belle | Ariel, Elsa | Jasmine, Mulan, Rapunzel, Moana | 
 Name a reality TV competition show.
 Survivor, American Idol, The Voice | Dancing with the Stars, The Bachelor | Big Brother, The Amazing Race, MasterChef, RuPaul's Drag Race | Top Chef, Project Runway, Hell's Kitchen, America's Got Talent | The Great British Bake Off, Love Island, The Masked Singer | Taskmaster, Forged in Fire, Ink Master
 
-[Literature]
-Name a play written by William Shakespeare.
-Romeo and Juliet, Hamlet, Macbeth | Othello, A Midsummer Night's Dream | King Lear, Julius Caesar, The Tempest, Much Ado About Nothing | Twelfth Night, The Merchant of Venice, The Taming of the Shrew | Richard III, Henry V, As You Like It | Coriolanus, Titus Andronicus, Troilus and Cressida
-
-Name a dystopian novel.
-1984, The Hunger Games, Brave New World | Fahrenheit 451, The Handmaid's Tale | Animal Farm, The Giver, Lord of the Flies, A Clockwork Orange | Divergent, The Maze Runner, Do Androids Dream of Electric Sheep | We, Parable of the Sower, Never Let Me Go | The Dispossessed, Anthem, Oryx and Crake
-
-Name a fictional monster or creature from literature.
-Dracula, Frankenstein's monster, Werewolf | Smaug, Pennywise | Cthulhu, Gollum, Bigfoot, Medusa | Grendel, The Kraken, Jabberwocky, Balrog | Demogorgon, Moby Dick, Banshee | Wendigo, Chupacabra, Shoggoth
-
-Name a famous poet.
-William Shakespeare, Edgar Allan Poe, Robert Frost | Emily Dickinson, Maya Angelou | Langston Hughes, Walt Whitman, Homer, Pablo Neruda | Sylvia Plath, Shel Silverstein, Oscar Wilde, William Wordsworth | T.S. Eliot, John Keats, Lord Byron | Rainer Maria Rilke, Matsuo Basho, Sappho
-
-Name a book series written for children or young adults.
-Harry Potter, Percy Jackson, Diary of a Wimpy Kid | The Hunger Games, Goosebumps | Magic Tree House, Captain Underpants, The Chronicles of Narnia, Twilight | A Series of Unfortunate Events, Warriors, Artemis Fowl | Animorphs, Redwall, His Dark Materials | The Bartimaeus Sequence, Pendragon, Skulduggery Pleasant
-
-[Food & drink]
-Name a type of bread.
-Sourdough, Baguette, Croissant | Rye bread, Whole wheat bread | Ciabatta, Pita, Naan, Brioche | Focaccia, Bagel, Cornbread, Tortilla | Challah, English muffin, Pretzel | Injera, Lavash, damper
-
-Name a cocktail or mixed drink.
-Margarita, Martini, Mojito | Pina Colada, Old Fashioned | Bloody Mary, Cosmopolitan, Daiquiri, Moscow Mule | Negroni, Manhattan, Mai Tai, Whiskey Sour | Mimosa, Aperol Spritz, Long Island Iced Tea | Sidecar, Sazerac, Boulevardier
-
-Name a type of bean or legume.
-Black bean, Kidney bean, Chickpea=Garbanzo bean | Pinto bean, Lentil | Soybeans, Green bean, Lima bean, Navy bean | Cannellini bean, Edamame, Mung bean, Fava bean | Peanuts, Black-eyed pea, Adzuki bean | Lupini bean, Borlotti bean, Tepary bean
-
-Name a chocolate candy bar.
-Snickers, Kit Kat, Hershey's | Reese's, Twix | Milky Way, 3 Musketeers, Butterfinger, Crunch | Almond Joy, Mounds, Baby Ruth, PayDay | Toblerone, Cadbury Dairy Milk, Mars bar | Skor, Heath bar, Lion bar
-
-[Science]
-Name a vitamin essential to the human body.
-Vitamin C, Vitamin D, Vitamin A | Vitamin B12, Vitamin E | Vitamin K, Vitamin B6, Biotin=Vitamin B7, Folic acid=Vitamin B9 | Riboflavin=Vitamin B2, Niacin=Vitamin B3, Thiamine=Vitamin B1, Pantothenic acid=Vitamin B5 | Ascorbic acid, Retinol, Cholecalciferol | Phylloquinone, Tocopherol, Cobalamin
-
-Name a part of the human eye.
-Pupil, Iris, Retina | Cornea, Lens | Optic nerve, Eyelid, Sclera, Macula | Fovea, Vitreous humor, Aqueous humor, Ciliary body | Choroid, Conjunctiva, Tapetum lucidum | Canal of Schlemm, Zonule of Zinn, Ora serrata
-
-Name a famous astronomer or astrophysicist.
-Galileo Galilei, Carl Sagan, Stephen Hawking | Neil deGrasse Tyson, Nicolaus Copernicus | Johannes Kepler, Edwin Hubble, Tycho Brahe, Edmond Halley | William Herschel, Jocelyn Bell Burnell, Subrahmanyan Chandrasekhar, Clyde Tombaugh | Annie Jump Cannon, Henrietta Swan Leavitt, Vera Rubin | Hipparchus, Giovanni Cassini, Gerard Kuiper
-
-Name a type of electromagnetic radiation.
-Visible light, X-ray, Ultraviolet=UV | Infrared, Radio wave | Microwave, Gamma ray | Sunlight, Radar wave, Wi-Fi signal | Terahertz radiation, Cosmic ray | Bremsstrahlung, Cherenkov radiation, Synchrotron radiation
-
-Name a metallic chemical element.
-Iron, Gold, Silver | Copper, Aluminum | Titanium, Platinum, Zinc, Lead | Nickel, Tin, Mercury, Uranium | Tungsten, Cobalt, Chromium | Osmium, Iridium, Gallium
-
-[Mathematics]
-Name a trigonometric function.
-Sine, Cosine, Tangent | Cosecant, Secant | Cotangent, Arcsine, Arccosine, Arctangent | Hyperbolic sine=Sinh, Hyperbolic cosine=Cosh, Hyperbolic tangent=Tanh | Versine, Haversine, Exsecant | Gudermannian function, Sinc function, Cis function
-
-Name a famous unsolved problem in mathematics.
-Riemann hypothesis, P versus NP, Goldbach's conjecture | Twin prime conjecture, Collatz conjecture | Hodge conjecture, Birch and Swinnerton-Dyer conjecture, Navier-Stokes existence and smoothness, Yang-Mills existence and mass gap | Beal conjecture, Legendre's conjecture, abc conjecture | Hadwiger-Nelson problem, Moving sofa problem, Inscribed square problem | Brocard's problem, Erdős-Straus conjecture, Gilbreath's conjecture
-
-Name a type of triangle (classified by sides or angles).
-Equilateral triangle, Isosceles triangle, Right triangle | Scalene triangle, Obtuse triangle | Acute triangle, Oblique triangle | 30-60-90 triangle, 45-45-90 triangle, Spherical triangle | Hyperbolic triangle, Degenerate triangle, Heron triangle | Kepler triangle, Schwarz triangle, Reuleaux triangle
-
-Name a unit of area.
-Square meter, Acre, Square foot | Hectare, Square mile | Square kilometer, Square inch, Square yard, Square centimeter | Barn, Dunam, Rood | Perch, Morgen, Tatami | Are, Stremma, Bigha
-
-Name a polygon with more than four sides.
-Pentagon, Hexagon, Octagon | Heptagon, Decagon | Nonagon, Dodecagon, Hendecagon, Icosagon | Tridecagon, Tetradecagon, Pentadecagon, Hexadecagon | Chiliagon, Myriagon, Star polygon | Apeirogon, Megagon, Googolgon
-
-[Geography]
-Name a peninsula.
-Florida, Arabian Peninsula, Korean Peninsula | Iberian Peninsula, Baja California | Italian Peninsula, Yucatan Peninsula, Malay Peninsula, Scandinavian Peninsula | Balkan Peninsula, Sinai Peninsula, Kamchatka Peninsula, Horn of Africa | Cape York Peninsula, Kola Peninsula, Crimean Peninsula | Jutland, Peloponnese, Reykjanes Peninsula
-
-Name a country that is an enclave or contains an enclave.
-South Africa, Italy, India | Bangladesh, Oman | United Arab Emirates, Azerbaijan, Armenia, Belgium | Netherlands, Spain, Switzerland, Germany | Uzbekistan, Kyrgyzstan, Tajikistan | Brunei, Timor-Leste, Angola
-
-Name a major desert in North or South America.
-Mojave Desert, Atacama Desert, Sonoran Desert | Chihuahuan Desert, Great Basin Desert | Patagonian Desert, Colorado Desert, Painted Desert, Black Rock Desert | Sechura Desert, Monte Desert, Carcross Desert, Red Desert | Yuma Desert, Owyhee Desert, Alvord Desert | La Guajira Desert, Tatacoa Desert, Ka'u Desert
-
-Name a city located on the Danube River.
-Vienna, Budapest, Belgrade | Bratislava, Linz | Regensburg, Ulm, Novi Sad, Vukovar | Passau, Ingolstadt, Ruse, Braila | Galati, Komarno, Esztergom | Drobeta-Turnu Severin, Vidin, Tulcea
-
-Name a strait or channel in Europe.
-English Channel, Strait of Gibraltar, Bosphorus | Dardanelles, Strait of Dover | Strait of Messina, Oresund, Kattegat, Skagerrak | Strait of Bonifacio, Kerch Strait, St. George's Channel | North Channel, Little Belt, Great Belt | Pentland Firth, Menai Strait, Solent
-
-[History]
-Name a U.S. President from the 19th century (1801–1900).
-Abraham Lincoln, Thomas Jefferson, Ulysses S. Grant | Andrew Jackson, Theodore Roosevelt | James Madison, James Monroe, John Quincy Adams, Woodrow Wilson | Rutherford B. Hayes, Grover Cleveland, Benjamin Harrison, William McKinley | Martin Van Buren, James K. Polk, Franklin Pierce | Millard Fillmore, Chester A. Arthur, John Tyler
-
-Name an ancient Greek philosopher.
-Socrates, Plato, Aristotle | Pythagoras, Epicurus | Diogenes, Heraclitus, Democritus, Zeno of Citium | Thales, Parmenides, Empedocles, Anaxagoras | Protagoras, Gorgias, Plotinus | Antisthenes, Chrysippus, Carneades
-
-Name a famous explorer of the Arctic or Antarctic.
-Roald Amundsen, Ernest Shackleton, Robert Falcon Scott | Richard E. Byrd, Fridtjof Nansen | Robert Peary, Matthew Henson, Henry Hudson, Vitus Bering | Sir John Franklin, Willem Barentsz, James Clark Ross | Douglas Mawson, Fabian Gottlieb von Bellingshausen, Umberto Nobile | Salomon August Andree, Vilhjalmur Stefansson, Knud Rasmussen
-
-Name a dynasty from Chinese history.
-Ming Dynasty, Qing Dynasty, Han Dynasty | Tang Dynasty, Song Dynasty | Qin Dynasty, Zhou Dynasty, Shang Dynasty, Yuan Dynasty | Sui Dynasty, Jin Dynasty, Xia Dynasty | Northern Wei, Liao Dynasty, Western Xia | Xin Dynasty, Southern Song, Eastern Wu
-
-Name a famous historical treaty.
-Treaty of Versailles, Treaty of Paris, Geneva Conventions | Magna Carta, Treaty of Tordesillas | Treaty of Utrecht, Treaty of Ghent, Treaty of Guadalupe Hidalgo, Treaty of Brest-Litovsk | Peace of Westphalia, Treaty of Nanking, Treaty of Kanagawa | Treaty of Waitangi, Treaty of Portsmouth, Camp David Accords | Treaty of Rapallo, Treaty of Verdun, Peace of Augsburg
-
-[Pop Culture]
 Name a character from the Harry Potter series.
 Harry Potter, Hermione Granger, Ron Weasley | Albus Dumbledore, Severus Snape | Voldemort, Draco Malfoy, Rubeus Hagrid, Sirius Black | Neville Longbottom, Luna Lovegood, Dobby, Minerva McGonagall | Bellatrix Lestrange, Remus Lupin, Ginny Weasley | Cedric Diggory, Nymphadora Tonks, Arthur Weasley
 
@@ -302,130 +81,15 @@ Studio Ghibli, Toei Animation, MAPPA | Madhouse, Bones | Kyoto Animation, Wit St
 Name a famous movie monster or slasher villain.
 Godzilla, King Kong, Dracula | Freddy Krueger, Jason Voorhees | Michael Myers, Frankenstein's monster, Xenomorph=Alien, Predator | Chucky, Ghostface, Leatherface, Pennywise | Pinhead, The Mummy, Creature from the Black Lagoon | Jigsaw, Candyman, Sadako Yamamura
 
-Name a video game console made by Sony, Microsoft, or Nintendo.
-PlayStation 5, Xbox Series X, Nintendo Switch | PlayStation 4, Wii | PlayStation 2, Xbox 360, Nintendo 64, Game Boy | Super Nintendo=SNES, Nintendo DS, PlayStation 3, Xbox One | GameCube, Wii U, PlayStation Portable=PSP | Virtual Boy, Xbox Series S, Nintendo 3DS
-
 Name a sitcom that aired in the 1990s.
 Friends, Seinfeld, The Fresh Prince of Bel-Air | Full House, Frasier | Everybody Loves Raymond, That '70s Show, The Simpsons, Home Improvement | Boy Meets World, Saved by the Bell, Will & Grace, Martin | Roseanne, Cheers, Married... with Children | NewsRadio, Third Rock from the Sun, Living Single
 
-[Literature]
-Name a novel written by Charles Dickens.
-A Christmas Carol, Oliver Twist, Great Expectations | A Tale of Two Cities, David Copperfield | Bleak House, Hard Times, Nicholas Nickleby, The Pickwick Papers | Little Dorrit, Our Mutual Friend, The Old Curiosity Shop | Dombey and Son, Martin Chuzzlewit, Barnaby Rudge | The Mystery of Edwin Drood, Sketches by Boz, American Notes
+Name a Broadway or West End musical.
+Hamilton, The Lion King, Wicked | Cats the animal | Les Misérables, The Phantom of the Opera, Mamma Mia!, Cats | Chicago, Rent, Grease, Six, Hadestown | Sweeney Todd, Into the Woods, Evita, Company | Assassins, Carrie, Starlight Express
 
-Name a character from Greek mythology who is NOT one of the Twelve Olympians.
-Hercules=Heracles, Achilles, Medusa | Odysseus, Minotaur | Perseus, Theseus, Helen of Troy, Pandora | Icarus, Orpheus, Narcissus, Prometheus | Cassandra, Agamemnon, Hector | Penthesilea, Bellerophon, Atalanta
+Name an award given out every year.
+Oscar, Grammy, Nobel Prize | Participation trophy | Emmy, Tony, Golden Globe, BAFTA | Pulitzer, Booker, Brit Award, Ballon d'Or | Turner Prize, Hugo, Razzie, Pritzker | Ig Nobel, Abel Prize, Diagram Prize
 
-Name a detective created by Agatha Christie.
-Hercule Poirot, Miss Marple | Tommy Beresford, Tuppence Beresford | Ariadne Oliver, Captain Arthur Hastings | Inspector Japp, Parker Pyne | Harley Quin, Superintendent Battle | Colonel Race, Mr. Satterthwaite, Inspector Neele
-
-Name a play or musical written by Stephen Sondheim or Andrew Lloyd Webber.
-The Phantom of the Opera, Cats, Sweeney Todd | Into the Woods, Jesus Christ Superstar | Evita, West Side Story, Gypsy, Company | Sunday in the Park with George, Joseph and the Amazing Technicolor Dreamcoat, A Little Night Music | Assassins, Starlight Express, Sunset Boulevard | Merrily We Roll Along, Follies, Pacific Overtures
-
-Name a literary award or prize.
-Pulitzer Prize, Nobel Prize in Literature, Booker Prize | Newbery Medal, Hugo Award | Nebula Award, National Book Award, Caldecott Medal, Edgar Award | Prix Goncourt, Pen/Faulkner Award, Women's Prize for Fiction | Bram Stoker Award, International Booker Prize, Neustadt International Prize | Franz Kafka Prize, Costa Book Award, Shirley Jackson Award
-
-[Food & drink]
-Name a cut of beef or steak.
-Ribeye, Filet mignon, Sirloin | T-bone, New York strip | Brisket, Flank steak, Skirt steak, Prime rib | Porterhouse, Chuck roast, Short ribs, Round steak | Hanger steak, Tri-tip, Flat iron steak | Denver steak, Bavette, Picanha
-
-Name a variety of apple.
-Granny Smith, Gala, Honeycrisp | Red Delicious, Fuji | Golden Delicious, Pink Lady, McIntosh, Braeburn | Jonagold, Empire, Cortland, Envy | Cosmic Crisp, Jazz, Ambrosia | Arkansas Black, Cox's Orange Pippin, Northern Spy
-
-[Science]
-Name a dwarf planet or asteroid in our solar system.
-Pluto, Ceres, Eris | Makemake, Haumea | Vesta, Pallas, Juno, Sedna | Quaoar, Orcus, Gonggong, Hygiea | Varuna, Ixion, Salacia | Apophis, Bennu, Ryugu
-
-Name a human muscle.
-Biceps, Triceps, Quadriceps | Abs=Abdominals, Pectorals | Hamstrings, Calves=Gastrocnemius, Deltoid, Gluteus maximus | Latissimus dorsi, Trapezius, Obliques, Soleus | Sartorius, Masseter, Sternocleidomastoid | Temporalis, Buccinator, Stapedius
-
-Name a cloud-forming or weather-measuring instrument.
-Thermometer, Barometer, Rain gauge | Wind vane=Weather vane, Anemometer | Hygrometer, Doppler radar, Weather balloon, Psychrometer | Ceilometer, Nephoscope, Pyranometer, Disdrometer | Barograph, Ombrometer, Atmometer | Radiosonde, Dropsonde, Sodar
-
-Name a chemical compound commonly found in a household kitchen or bathroom.
-Water, Salt=Sodium chloride, Sugar=Sucrose | Baking soda=Sodium bicarbonate, Vinegar=Acetic acid | Bleach=Sodium hypochlorite, Hydrogen peroxide, Ammonia, Ethanol | Citric acid, Isopropyl alcohol, Calcium carbonate, Magnesium sulfate | Sodium hydroxide, Potassium bitartrate=Cream of tartar, Sodium fluoride | Benzalkonium chloride, Sodium lauryl sulfate, Triclosan
-
-Name a genetic disorder or inherited condition.
-Down syndrome, Color blindness, Cystic fibrosis | Sickle cell anemia, Hemophilia | Huntington's disease, Tay-Sachs disease, Muscular dystrophy, Marfan syndrome | Turner syndrome, Klinefelter syndrome, Phenylketonuria=PKU, Albinism | Thalassemia, Fragile X syndrome, Achondroplasia | Progeria, Wilson's disease, Ehlers-Danlos syndrome
-
-Name a type of galaxy or deep-sky object.
-Spiral galaxy, Black hole, Nebula | Elliptical galaxy, Supernova | Irregular galaxy, Globular cluster, Quasar, Pulsar | Planetary nebula, White dwarf, Neutron star, Brown dwarf | Lenticular galaxy, Ring galaxy, Seyfert galaxy | Blazar, Magnetar, Herbig-Haro object
-
-Name a noble metal or precious metal used in jewelry and coins.
-Gold, Silver, Platinum | Palladium, Rhodium | Titanium, White gold, Rose gold, Sterling silver | Iridium, Osmium, Ruthenium, Electrum | Rhenium, Tantalum, Niobium | Vermilion gold, Corinthian bronze, Shakudo
-
-Name a famous medical vaccine or disease eradicated or controlled by vaccination.
-Smallpox, Polio, Measles | COVID-19, Influenza=Flu | Tetanus, Rabies, Chickenpox=Varicella, Mumps | Rubella, Diphtheria, Pertussis=Whooping cough, Hepatitis B | Yellow fever, Cholera, Typhoid fever | Rinderpest, Haemophilus influenzae type b, Rotavirus
-
-[Mathematics]
-Name a famous mathematical theorem or formula.
-Pythagorean theorem, Quadratic formula, Binomial theorem | Fundamental theorem of calculus, Euler's identity | Fermat's Last Theorem, Central limit theorem, Bayes' theorem, Law of cosines | Law of sines, Fundamental theorem of arithmetic, Intermediate value theorem, Stokes' theorem | Godel's incompleteness theorems, Four color theorem, Rolle's theorem | Banach-Tarski paradox, Brouwer fixed-point theorem, Sylow theorems
-
-Name a quadrilateral (four-sided polygon).
-Square, Rectangle, Rhombus | Trapezoid, Parallelogram | Kite, Diamond | Isosceles trapezoid, Right trapezoid, Cyclic quadrilateral | Tangential quadrilateral, Bicentric quadrilateral, Dart=Arrowhead | Saccheri quadrilateral, Lambert quadrilateral, Varignon parallelogram
-
-Name a famous sequence of numbers.
-Fibonacci sequence, Prime numbers, Even numbers | Odd numbers, Square numbers | Triangular numbers, Powers of two, Factorial numbers, Lucas numbers | Pascal's triangle rows, Catalan numbers, Pell numbers, Padovan sequence | Look-and-say sequence, Recaman's sequence, Lazy caterer's sequence | Kolakoski sequence,Sylvester's sequence, Thue-Morse sequence
-
-Name a statistical average or measure of spread.
-Mean, Median, Mode | Range, Standard deviation | Variance, Interquartile range, Percentile, Quartile | Geometric mean, Harmonic mean, Weighted average, Z-score | Root mean square, Mean absolute deviation, Skewness | Kurtosis, Trimmed mean, Winsorized mean
-
-Name a curve or conic section in geometry.
-Circle, Parabola, Ellipse | Hyperbola, Spiral | Sine wave, Helix, Cycloid, Catenary | Cardioid, Lemniscate, Astroid, Epicycloid | Hypocycloid, Lissajous curve, Logarithmic spiral | Tractrix, Witch of Agnesi, Brachistochrone curve
-
-Name a numeral system or number base.
-Decimal=Base 10, Binary=Base 2, Roman numerals | Hexadecimal=Base 16, Octal=Base 8 | Mayan numerals, Babylonian numerals, Tally marks, Duodecimal=Base 12 | Sexagesimal=Base 60, Ternary=Base 3, Vigesimal=Base 20, Egyptian numerals | Greek numerals, Chinese numerals, Quinary=Base 5 | Negabinary, Balanced ternary, Golden ratio base
-
-Name a famous mathematical paradox.
-Zeno's paradoxes, Monty Hall problem, Birthday paradox | Grandfather paradox, Barber paradox | Russell's paradox, Ship of Theseus, Achilles and the tortoise, Simpson's paradox | Gabriel's horn, Hilbert's paradox of the Grand Hotel, St. Petersburg paradox, Braess's paradox | Newcomb's paradox, Coastline paradox, Two envelopes problem | Skolem's paradox, Smale's paradox, Potato paradox
-
-[Geography]
-Name a mountain peak over 8,000 meters (an eight-thousander).
-Mount Everest, K2, Kangchenjunga | Lhotse, Makalu | Cho Oyu, Dhaulagiri, Manaslu, Nanga Parbat | Annapurna, Gasherbrum I, Broad Peak, Gasherbrum II | Shishapangma | Hidden Peak
-
-Name a U.S. state capital that is NOT the largest city in its state.
-Albany, Sacramento, Austin | Tallahassee, Springfield | Lansing, Columbus, Harrisburg, Jefferson City | Olympia, Salem, Carson City, Baton Rouge | Montpelier, Pierre, Juneau | Frankfort, Augusta, Bismarck
-
-Name a major bay or gulf.
-Gulf of Mexico, Persian Gulf, Hudson Bay | Bay of Bengal, San Francisco Bay | Tampa Bay, Chesapeake Bay, Gulf of Alaska, Bay of Biscay | Gulf of Thailand, Gulf of California, Baffin Bay, Gulf of Guinea | Gulf of Aden, Bay of Fundy, Gulf of Carpentaria | Gulf of Oman, Gulf of Riga, Amundsen Gulf
-
-Name a country that is an archipelago (group of islands).
-Japan, Philippines, Indonesia | United Kingdom, New Zealand | Maldives, Bahamas, Cuba, Fiji | Seychelles, Solomon Islands, Cape Verde, Comoros | Vanuatu, Tonga, Samoa | Kiribati, Marshall Islands, Sao Tome and Principe
-
-Name a famous canyon or gorge.
-Grand Canyon, Bryce Canyon, Antelope Canyon | Zion Canyon, Copper Canyon | Colca Canyon, Fish River Canyon, Waimea Canyon, Kings Canyon | Palo Duro Canyon, Verdon Gorge, Gorge du Tarn, Kali Gandaki Gorge | Tiger Leaping Gorge, Tara River Canyon, Blyde River Canyon | Yarlung Tsangpo Grand Canyon, Cotahuasi Canyon, Capertee Valley
-
-Name a city that has hosted the Summer Olympic Games.
-Paris, London, Tokyo | Los Angeles, Athens | Beijing, Rio de Janeiro, Sydney, Rome | Barcelona, Atlanta, Seoul, Moscow | Montreal, Munich, Mexico City, Amsterdam | Antwerp, Stockholm, St. Louis
-
-Name a major river in Asia.
-Yangtze, Ganges, Yellow River | Mekong, Indus | Tigris, Euphrates, Brahmaputra, Lena | Ob, Yenisei, Amur, Irrawaddy | Salween, Pearl River, Chao Phraya | Syr Darya, Amu Darya, Tarim River
-
-[History]
-Name a wonder of the Ancient World (from the traditional seven).
-Great Pyramid of Giza, Hanging Gardens of Babylon, Lighthouse of Alexandria | Colossus of Rhodes, Statue of Zeus at Olympia | Temple of Artemis at Ephesus, Mausoleum at Halicarnassus | Pharos of Alexandria | Great Pyramid of Khufu | Olympian Zeus
-
-Name a famous ship that sank.
-Titanic, Lusitania, Britannic | Andrea Doria, Bismarck | USS Arizona, Edmund Fitzgerald, Mary Rose, Vasa | General Belgrano, Estonia, Empress of Ireland, Costa Concordia | Wilhelm Gustloff, SS Sultana, HMS Hood | Lancastria, Doña Paz, USS Indianapolis
-
-Name a historical queen or empress.
-Queen Elizabeth II, Cleopatra, Queen Victoria | Queen Elizabeth I, Marie Antoinette | Catherine the Great, Nefertiti, Mary Queen of Scots, Empress Wu Zetian | Queen Isabella I, Hatshepsut, Boudica, Eleanor of Aquitaine | Queen Anne, Empress Dowager Cixi, Queen Liliuokalani | Zenobia, Empress Theodora, Queen Nzinga
-
-Name a famous archaeological site or ancient ruin.
-Machu Picchu, Pompeii, Stonehenge | Colosseum, Chichen Itza | Petra, Acropolis of Athens, Angkor Wat, Tikal | Teotihuacan, Mesa Verde, Easter Island=Rapa Nui, Ephesus | Troy, Knossos, Persepolis | Gobekli Tepe, Mohenjo-daro, Catalhoyuk
-
-Name a famous invention from the 19th century (1801–1900).
-Telephone, Light bulb, Automobile=Car | Telegraph, Photography=Camera | Phonograph, Radio, Typewriter, Sewing machine | Steam locomotive, Dynamite, Aspirin, X-ray machine | Coca-Cola, Zipper, Escalator | Stethoscope, Braille, Safety elevator
-
-Name a leader during World War II.
-Winston Churchill, Franklin D. Roosevelt, Adolf Hitler | Joseph Stalin, Benito Mussolini | Emperor Hirohito, Harry S. Truman, Charles de Gaulle, Dwight D. Eisenhower | Hideki Tojo, Chiang Kai-shek, Bernard Montgomery, George S. Patton | Douglas MacArthur, Erwin Rommel, Vyacheslav Molotov | William Lyon Mackenzie King, John Curtin, Haile Selassie
-
-Name a famous historical library or archive.
-Library of Alexandria, Library of Congress, British Library | Vatican Apostolic Library, New York Public Library | Bodleian Library, Bibliotheque nationale de France, Trinity College Library | Library of Ashurbanipal, House of Wisdom, Imperial Library of Constantinople | Biblioteca Marciana, Laurentian Library, Morgan Library | Malatestiana Library, Herzogin Anna Amalia Library, Abbey Library of Saint Gall
-
-Name a revolution or major political uprising in history.
-American Revolution, French Revolution, Russian Revolution | Industrial Revolution, Haitian Revolution | Cuban Revolution, Chinese Communist Revolution, Glorious Revolution, Mexican Revolution | Iranian Revolution, Xinhai Revolution, Velvet Revolution | Carnation Revolution, Meiji Restoration, Hungarian Revolution of 1956 | Taiping Rebellion, Boxer Rebellion, Decembrist revolt
-
-[Pop Culture]
 Name a character from The Simpsons.
 Homer Simpson, Bart Simpson, Marge Simpson | Lisa Simpson, Maggie Simpson | Mr. Burns, Ned Flanders, Krusty the Clown, Moe Szyslak | Milhouse Van Houten, Chief Wiggum, Principal Skinner, Apu Nahasapeemapetilon | Sideshow Bob, Ralph Wiggum, Waylon Smithers | Comic Book Guy, Barney Gumble, Groundskeeper Willie
 
@@ -434,9 +98,6 @@ Jurassic Park, Jaws, E.T. the Extra-Terrestrial | Indiana Jones=Raiders of the L
 
 Name a fictional robot or android from movies or TV.
 R2-D2, C-3PO, WALL-E | Terminator, Optimus Prime | Data, Bender, BB-8, Baymax | HAL 9000, Robocop, Sonny, Ultron | Marvin the Paranoid Android, K-2SO, Johnny 5 | Kryten, Gort, Rosie the Robot
-
-Name a video game released in the 2020s that won Game of the Year at The Game Awards.
-Elden Ring, Baldur's Gate 3, The Last of Us Part II | It Takes Two, Astro Bot | Clair Obscur Expedition 33 | Game of the Year 2020 | Game of the Year 2021 | Game of the Year 2022
 
 Name a superhero team.
 The Avengers, Justice League, X-Men | Fantastic Four, Teen Titans | Guardians of the Galaxy, Suicide Squad, The Boys, Watchmen | Defenders, Thunderbolts, Young Justice | Doom Patrol, Alpha Flight, Legion of Super-Heroes | Great Lakes Avengers, Squadron Supreme, Excalibur
@@ -447,12 +108,54 @@ Scooby-Doo, Snoopy, Pluto | Goofy, Clifford the Big Red Dog | Brian Griffin, Cou
 Name a movie franchise with at least five theatrical films.
 Star Wars, Harry Potter, James Bond | Fast & Furious, Marvel Cinematic Universe | Mission Impossible, Transformers, Toy Story, Jurassic Park | Batman, Rocky, Friday the 13th, Halloween | Saw, Scream, Pirates of the Caribbean | Ice Age, Police Academy, Planet of the Apes
 
-Name a board game or party game where players draw, act, or give word clues.
-Pictionary, Charades, Taboo | Codenames, Catch Phrase | Cranium, Scattergories, Telestrations, Dixit | Balderdash, Articulate!, Wavelength, Just One | Concept, Mysterium, Gartic Phone | Time's Up!, Monikers, Celebrity
+Name a musical symbol or notation term.
+Treble clef, Bass clef, Sharp | Flat, Quarter note | Rest, Tempo, Fermata, Time signature | Key signature, Half note, Whole note, Eighth note | Staccato, Crescendo, Repeat sign | Alto clef, Coda, Da capo
 
-[Literature]
-Name a novel written by Jane Austen.
-Pride and Prejudice, Sense and Sensibility, Emma | Persuasion, Mansfield Park | Northanger Abbey | Lady Susan | Love and Freindship | Sanditon
+Name a famous drummer.
+Ringo Starr, John Bonham, Keith Moon | Neil Peart, Dave Grohl | Travis Barker, Phil Collins, Stewart Copeland, Charlie Watts | Questlove, Buddy Rich, Ginger Baker, Lars Ulrich | Chad Smith, Roger Taylor, Danny Carey | Gene Krupa, Max Roach, Tony Williams
+
+Name a music festival.
+Coachella, Woodstock, Lollapalooza | Glastonbury, Burning Man | Bonnaroo, Tomorrowland, Austin City Limits, SXSW | Electric Daisy Carnival=EDC, Ultra Music Festival, Rolling Loud, Reading and Leeds | Roskilde Festival, Fuji Rock Festival, Primavera Sound | Montreux Jazz Festival, Newport Folk Festival, Wacken Open Air
+
+Name a song by Queen.
+Bohemian Rhapsody, We Will Rock You, We Are the Champions | Don't Stop Me Now, Another One Bites the Dust | Somebody to Love, Under Pressure, Killer Queen, Radio Ga Ga | Crazy Little Thing Called Love, I Want to Break Free, Fat Bottomed Girls | Bicycle Race, Who Wants to Live Forever, You're My Best Friend | The Show Must Go On, Hammer to Fall, Princes of the Universe
+
+Name a type of dance.
+Ballet, Hip hop, Salsa | Happy dance | Tango, Waltz, Tap, Ballroom, Breakdance | Samba, Jive, Flamenco, Foxtrot, Swing | Bachata, Paso doble, Krump, Bharatanatyam | Butoh, Gumboot, Morris
+
+Name a famous hip-hop or rap artist.
+Eminem, Drake, Kendrick Lamar | Kanye West, Tupac Shakur=2Pac | Jay-Z, Snoop Dogg, Notorious B.I.G.=Biggie Smalls, Nicki Minaj | Lil Wayne, Travis Scott, J. Cole, Tyler the Creator | Ice Cube, Nas, Outkast=Andre 3000 | MF DOOM, Rakim, Lauryn Hill
+
+Name a character from SpongeBob SquarePants.
+SpongeBob SquarePants, Patrick Star, Squidward Tentacles | Mr. Krabs, Sandy Cheeks | Plankton, Gary the Snail, Mrs. Puff, Pearl Krabs | Karen Plankton, Larry the Lobster, Mermaid Man, Barnacle Boy | Flying Dutchman, King Neptune, Patchy the Pirate | Man Ray, Dirty Bubble, Squilliam Fancyson
+
+Name a Pixar villain.
+Syndrome, Lotso, Hopper | Randall Boggs, Sid Phillips | Ernesto de la Cruz, Charles Muntz, Auto, Waternoose | Emperor Zurg, Chick Hicks, Chef Skinner | Evelyn Deavor, Stinky Pete, Mor'du | Miles Axlerod, Gabby Gabby, Thunderclap
+
+Name a movie featuring time travel.
+Back to the Future, Avengers Endgame, The Terminator | Interstellar, Looper | Donnie Darko, Bill & Ted's Excellent Adventure, About Time, Twelve Monkeys | The Time Machine, Tenet, Click, X-Men Days of Future Past | Predestination, Primer, Hot Tub Time Machine | La Jetée, Time Bandits, Frequency
+
+Name a famous classical ballet.
+The Nutcracker, Swan Lake, Sleeping Beauty | Romeo and Juliet, Cinderella | Giselle, Don Quixote, Coppelia, Firebird | The Rite of Spring, Spartacus, La Sylphide | Petrushka, Daphnis et Chloe, Sylvia | La Bayadère, Raymonda, Les Sylphides
+
+Name a Beatles song.
+Hey Jude, Let It Be, Yesterday | Yellow Submarine, Here Comes the Sun | Come Together, Help!, Twist and Shout, Strawberry Fields Forever | Eleanor Rigby, Blackbird, In My Life, Penny Lane | A Day in the Life, Lucy in the Sky with Diamonds, Something | While My Guitar Gently Weeps, Norwegian Wood, Helter Skelter
+
+[Books & Language]
+Name a dystopian novel.
+1984, The Hunger Games, Brave New World | Fahrenheit 451, The Handmaid's Tale | Animal Farm, The Giver, Lord of the Flies, A Clockwork Orange | Divergent, The Maze Runner, Do Androids Dream of Electric Sheep | We, Parable of the Sower, Never Let Me Go | The Dispossessed, Anthem, Oryx and Crake
+
+Name a famous poet.
+William Shakespeare, Edgar Allan Poe, Robert Frost | Emily Dickinson, Maya Angelou | Langston Hughes, Walt Whitman, Homer, Pablo Neruda | Sylvia Plath, Shel Silverstein, Oscar Wilde, William Wordsworth | T.S. Eliot, John Keats, Lord Byron | Rainer Maria Rilke, Matsuo Basho, Sappho
+
+Name a book series written for children or young adults.
+Harry Potter, Percy Jackson, Diary of a Wimpy Kid | The Hunger Games, Goosebumps | Magic Tree House, Captain Underpants, The Chronicles of Narnia, Twilight | A Series of Unfortunate Events, Warriors, Artemis Fowl | Animorphs, Redwall, His Dark Materials | The Bartimaeus Sequence, Pendragon, Skulduggery Pleasant
+
+Name a famous author.
+William Shakespeare, J.K. Rowling, Stephen King | Ghostwriter | Charles Dickens, Jane Austen, Roald Dahl, Mark Twain | Agatha Christie, George Orwell, Dr. Seuss, Hemingway | Toni Morrison, Kafka, Virginia Woolf, Tolkien | Borges, Clarice Lispector, Italo Calvino
+
+Name a fictional detective.
+Sherlock Holmes, Batman, Scooby-Doo | Watson | Hercule Poirot, Miss Marple, Nancy Drew, Columbo | Inspector Gadget, Benoit Blanc, Monk, Hardy Boys | Father Brown, Philip Marlowe, Sam Spade, Luther | C. Auguste Dupin, Judge Dee, Precious Ramotswe
 
 Name a famous fictional wizard or witch.
 Harry Potter, Gandalf, Merlin | Hermione Granger, Albus Dumbledore | Voldemort, Wicked Witch of the West, Sabrina Spellman, Doctor Strange | Saruman, Morgan le Fay, Glinda, Maleficent | Ged=Sparrowhawk, Rincewind, Circe | Prospero, Radagast, Elminster
@@ -463,13 +166,59 @@ Lord of the Flies, Treasure Island, Robinson Crusoe | Jurassic Park, The Odyssey
 Name a famous fairy tale collected by the Brothers Grimm or Hans Christian Andersen.
 Cinderella, Snow White, Little Red Riding Hood | Sleeping Beauty, Rapunzel | Hansel and Gretel, The Little Mermaid, The Ugly Duckling, Rumpelstiltskin | The Frog Prince, Thumbelina, The Snow Queen, The Princess and the Pea | The Emperor's New Clothes, Bremen Town Musicians, The Steadfast Tin Soldier | The Juniper Tree, Bearskin, The Six Swans
 
-Name a Greek or Roman mythological monster.
-Minotaur, Medusa, Cyclops | Cerberus, Hydra | Chimera, Sphinx, Kraken, Siren | Harpy, Gorgon, Scylla, Charybdis | Nemean Lion, Typhon, Echidna | Orthrus, Python, Ladon
-
 Name a Pulitzer Prize-winning novel.
 To Kill a Mockingbird, The Grapes of Wrath, The Old Man and the Sea | The Color Purple, Beloved | All the Light We Cannot See, The Road, The Goldfinch, Gone with the Wind | Lonesome Dove, Demon Copperhead, The Underground Railroad, Middlesex | A Confederacy of Dunces, Interpreter of Maladies, The Overstory | Tinker Tailor Soldier Spy, The Amazing Adventures of Kavalier & Clay, Olive Kitteridge
 
-[Food & drink]
+Name a character from Alice's Adventures in Wonderland.
+Alice, Cheshire Cat, Mad Hatter | Queen of Hearts, White Rabbit | Caterpillar, March Hare, Tweedledum, Tweedledee | Dormouse, Jabberwock, Red Queen, White Queen | Mock Turtle, Gryphon, King of Hearts | Knave of Hearts, Humpty Dumpty, Duchess
+
+Name a character from The Lord of the Rings or The Hobbit.
+Frodo Baggins, Gandalf, Gollum | Bilbo Baggins, Aragorn | Legolas, Gimli, Samwise Gamgee, Sauron | Saruman, Boromir, Merry, Pippin | Galadriel, Elrond, Smaug, Treebeard | Tom Bombadil, Éowyn, Faramir
+
+[Everyday Life]
+Name something with layers.
+Cake, Onion, Lasagna | Ogres | Earth, Sandwich, Atmosphere, Skin | Croissant, Trifle, Parfait, Baklava | Plywood, Mille-feuille, Russian doll, Sedimentary rock | Damascus steel, Lacquerware, Tree bark
+
+Name something named after a person.
+Sandwich, America | Junior | Teddy bear, Fahrenheit, Diesel, Newton | Braille, Cardigan, Caesar salad, Pavlova | Leotard, Jacuzzi, Saxophone, Silhouette | Mansard roof, Shrapnel, Derrick
+
+Name a button on a calculator.
+Plus, Minus, Equals | On | Multiply, Divide, Percent, Decimal point | Square root, Clear, AC, Pi | Sine, Cosine, Tangent, Memory recall, Log | Reciprocal, nCr, Degrees-radians
+
+Name something that traditionally comes in threes.
+Three Little Pigs, Wishes, Primary colors | Three Musketeers | Blind Mice, Meals, Traffic lights, Medals | Stooges, Wise Men, Bears, Tenses | Fates, Trilogy, Triathlon, Triplets | Graces, Gorgons, Norns
+
+Name something people sign.
+Check, Contract, Autograph | Stop sign | Lease, Birthday card, Petition, Treaty | Waiver, Yearbook, Will, Receipt | Guestbook, Affidavit, Cast, NDA | Deed of covenant, Charter, Concordat
+
+Name something you'd find under the bathroom sink.
+Toilet paper, Cleaner, Plunger | Pipes | Bleach, Shampoo, Sponge, Towels | Toilet brush, Trash bags, Hair dryer, Soap | Drain cleaner, Bandages, Curling iron, Bucket | Shutoff valve, U-bend, Mousetrap
+
+Name something you'd see at a doctor's office.
+Stethoscope, Doctor, Needle | Apple | Thermometer, Scales, Nurse, Waiting room, Magazines | Blood pressure cuff, Tongue depressor, Gloves, Exam table | Otoscope, Reflex hammer, Eye chart, Sharps bin | Ophthalmoscope, Tuning fork, Autoclave
+
+Name a place where you have to be quiet.
+Library, Church, Movie theater | Your mom's room | Museum, Hospital, Exam hall, Theatre | Courtroom, Golf course, Quiet car, Funeral | Recording studio, Temple, Cemetery, Spa | Anechoic chamber, Trappist monastery, Bird hide
+
+[Food & Drink]
+Name a breakfast food.
+Eggs, Pancakes, Bacon | Waffles, Cereal | Oatmeal, French toast, Toast, Bagel | Croissant, Hash browns, Sausage | Omelet, Crepes, Muffin | Shakshuka, Congee, Kedgeree
+
+Name a condiment or sauce.
+Ketchup, Mustard, Mayonnaise | Ranch dressing, BBQ sauce | Hot sauce, Soy sauce, Salsa, Tartar sauce | Relish, Aioli, Pesto | Sriracha, Worcestershire sauce, Hollandaise | Tahini, Chimichurri, Harissa
+
+Name a cocktail or mixed drink.
+Margarita, Martini, Mojito | Pina Colada, Old Fashioned | Bloody Mary, Cosmopolitan, Daiquiri, Moscow Mule | Negroni, Manhattan, Mai Tai, Whiskey Sour | Mimosa, Aperol Spritz, Long Island Iced Tea | Sidecar, Sazerac, Boulevardier
+
+Name a type of bean or legume.
+Black bean, Kidney bean, Chickpea=Garbanzo bean | Pinto bean, Lentil | Soybeans, Green bean, Lima bean, Navy bean | Cannellini bean, Edamame, Mung bean, Fava bean | Peanuts, Black-eyed pea, Adzuki bean | Lupini bean, Borlotti bean, Tepary bean
+
+Name a chocolate candy bar.
+Snickers, Kit Kat, Hershey's | Reese's, Twix | Milky Way, 3 Musketeers, Butterfinger, Crunch | Almond Joy, Mounds, Baby Ruth, PayDay | Toblerone, Cadbury Dairy Milk, Mars bar | Skor, Heath bar, Lion bar
+
+Name a cut of beef or steak.
+Ribeye, Filet mignon, Sirloin | T-bone, New York strip | Brisket, Flank steak, Skirt steak, Prime rib | Porterhouse, Chuck roast, Short ribs, Round steak | Hanger steak, Tri-tip, Flat iron steak | Denver steak, Bavette, Picanha
+
 Name a type of seafood or shellfish.
 Shrimp, Lobster, Crab | Salmon, Tuna | Oyster, Clam, Mussel, Scallop | Squid=Calamari, Octopus, Cod, Crawfish=Crayfish | Halibut, Sardine, Anchovy, Trout | Abalone, Sea urchin=Uni, Geoduck
 
@@ -494,9 +243,135 @@ Broccoli, Spinach, Lettuce | Cucumber, Green beans | Peas, Celery, Zucchini, Asp
 Name a type of sausage.
 Hot dog, Pepperoni, Bratwurst | Chorizo, Italian sausage | Kielbasa, Andouille, Breakfast sausage, Frankfurter | Salami, Blood sausage=Black pudding, Merguez, Boudin |Weisswurst, Mortadella, Linguica | Nduja, Sucuk, Lap cheong
 
-[Sports]
-Name a position in American football.
-Quarterback, Wide receiver, Running back | Tight end, Linebacker | Cornerback, Safety, Kicker, Center | Offensive tackle, Guard, Defensive end, Defensive tackle | Punter, Fullback, Long snapper | Nose tackle, Gunner, Edge rusher
+Name a variety of chili pepper.
+Jalapeno, Habanero, Cayenne | Ghost pepper, Poblano | Carolina Reaper, Serrano, Bell pepper, Chipotle | Anaheim pepper, Scotch bonnet, Thai chili, Banana pepper | Pepperoncini, Shishito, Fresno chili | Piri piri, Aji amarillo, Rocoto
+
+Name a cooking method or kitchen technique.
+Baking, Frying, Boiling | Grilling, Roasting | Steaming, Sauteing, Broiling, Poaching | Braising, Simmering, Blanching, Smoking | Sous vide, Flambeing, Tempering | Confit, Brining, Basting
+
+Name a flavor of potato chip or savory snack.
+Original=Plain, Barbecue, Sour cream and onion | Salt and vinegar, Nacho cheese | Cool Ranch, Cheddar and sour cream, Jalapeno, Dill pickle | Honey mustard, Pizza, Sea salt and cracked pepper | Ketchup, Prawn cocktail, All-dressed | Truffle, Wasabi, Worcester sauce
+
+[Geography]
+Name a famous bridge.
+Golden Gate Bridge, Brooklyn Bridge, Tower Bridge | London Bridge, Sydney Harbour Bridge | Millau Viaduct, Mackinac Bridge, Chesapeake Bay Bridge, George Washington Bridge | Rialto Bridge, Ponte Vecchio, Akashi Kaikyo Bridge | Forth Bridge, Charles Bridge, Clifton Suspension Bridge | Seven Mile Bridge, Øresund Bridge, Confederation Bridge
+
+Name a sea or ocean.
+Pacific Ocean, Atlantic Ocean, Mediterranean Sea | Sea World | Indian Ocean, Arctic Ocean, Red Sea, Caribbean Sea, Black Sea | Baltic Sea, North Sea, Dead Sea, Caspian Sea, Coral Sea | Tasman Sea, Adriatic Sea, Aegean Sea, Bering Sea | Sargasso Sea, Sea of Marmara, Amundsen Sea
+
+Name a U.S. national park.
+Yellowstone, Yosemite, Grand Canyon | Zion, Joshua Tree | Glacier, Rocky Mountain, Acadia, Everglades | Olympic, Sequoia, Denali, Arches | Bryce Canyon, Mammoth Cave, Badlands | Dry Tortugas, Isle Royale, Gates of the Arctic
+
+Name a volcano (active or dormant).
+Mount Vesuvius, Mount Fuji, Mount St. Helens | Krakatoa, Mount Etna | Mauna Loa, Kilauea, Mount Kilimanjaro, Mount Rainier | Eyjafjallajokull, Mount Pinatubo, Popocatepetl, Cotopaxi | Mount Tambora, Stromboli, Mount Erebus | Mount Nyiragongo, Ol Doinyo Lengai, Mount Unzen
+
+Name a peninsula.
+Florida, Arabian Peninsula, Korean Peninsula | Iberian Peninsula, Baja California | Italian Peninsula, Yucatan Peninsula, Malay Peninsula, Scandinavian Peninsula | Balkan Peninsula, Sinai Peninsula, Kamchatka Peninsula, Horn of Africa | Cape York Peninsula, Kola Peninsula, Crimean Peninsula | Jutland, Peloponnese, Reykjanes Peninsula
+
+Name a very small country.
+Vatican City, Monaco | Sealand | San Marino, Liechtenstein, Malta, Luxembourg | Andorra, Singapore, Maldives, Nauru | Tuvalu, Palau, Marshall Islands, Barbados | Saint Kitts and Nevis, Grenada, Seychelles
+
+Name a city with a river running through it.
+London, Paris, Cairo | Venice | Rome, New York, Budapest, Vienna, Bangkok | Prague, Dublin, Florence, Baghdad, Glasgow | Belgrade, Bratislava, Porto, Brisbane, Khartoum | Ulm, Passau, Ljubljana
+
+Name a strait, channel, or canal.
+English Channel, Suez Canal, Panama Canal | TV channel | Strait of Gibraltar, Bering Strait, Strait of Hormuz | Bosphorus, Strait of Magellan, Kiel Canal, Erie Canal | Dardanelles, Strait of Malacca, Öresund, Cook Strait | Strait of Otranto, Euripus, Corryvreckan
+
+Name a US state capital.
+Sacramento, Austin, Boston |  | Albany, Atlanta, Denver, Phoenix, Nashville | Tallahassee, Columbus, Annapolis, Honolulu, Olympia | Juneau, Lansing, Springfield, Trenton | Pierre, Montpelier, Dover, Frankfort
+
+Name a major bay or gulf.
+Gulf of Mexico, Persian Gulf, Hudson Bay | Bay of Bengal, San Francisco Bay | Tampa Bay, Chesapeake Bay, Gulf of Alaska, Bay of Biscay | Gulf of Thailand, Gulf of California, Baffin Bay, Gulf of Guinea | Gulf of Aden, Bay of Fundy, Gulf of Carpentaria | Gulf of Oman, Gulf of Riga, Amundsen Gulf
+
+Name a famous canyon or gorge.
+Grand Canyon, Bryce Canyon, Antelope Canyon | Zion Canyon, Copper Canyon | Colca Canyon, Fish River Canyon, Waimea Canyon, Kings Canyon | Palo Duro Canyon, Verdon Gorge, Gorge du Tarn, Kali Gandaki Gorge | Tiger Leaping Gorge, Tara River Canyon, Blyde River Canyon | Yarlung Tsangpo Grand Canyon, Cotahuasi Canyon, Capertee Valley
+
+Name a river.
+Nile, Amazon, Mississippi | River Phoenix | Thames, Yangtze, Ganges, Seine, Danube | Rhine, Colorado, Congo, Mekong, Hudson | Volga, Zambezi, Indus, Orinoco | Irrawaddy, Lena, Okavango, D River
+
+[History & Mythology]
+Name a famous scientist.
+Albert Einstein, Isaac Newton, Marie Curie | Bill Nye, Doc Brown | Charles Darwin, Stephen Hawking, Galileo, Nikola Tesla | Louis Pasteur, Rosalind Franklin, Niels Bohr, Jane Goodall | Mendel, Faraday, Carl Sagan, Alexander Fleming | Lise Meitner, Chien-Shiung Wu, Barbara McClintock
+
+Name a famous painting.
+Mona Lisa, The Starry Night, The Last Supper | The Scream, Girl with a Pearl Earring | American Gothic, Guernica, The Persistence of Memory, Sunflowers | The Birth of Venus, Nighthawks, The Great Wave off Kanagawa | Las Meninas, The Kiss, Whistler's Mother | Saturn Devouring His Son, The Garden of Earthly Delights, Christina's World
+
+Name a famous castle.
+Windsor Castle, Neuschwanstein, Hogwarts | White Castle | Tower of London, Edinburgh Castle, Buckingham Palace | Dracula's Castle=Bran Castle, Himeji, Versailles, Warwick | Alhambra, Eilean Donan, Conwy, Leeds Castle | Krak des Chevaliers, Predjama, Hohenzollern
+
+Name a famous speech in history.
+I Have a Dream, Gettysburg Address | Give me liberty or give me death, Blood toil tears and sweat | Tear down this wall, We shall fight on the beaches, Ask not what your country can do for you | Ain't I a Woman, Day of Infamy, Cross of Gold | Quit India, Checkers speech, Tryst with Destiny | Duties of American Citizenship, Appeal of 18 June, St. Crispin's Day Speech
+
+Name a famous unsolved mystery.
+Bermuda Triangle, Jack the Ripper | Who ate the last cookie | Area 51, Amelia Earhart, Loch Ness Monster, Atlantis | D.B. Cooper, Zodiac Killer, Mary Celeste, Stonehenge | Voynich manuscript, Dyatlov Pass, Roanoke, Wow! signal | Tamam Shud, Flannan Isles, Max Headroom hijacking
+
+Name a famous philosopher.
+Socrates, Plato, Aristotle | Yoda | Confucius, Nietzsche, Descartes, Kant | Marx, John Locke, Voltaire, Pythagoras, Lao Tzu | Kierkegaard, Hume, Simone de Beauvoir, Diogenes | Hypatia, Anscombe, Nagarjuna, Zera Yacob
+
+Name a famous explorer.
+Christopher Columbus, Marco Polo | Dora the Explorer | Magellan, Neil Armstrong, Captain Cook, Vasco da Gama | Shackleton, Lewis and Clark, Amundsen, Livingstone | Ibn Battuta, Leif Erikson, Cortés, Amelia Earhart | Zheng He, Nellie Bly, Freya Stark
+
+Name a famous queen or empress.
+Queen Elizabeth II, Cleopatra, Queen Victoria | Queen Elizabeth I, Marie Antoinette | Catherine the Great, Nefertiti, Mary Queen of Scots, Empress Wu Zetian | Queen Isabella I, Hatshepsut, Boudica, Eleanor of Aquitaine | Queen Anne, Empress Dowager Cixi, Queen Liliuokalani | Zenobia, Empress Theodora, Queen Nzinga
+
+Name something invented in the 1800s.
+Telephone, Light bulb, Automobile=Car | Telegraph, Photography=Camera | Phonograph, Radio, Typewriter, Sewing machine | Steam locomotive, Dynamite, Aspirin, X-ray machine | Coca-Cola, Zipper, Escalator | Stethoscope, Braille, Safety elevator
+
+Name a leader during World War II.
+Winston Churchill, Franklin D. Roosevelt, Adolf Hitler | Joseph Stalin, Benito Mussolini | Emperor Hirohito, Harry S. Truman, Charles de Gaulle, Dwight D. Eisenhower | Hideki Tojo, Chiang Kai-shek, Bernard Montgomery, George S. Patton | Douglas MacArthur, Erwin Rommel, Vyacheslav Molotov | William Lyon Mackenzie King, John Curtin, Haile Selassie
+
+Name a revolution or major political uprising in history.
+American Revolution, French Revolution, Russian Revolution | Industrial Revolution, Haitian Revolution | Cuban Revolution, Chinese Communist Revolution, Glorious Revolution, Mexican Revolution | Iranian Revolution, Xinhai Revolution, Velvet Revolution | Carnation Revolution, Meiji Restoration, Hungarian Revolution of 1956 | Taiping Rebellion, Boxer Rebellion, Decembrist revolt
+
+Name a Greek or Roman mythological monster.
+Minotaur, Medusa, Cyclops | Cerberus, Hydra | Chimera, Sphinx, Kraken, Siren | Harpy, Gorgon, Scylla, Charybdis | Nemean Lion, Typhon, Echidna | Orthrus, Python, Ladon
+
+Name a Roman emperor.
+Julius Caesar, Augustus, Nero | Caligula, Marcus Aurelius | Constantine the Great, Trajan, Hadrian, Claudius | Tiberius, Diocletian, Vespasian, Commodus | Titus, Septimius Severus, Antoninus Pius | Caracalla, Aurelian, Justinian I
+
+[Science & Math]
+Name an organ in the human body.
+Heart, Brain, Lungs | Liver, Stomach | Kidneys, Skin, Pancreas, Small intestine | Spleen, Gallbladder, Bladder | Appendix, Esophagus, Thyroid | Pineal gland, Thymus, Pituitary gland
+
+Name something too small to see with your eyes.
+Atom, Germ, Virus | Ghost | Bacteria, Cell, Molecule, Electron | DNA, Proton, Quark, Amoeba | Tardigrade, Protein, Neutrino, Prion | Mycoplasma, Virophage, Gluon
+
+Name a vitamin or mineral your body needs.
+Vitamin C, Vitamin D, Calcium, Iron | Water | Vitamin A, Vitamin B12, Zinc, Magnesium | Potassium, Vitamin E, Vitamin K, Sodium | Folate=Folic acid, Iodine, Niacin, Biotin, Riboflavin | Molybdenum, Manganese, Pantothenic acid
+
+Name a part of the face.
+Nose, Eyes, Mouth | Face | Lips, Cheeks, Chin, Forehead, Eyebrows | Eyelashes, Jaw, Temple, Nostril, Eyelid | Philtrum, Dimple, Bridge of the nose, Cupid's bow | Glabella, Canthus, Nasolabial fold
+
+Name something that runs in families.
+Eye color, Height, Hair color | Noses | Freckles, Baldness, Twins, Diabetes | Dimples, Color blindness, Left-handedness, Allergies | Red hair, Family business, Widow's peak, Heirlooms | Cleft chin, Hitchhiker's thumb, Photic sneeze reflex
+
+Name a type of metal.
+Gold, Silver, Iron, Steel | Heavy metal | Copper, Aluminum, Bronze, Platinum | Brass, Titanium, Lead, Tin, Zinc | Nickel, Tungsten, Pewter, Cobalt, Mercury | Gallium, Osmium, Electrum, Orichalcum
+
+Name something found in your blood.
+Red blood cells, Iron, White blood cells | Vampire | Platelets, Plasma, Oxygen, Sugar=Glucose | Hemoglobin, Antibodies, Cholesterol, Water | Insulin, Electrolytes, Clotting factors, Urea | Fibrinogen, Basophil, Albumin
+
+Name a type of graph or chart used to display data.
+Bar chart, Pie chart, Line graph | Scatter plot, Histogram | Box plot, Venn diagram, Area chart, Heat map | Gantt chart, Radar chart, Tree map, Bubble chart | Sankey diagram, Violin plot, Waterfall chart | Candlestick chart, Smith chart, Nomogram
+
+[Sports & Games]
+Name a Super Smash Bros. fighter.
+Mario, Link, Pikachu, Kirby | Master Hand | Donkey Kong, Samus, Yoshi, Fox, Luigi | Jigglypuff, Ness, Captain Falcon, Peach, Bowser | Sonic, Snake, Marth, Ice Climbers, Joker | R.O.B., Wii Fit Trainer, Duck Hunt, Piranha Plant
+
+Name a video game series created by Nintendo.
+Super Mario, The Legend of Zelda, Pokemon | Animal Crossing, Mario Kart | Metroid, Kirby, Splatoon, Fire Emblem | Star Fox, Pikmin, F-Zero | EarthBound=Mother, Xenoblade Chronicles, Kid Icarus | Punch-Out!!, WarioWare, Golden Sun
+
+Name a classic arcade game.
+Pac-Man, Donkey Kong, Space Invaders | Galaga, Tetris | Frogger, Asteroids, Street Fighter, Centipede | Pong, Dig Dug, Q*bert | Defender, Joust, Tempest | Missile Command, BurgerTime, Robotron 2084
+
+Name something you can mine in Minecraft.
+Diamond, Iron, Coal | Gold, Emerald | Redstone, Lapis Lazuli, Copper, Obsidian | Quartz, Ancient Debris, Glowstone | Amethyst Shard, Clay, Gravel | Gilded Blackstone, Sculk, End Stone
+
+Name a video game console made by Sony, Microsoft, or Nintendo.
+PlayStation 5, Xbox Series X, Nintendo Switch | PlayStation 4, Wii | PlayStation 2, Xbox 360, Nintendo 64, Game Boy | Super Nintendo=SNES, Nintendo DS, PlayStation 3, Xbox One | GameCube, Wii U, PlayStation Portable=PSP | Virtual Boy, Xbox Series S, Nintendo 3DS
+
+Name a video game released in the 2020s.
+Elden Ring, Elden Ring Nightreign |  | Baldur's Gate 3, Hogwarts Legacy, Zelda: Tears of the Kingdom | Astro Bot, Hades II, Balatro, It Takes Two, Palworld | Clair Obscur: Expedition 33, Hollow Knight: Silksong, Animal Crossing: New Horizons | Inscryption, Tunic, Unpacking
 
 Name a famous basketball player.
 Michael Jordan, LeBron James, Kobe Bryant | Stephen Curry, Shaquille O'Neal | Kevin Durant, Magic Johnson, Larry Bird, Kareem Abdul-Jabbar | Tim Duncan, Nikola Jokic, Giannis Antetokounmpo, Wilt Chamberlain | Bill Russell, Allen Iverson, Dirk Nowitzki | Hakeem Olajuwon, Oscar Robertson, Elgin Baylor
@@ -513,98 +388,8 @@ Hole-in-one, Birdie, Eagle | Bogey, Par | Albatross=Double eagle, Bunker=Sand tr
 Name a Major League Baseball team.
 New York Yankees, Los Angeles Dodgers, Boston Red Sox | Chicago Cubs, New York Mets | San Francisco Giants, Houston Astros, Atlanta Braves, St. Louis Cardinals | Philadelphia Phillies, Toronto Blue Jays, Seattle Mariners, San Diego Padres | Texas Rangers, Baltimore Orioles, Detroit Tigers | Minnesota Twins, Milwaukee Brewers, Cincinnati Reds
 
-Name a combat sport or Olympic fighting discipline.
-Boxing, Wrestling, Judo | Taekwondo, Karate | Fencing, Mixed martial arts=MMA, Kickboxing, Muay Thai | Brazilian Jiu-Jitsu, Sumo, Greco-Roman wrestling | Sambo, Savate, Lethwei | Pankration, Catch wrestling, Kendo
-
-[Music]
-Name a string instrument played with a bow.
-Violin, Cello, Viola | Double bass=Contrabass | Fiddle, Erhu | Nyckelharpa, Hurdy-gurdy | Morin khuur, Hardanger fiddle | Rebec, Viol=Viola da gamba, Sarangi
-
-Name a musical symbol or notation term.
-Treble clef, Bass clef, Sharp | Flat, Quarter note | Rest, Tempo, Fermata, Time signature | Key signature, Half note, Whole note, Eighth note | Staccato, Crescendo, Repeat sign | Alto clef, Coda, Da capo
-
-Name a famous drummer.
-Ringo Starr, John Bonham, Keith Moon | Neil Peart, Dave Grohl | Travis Barker, Phil Collins, Stewart Copeland, Charlie Watts | Questlove, Buddy Rich, Ginger Baker, Lars Ulrich | Chad Smith, Roger Taylor, Danny Carey | Gene Krupa, Max Roach, Tony Williams
-
-Name a music festival.
-Coachella, Woodstock, Lollapalooza | Glastonbury, Burning Man | Bonnaroo, Tomorrowland, Austin City Limits, SXSW | Electric Daisy Carnival=EDC, Ultra Music Festival, Rolling Loud, Reading and Leeds | Roskilde Festival, Fuji Rock Festival, Primavera Sound | Montreux Jazz Festival, Newport Folk Festival, Wacken Open Air
-
-Name a song by Queen.
-Bohemian Rhapsody, We Will Rock You, We Are the Champions | Don't Stop Me Now, Another One Bites the Dust | Somebody to Love, Under Pressure, Killer Queen, Radio Ga Ga | Crazy Little Thing Called Love, I Want to Break Free, Fat Bottomed Girls | Bicycle Race, Who Wants to Live Forever, You're My Best Friend | The Show Must Go On, Hammer to Fall, Princes of the Universe
-
-Name a type of voice part in a choir.
-Soprano, Alto, Tenor | Bass | Baritone, Mezzo-soprano | Contralto, Countertenor | Falsetto, Treble | Coloratura soprano, Heldentenor, Basso profondo
-
-Name a famous hip-hop or rap artist.
-Eminem, Drake, Kendrick Lamar | Kanye West, Tupac Shakur=2Pac | Jay-Z, Snoop Dogg, Notorious B.I.G.=Biggie Smalls, Nicki Minaj | Lil Wayne, Travis Scott, J. Cole, Tyler the Creator | Ice Cube, Nas, Outkast=Andre 3000 | MF DOOM, Rakim, Lauryn Hill
-
-[Animals]
-Name an animal with horns or antlers.
-Deer, Moose, Rhino=Rhinoceros | Bull=Cow, Goat | Ram=Sheep, Elk, Reindeer=Caribou, Antelope | Gazelle, Bison=Buffalo, Ibex, Narwhal | Impala, Wildebeest, Kudu | Saiga antelope, Okapi, Markhor
-
-Name an amphibian.
-Frog, Toad, Salamander | Newt, Axolotl | Tree frog, Bullfrog, Poison dart frog | Cane toad, Tadpole, Tiger salamander | Hellbender, Caecilian, Glass frog | Olm, Surinam toad, Goliath frog
-
-Name a bird known for mimicking sounds or human speech.
-Parrot, Mockingbird, Crow | Raven, Lyrebird | Cockatoo, Parakeet=Budgerigar, Macaw, Starling | Myna bird, Magpie, Blue jay | African grey parrot, Cockatiel, Bowerbird | Catbird, Thrasher, Kookaburra
-
-Name an animal that lives in the Arctic or Antarctica.
-Polar bear, Penguin, Seal | Walrus, Arctic fox | Reindeer, Narwhal, Beluga whale, Snowy owl | Musk ox, Puffin, Harp seal, Emperor penguin | Arctic hare, Leopard seal, Wolverine | Ptarmigan, Weddell seal, Ross seal
-
-Name an invertebrate (an animal without a backbone).
-Spider, Octopus, Worm=Earthworm | Jellyfish, Crab | Bee, Butterfly, Squid, Snail | Lobster, Starfish, Scorpion, Ant | Sponge, Coral, Clam | Tardigrade, Horseshoe crab, Nautilus
-
-[Science]
-Name a blood type in the ABO and Rh systems.
-O positive, A positive, O negative | B positive, AB positive | A negative, B negative | AB negative | Rh null=Golden blood | Bombay blood group=hh blood group
-
-Name a type of white blood cell or immune cell.
-White blood cell=Leukocyte, T cell, B cell | Macrophage, Neutrophil | Lymphocyte, Natural killer cell, Monocyte, Eosinophil | Basophil, Dendritic cell, Mast cell | Phagocyte, Plasma cell | Langerhans cell, Kupffer cell, Microglia
-
-Name a noble gas or halogen on the periodic table.
-Helium, Neon, Chlorine | Fluorine, Argon | Krypton, Xenon, Bromine, Iodine | Radon, Astatine, Oganesson | Tennessine | Ununoctium
-
-Name a moon of Jupiter or Saturn.
-Europa, Titan, Io | Ganymede, Callisto | Enceladus, Rhea, Mimas, Hyperion | Iapetus, Tethys, Dione, Phoebe | Amalthea, Miranda, Pan | Prometheus, Pandora, Methone
-
-Name a state of matter or phase transition.
-Solid, Liquid, Gas | Plasma, Melting | Freezing, Evaporation, Condensation, Sublimation | Deposition, Bose-Einstein condensate, Superfluid | Quark-gluon plasma, Degenerate matter, Time crystal | Rydberg polaron, Fermionic condensate, Supercritical fluid
-
-[Mathematics]
-Name a famous irrational number or mathematical constant.
-Pi, Golden ratio=Phi, Euler's number=e | Square root of 2 | Square root of 3, Square root of 5 | Tau, Silver ratio | Apery's constant, Catalan's constant | Khinchin's constant, Conway's constant, Plastic ratio
-
-Name a type of graph or chart used to display data.
-Bar chart, Pie chart, Line graph | Scatter plot, Histogram | Box plot, Venn diagram, Area chart, Heat map | Gantt chart, Radar chart, Tree map, Bubble chart | Sankey diagram, Violin plot, Waterfall chart | Candlestick chart, Smith chart, Nomogram
-
-Name a property of addition or multiplication in algebra.
-Commutative property, Associative property, Distributive property | Identity property, Inverse property | Zero property of multiplication, Closure property, Reflexive property | Symmetric property, Transitive property, Substitution property | Trichotomy property, Cancellation property | Idempotent law, Absorption law, De Morgan's laws
-
-Name a type of function in algebra or calculus.
-Linear function, Quadratic function, Exponential function | Logarithmic function, Cubic function | Polynomial function, Rational function, Absolute value function, Step function | Piecewise function, Square root function, Reciprocal function | Gamma function, Zeta function, Bessel function | Weierstrass function, Dirichlet function, Cantor function
-
-Name a famous female mathematician or computer scientist.
-Ada Lovelace, Katherine Johnson, Grace Hopper | Emmy Noether, Hypatia | Maryam Mirzakhani, Sophie Germain, Sofia Kovalevskaya, Dorothy Vaughan | Mary Jackson, Margaret Hamilton, Florence Nightingale | Karen Uhlenbeck, Julia Robinson, Maria Gaetana Agnesi | Émilie du Châtelet, Radia Perlman, Shakuntala Devi
-
-[History]
-Name a famous ship or vessel from space exploration.
-Apollo 11, Space Shuttle Challenger, Sputnik 1 | Voyager 1, International Space Station=ISS | Apollo 13, Space Shuttle Columbia, Hubble Space Telescope, Vostok 1 | Voyager 2, Cassini, New Horizons, Crew Dragon | Mir, Skylab, Friendship 7 | Luna 2, Venera 7, Hayabusa
-
-Name a famous speech or document in American history.
-Declaration of Independence, U.S. Constitution, Bill of Rights | Emancipation Proclamation, Gettysburg Address | I Have a Dream, Articles of Confederation, Federalist Papers, Monroe Doctrine | Mayflower Compact, Seneca Falls Declaration, Common Sense | Truman Doctrine, Marshall Plan, Farewell Address | Morrill Land-Grant Act, Northwest Ordinance, Wilmot Proviso
-
-Name a famous ancient Roman emperor.
-Julius Caesar, Augustus, Nero | Caligula, Marcus Aurelius | Constantine the Great, Trajan, Hadrian, Claudius | Tiberius, Diocletian, Vespasian, Commodus | Titus, Septimius Severus, Antoninus Pius | Caracalla, Aurelian, Justinian I
-
-Name a famous historical clock, calendar, or timekeeping device.
-Sundial, Hourglass, Big Ben | Atomic clock, Stopwatch | Grandfather clock, Pocket watch, Water clock, Mayan calendar | Julian calendar, Gregorian calendar, Antikythera mechanism | Cuckoo clock, Pendulum clock, Marine chronometer | Astrolabe, Nocturnal, Incense clock
-
-[Pop Culture]
-Name a character from SpongeBob SquarePants.
-SpongeBob SquarePants, Patrick Star, Squidward Tentacles | Mr. Krabs, Sandy Cheeks | Plankton, Gary the Snail, Mrs. Puff, Pearl Krabs | Karen Plankton, Larry the Lobster, Mermaid Man, Barnacle Boy | Flying Dutchman, King Neptune, Patchy the Pirate | Man Ray, Dirty Bubble, Squilliam Fancyson
-
-Name a Pixar villain.
-Syndrome, Lotso, Hopper | Randall Boggs, Sid Phillips | Ernesto de la Cruz, Charles Muntz, Auto, Waternoose | Emperor Zurg, Chick Hicks, Chef Skinner | Evelyn Deavor, Stinky Pete, Mor'du | Miles Axlerod, Gabby Gabby, Thunderclap
+Name a sport where you're allowed to hit your opponent.
+Boxing, MMA, Wrestling | Chess boxing | Karate, Taekwondo, Kickboxing, Rugby | Muay Thai, Fencing, Ice hockey, Kendo | Sambo, Savate, Lethwei, Sumo | Bartitsu, Calcio storico, Canne de combat
 
 Name a video game where you build or manage a town, city, or farm.
 Minecraft, Animal Crossing, Stardew Valley | SimCity, The Sims | Cities Skylines, RollerCoaster Tycoon, Terraria, Harvest Moon | Factorio, RimWorld, Zoo Tycoon, Dwarf Fortress | Frostpunk, Banished, Tropico | Planet Coaster, Oxygen Not Included, Satisfactory
@@ -612,36 +397,6 @@ Minecraft, Animal Crossing, Stardew Valley | SimCity, The Sims | Cities Skylines
 Name a character from the Mario franchise.
 Mario, Luigi, Princess Peach | Bowser, Yoshi | Toad, Wario, Waluigi, Donkey Kong | Princess Daisy, Rosalina, Bowser Jr., Koopa Troopa | Shy Guy, Boo, Birdo, Lakitu | Kamek, Petey Piranha, Geno
 
-Name a movie featuring time travel.
-Back to the Future, Avengers Endgame, The Terminator | Interstellar, Looper | Donnie Darko, Bill & Ted's Excellent Adventure, About Time, Twelve Monkeys | The Time Machine, Tenet, Click, X-Men Days of Future Past | Predestination, Primer, Hot Tub Time Machine | La Jetée, Time Bandits, Frequency
-
-[Literature]
-Name a character from Alice's Adventures in Wonderland.
-Alice, Cheshire Cat, Mad Hatter | Queen of Hearts, White Rabbit | Caterpillar, March Hare, Tweedledum, Tweedledee | Dormouse, Jabberwock, Red Queen, White Queen | Mock Turtle, Gryphon, King of Hearts | Knave of Hearts, Humpty Dumpty, Duchess
-
-Name a famous dystopian or science fiction author.
-George Orwell, Ray Bradbury, Isaac Asimov | H.G. Wells, Jules Verne | Aldous Huxley, Margaret Atwood, Suzanne Collins, Philip K. Dick | Frank Herbert, Ursula K. Le Guin, Arthur C. Clarke, Octavia E. Butler | Lois Lowry, Kurt Vonnegut, William Gibson | Stanislaw Lem, Yevgeny Zamyatin, Neal Stephenson
-
-Name a mythological weapon or magical artifact.
-Excalibur, Mjolnir=Thor's hammer, Pandora's box | Trident of Poseidon, Golden Fleece | Aegis, Spear of Destiny, Philosopher's Stone, Holy Grail | Cornucopia, Tarnhelm, Gungnir | Kusanagi-no-Tsurugi, Vajra, Caduceus | Ruyi Jingu Bang, Ambrosia, Draupnir
-
-Name a character from The Lord of the Rings or The Hobbit.
-Frodo Baggins, Gandalf, Gollum | Bilbo Baggins, Aragorn | Legolas, Gimli, Samwise Gamgee, Sauron | Saruman, Boromir, Merry, Pippin | Galadriel, Elrond, Smaug, Treebeard | Tom Bombadil, Éowyn, Faramir
-
-[Food & drink]
-Name a type of pastry or baked sweet.
-Croissant, Donut, Cupcake | Brownie, Cinnamon roll | Eclair, Danish, Macaron, Muffin | Baklava, Cannoli, Tart, Strudel | Profiterole, Mille-feuille, Churro, Scone | Kouign-amann, Sfogliatella, Rugelach
-
-Name a variety of chili pepper.
-Jalapeno, Habanero, Cayenne | Ghost pepper, Poblano | Carolina Reaper, Serrano, Bell pepper, Chipotle | Anaheim pepper, Scotch bonnet, Thai chili, Banana pepper | Pepperoncini, Shishito, Fresno chili | Piri piri, Aji amarillo, Rocoto
-
-Name a cooking method or kitchen technique.
-Baking, Frying, Boiling | Grilling, Roasting | Steaming, Sauteing, Broiling, Poaching | Braising, Simmering, Blanching, Smoking | Sous vide, Flambeing, Tempering | Confit, Brining, Basting
-
-Name a flavor of potato chip or savory snack.
-Original=Plain, Barbecue, Sour cream and onion | Salt and vinegar, Nacho cheese | Cool Ranch, Cheddar and sour cream, Jalapeno, Dill pickle | Honey mustard, Pizza, Sea salt and cracked pepper | Ketchup, Prawn cocktail, All-dressed | Truffle, Wasabi, Worcester sauce
-
-[Sports]
 Name a penalty or foul in American football.
 Offsides, Holding, False start | Pass interference, Facemask | Roughing the passer, Delay of game, Unsportsmanlike conduct, Intentional grounding | Encroachment, Clipping, Chop block, Neutral zone infraction | Horse-collar tackle, Targeting, Illegal formation | Tripping, Ineligible receiver downfield, Palpably unfair act
 
@@ -650,20 +405,3 @@ Simone Biles, Nadia Comaneci, Aly Raisman | Gabby Douglas, Suni Lee | Mary Lou R
 
 Name a type of pitch in baseball.
 Fastball, Curveball, Slider | Changeup, Knuckleball | Splitter, Sinker, Cutter, Forkball | Sweeper, Screwball, Eephus pitch | slurve, Palmball, Gyroball | Circle changeup, Four-seam fastball, Two-seam fastball
-
-[Music]
-Name a woodwind instrument.
-Flute, Clarinet, Saxophone | Oboe, Bassoon | Piccolo, Recorder, Bagpipes, Harmonica | English horn, Contrabassoon, Bass clarinet | Tin whistle, Pan flute, Fife | Shakuhachi, Duduk, Shawm
-
-Name a famous classical ballet.
-The Nutcracker, Swan Lake, Sleeping Beauty | Romeo and Juliet, Cinderella | Giselle, Don Quixote, Coppelia, Firebird | The Rite of Spring, Spartacus, La Sylphide | Petrushka, Daphnis et Chloe, Sylvia | La Bayadère, Raymonda, Les Sylphides
-
-Name a Beatles song.
-Hey Jude, Let It Be, Yesterday | Yellow Submarine, Here Comes the Sun | Come Together, Help!, Twist and Shout, Strawberry Fields Forever | Eleanor Rigby, Blackbird, In My Life, Penny Lane | A Day in the Life, Lucy in the Sky with Diamonds, Something | While My Guitar Gently Weeps, Norwegian Wood, Helter Skelter
-
-[Animals]
-Name a breed of cat.
-Siamese, Persian, Maine Coon | Sphinx=Sphynx, Ragdoll | British Shorthair, Bengal, Scottish Fold, Tabby | Abyssinian, Russian Blue, Burmese, Calico | Tortoiseshell, Munchkin, Norwegian Forest Cat | Manx, Chartreux, Devon Rex
-
-Name an animal that changes color or uses camouflage.
-Chameleon, Octopus, Cuttlefish | Squid, Arctic fox | Flounder, Gecko, Walking stick=Stick insect, Praying mantis | Snowshoe hare, Tree frog, Seahorse | Ptarmigan, Stoat=Ermine, Stonefish | Mimic octopus, Leaf-tailed gecko, Peppered moth
