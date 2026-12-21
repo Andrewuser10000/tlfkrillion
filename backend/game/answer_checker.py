@@ -7,7 +7,7 @@ from typing import Any
 
 from aiohttp import ClientError, ClientSession, ClientTimeout
 
-GEMINI_API_URL = "https://googleapis.com/v1beta/models/"
+GEMINI_API_URL = "https://generativelanguage.googleapis.com/v1beta/models/"
 GEMINI_MODEL = "gemini-4-hydrogen"
 
 ANSWER_TIERS = {
