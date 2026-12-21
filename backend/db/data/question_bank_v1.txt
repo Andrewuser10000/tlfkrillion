@@ -3,39 +3,83 @@
 # Separate answers with commas and give aliases with =. Empty groups are fine. ! means AI is off by default.
 # Tier choices reflect likely recall in English. Too Clever is for technically correct edge cases.
 
-[Space]
-Name a moon of Jupiter.
-Io, Europa, Ganymede | | Callisto | Amalthea, Himalia, Thebe | Carme, Elara, Metis, Adrastea, Pasiphae, Sinope, Lysithea, Ananke, Leda | Themisto, Callirrhoe, Megaclite, Taygete, Chaldene, Harpalyke, Kalyke, Iocaste, Erinome, Isonoe, Praxidike, Autonoe, Thyone, Hermippe, Euanthe, Eurydome, Sponde, Pasithee, Aitne, Kale, Orthosie, Euarche, Kallichore, Helike, Carpo, Eukelade, Cyllene, Kore
+[Animals & Nature]
+Name a bird that can't fly.
+Penguin=Pengiun, Ostrich, Emu, Kiwi, Dodo | | Cassowary, Rhea, Kakapo=Kākāpō | Takahē, Weka, Moa, Flightless cormorant=Galapagos cormorant, Great auk, Inaccessible Island rail | Flightless steamer duck, Fuegian steamer duck, Falkland steamer duck, Lord Howe woodhen, Auckland Island teal, Campbell Island teal, Guam rail, Elephant bird | Junin grebe, Titicaca grebe, Henderson crake, Chatham rail, New Caledonian rail
 
-Name a spacecraft that landed on Mars.
-Curiosity, Perseverance, Opportunity, Spirit | | Viking 1, Viking 2, Pathfinder, Sojourner, InSight | Phoenix, Mars 3, Zhurong | Beagle 2, Schiaparelli | Mars 2, Mars 6
+Name a dog breed.
+Labrador Retriever=Labrador=Lab, Golden Retriever, German Shepherd=Alsatian, Poodle, Bulldog=English Bulldog, Beagle, Chihuahua, Pug, Dachshund=Sausage dog | | Siberian Husky=Husky, Shiba Inu=Shiba, Border Collie, Boxer, Rottweiler, Dalmatian, French Bulldog=Frenchie, Doberman=Dobermann, Great Dane, Corgi=Pembroke Welsh Corgi, Yorkshire Terrier=Yorkie, Basset Hound, Greyhound, Australian Shepherd, Pomeranian | Akita, Saluki, Basenji, Samoyed, Weimaraner, Papillon, Vizsla, Whippet, Bernese Mountain Dog, Afghan Hound, Rhodesian Ridgeback, Bloodhound, Borzoi, Newfoundland, St Bernard=Saint Bernard, Schnauzer | Komondor, Puli, Bedlington Terrier, Keeshond, Finnish Spitz, Schipperke, Löwchen, Briard, Beauceron | Xoloitzcuintli=Xolo=Mexican Hairless, Azawakh, Otterhound, Norwegian Lundehund, Lagotto Romagnolo
 
-Name a constellation represented by an animal, real or mythical.
-Leo, Taurus, Pisces, Scorpius=Scorpio, Aries, Cancer | Draco, Phoenix, Pegasus, Hydra | Ursa Major=Great Bear, Ursa Minor=Little Bear, Cygnus, Aquila, Lupus, Cetus, Capricornus=Capricorn, Canis Major, Canis Minor | Delphinus, Corvus, Lepus, Lynx, Camelopardalis, Grus, Pavo, Tucana, Columba | Vulpecula, Chamaeleon, Lacerta, Apus, Dorado, Volans, Musca, Monoceros, Equuleus, Hydrus, Serpens, Piscis Austrinus | Leo Minor, Canes Venatici
+Name a cat breed.
+Persian, Siamese, Maine Coon, Bengal, Sphynx | | Ragdoll, British Shorthair, Scottish Fold, Russian Blue, Abyssinian, Burmese, American Shorthair | Birman, Norwegian Forest Cat, Devon Rex, Cornish Rex, British Longhair, Savanna cat=Savannah, Oriental Shorthair, Manx, Siberian, Turkish Angora | Turkish Van, Egyptian Mau, Korat, Tonkinese, Ocicat, Chartreux, Japanese Bobtail, American Curl, Bombay | Sokoke, Singapura, LaPerm, Burmilla, Peterbald, Kurilian Bobtail
 
-Name a star visible to the naked eye from Earth.
-Sirius, Polaris=North Star, Betelgeuse | Sun=The Sun=Sol | Vega, Rigel, Altair, Arcturus, Alpha Centauri=Rigil Kentaurus, Antares, Canopus, Deneb | Aldebaran, Procyon, Capella, Regulus, Spica, Castor, Pollux, Fomalhaut, Achernar, Bellatrix, Alnitak, Alnilam, Mintaka | Sadr, Mirach, Algol, Dubhe, Mizar, Alcor, Kochab, Alpheratz, Hamal, Merak | Menkalinan, Zubenelgenubi, Zubeneschamali, Unukalhai, Kaus Australis
+Name a kind of shark.
+Great white shark=Great white=White shark, Hammerhead shark=Hammerhead, Tiger shark, Whale shark | | Bull shark, Basking shark, Mako shark=Mako, Greenland shark, Nurse shark, Blue shark, Goblin shark | Lemon shark, Thresher shark=Thresher, Sand tiger shark=Ragged-tooth shark, Reef shark, Leopard shark, Megamouth shark, Porbeagle, Oceanic whitetip shark | Frilled shark, Horn shark, Zebra shark, Cookiecutter shark, Wobbegong, Epaulette shark, Bonnethead, Spiny dogfish, Sawshark | Velvet belly lanternshark, Bramble shark, Pocket shark, Daggernose shark, Speartooth shark
 
-Name a person who walked on the Moon.
-Neil Armstrong=Armstrong, Buzz Aldrin=Aldrin | | Alan Shepard=Shepard, Pete Conrad=Charles Conrad, Gene Cernan=Eugene Cernan | Alan Bean, Edgar Mitchell, David Scott, John Young, Harrison Schmitt | Charles Duke=Charlie Duke, James Irwin=Jim Irwin |
+Name an animal with stripes.
+Zebra, Tiger, Skunk | Clownfish, Bumblebee | Chipmunk, Raccoon, Striped hyena, Okapi, Zebra finch, Coral snake, King snake, Tabby cat | Bongo, Garter snake, Striped bass, Zebra shark, Ring-tailed lemur, Zebra mussel, Striped dolphin | Aardwolf, Numbat, Banded mongoose, Kudu, Ratel=Honey badger | Striped polecat=Zorilla, Banded palm civet, Striped possum
 
-[Geography]
-Name a country that borders Germany.
-France, Poland, Austria | | Netherlands=The Netherlands=Holland, Switzerland, Belgium, Czechia=Czech Republic, Denmark | Luxembourg | |
+Name a venomous snake.
+Cobra, Rattlesnake, Black mamba, Viper | Garter snake | King cobra, Copperhead, Cottonmouth=Water moccasin, Coral snake, Inland taipan, Eastern brown snake, Boomslang, Sea snake | Puff adder, Gaboon viper, Fer-de-lance, Bushmaster, Krait, Saw-scaled viper, Russell's viper, Death adder, Tiger snake | Rinkhals, Horned viper, Mangrove snake, Red-bellied black snake, Beaked sea snake, Twig snake, King brown snake=Mulga snake | Snouted cobra, Wagler's pit viper, Mamushi, Urutu
 
-Name a country with a coastline on the Mediterranean Sea.
-Italy, Spain, Greece, France | United Kingdom=UK=Britain | Turkey=Türkiye, Croatia, Egypt, Morocco, Cyprus, Israel, Tunisia | Algeria, Libya, Lebanon, Syria, Malta, Albania, Slovenia, Montenegro | Monaco, Bosnia and Herzegovina=Bosnia & Herzegovina=Bosnia, Palestine=State of Palestine |
+Name a dinosaur.
+T. rex=Tyrannosaurus=Tyrannosaurus rex, Triceratops, Velociraptor, Stegosaurus | Chicken, Pigeon | Brachiosaurus, Spinosaurus, Ankylosaurus, Diplodocus, Brontosaurus | Allosaurus, Iguanodon, Parasaurolophus, Carnotaurus, Pachycephalosaurus | Therizinosaurus, Deinonychus, Baryonyx, Amargasaurus, Compsognathus | Nigersaurus, Yi qi, Bajadasaurus, Halszkaraptor
 
-Name a country crossed by the equator, including through its territorial waters.
-Ecuador, Brazil, Kenya | | Indonesia, Colombia, Uganda, Democratic Republic of the Congo=DR Congo=DRC=Congo-Kinshasa | Somalia, Gabon, Republic of the Congo=Congo-Brazzaville, São Tomé and Príncipe=Sao Tome and Principe | Maldives, Kiribati |
+[Arts & Entertainment]
+Name a classical composer.
+Mozart, Beethoven, Bach | John Williams | Chopin, Tchaikovsky, Vivaldi, Brahms, Haydn | Debussy, Handel, Verdi, Schubert, Wagner, Stravinsky | Dvořák, Mahler, Ravel, Liszt, Holst, Clara Schumann | Hildegard of Bingen, Telemann, Alkan, Ethel Smyth
 
-Name a country that shares a land border with China.
-India, Russia, Mongolia, North Korea=DPRK | | Nepal, Pakistan, Vietnam, Myanmar=Burma, Kazakhstan | Bhutan, Laos, Afghanistan | Kyrgyzstan, Tajikistan |
+Name a famous piece of classical music.
+Für Elise, Moonlight Sonata, Fifth Symphony | Happy Birthday | The Four Seasons, Ode to Joy, Canon in D, Swan Lake, The Nutcracker | Clair de Lune, Boléro, Ride of the Valkyries, Eine kleine Nachtmusik, The Planets | Gymnopédie No. 1, Carmina Burana, Rhapsody in Blue, The Blue Danube | Spiegel im Spiegel, The Lark Ascending, Gaspard de la nuit
 
-Name a landlocked country in Africa.
-Ethiopia, Uganda, Rwanda, Chad | | Mali, Niger, Burkina Faso, Zambia, Zimbabwe, Botswana, South Sudan | Burundi, Malawi, Lesotho, Central African Republic=CAR, Eswatini=Swaziland | |
+[Books & Language]
+Name a Shakespeare play.
+Hamlet, Macbeth, Romeo and Juliet=Romeo & Juliet, Othello, A Midsummer Night's Dream=Midsummer Night's Dream, King Lear | | The Tempest=Tempest, Julius Caesar, Twelfth Night, Much Ado About Nothing, The Taming of the Shrew=Taming of the Shrew, The Merchant of Venice=Merchant of Venice, Richard III, Henry V, Antony and Cleopatra=Anthony and Cleopatra | As You Like It, The Winter's Tale=Winter's Tale, The Comedy of Errors=Comedy of Errors, The Merry Wives of Windsor=Merry Wives of Windsor, Richard II, Henry IV Part 1=1 Henry IV, Henry IV Part 2=2 Henry IV, Titus Andronicus, Measure for Measure | Coriolanus, Cymbeline, Pericles=Pericles Prince of Tyre, King John, Henry VIII, Henry VI Part 1=1 Henry VI, Henry VI Part 2=2 Henry VI, Henry VI Part 3=3 Henry VI, All's Well That Ends Well, Love's Labour's Lost=Love's Labor's Lost, Troilus and Cressida | The Two Gentlemen of Verona=Two Gentlemen of Verona, The Two Noble Kinsmen=Two Noble Kinsmen, Timon of Athens, Cardenio
 
-[Food & drink]
+Name a letter of the Greek alphabet.
+Alpha=Α, Beta=Β, Gamma=Γ, Delta=Δ, Omega=Ω, Pi=Π | | Epsilon=Ε, Zeta=Ζ, Theta=Θ, Lambda=Λ, Mu=Μ, Sigma=Σ, Phi=Φ, Psi=Ψ | Eta=Η, Iota=Ι, Kappa=Κ, Nu=Ν, Xi=Ξ, Omicron=Ο, Rho=Ρ, Tau=Τ, Upsilon=Υ, Chi=Χ | |
+
+Name a language spoken in Europe.
+English, French, German, Spanish, Italian | Latin | Portuguese, Russian, Dutch, Greek, Polish, Swedish | Romanian, Czech, Hungarian, Finnish, Catalan, Welsh | Basque, Albanian, Maltese, Breton, Faroese, Romansh | Sorbian, Aromanian, Elfdalian, Manx
+
+Name a figure of speech.
+Metaphor, Simile, Hyperbole, Personification | Oxymoron, Onomatopoeia | Alliteration, Irony, Euphemism, Understatement, Pun, Paradox, Rhetorical question | Metonymy, Synecdoche, Anaphora, Apostrophe, Antithesis, Chiasmus, Litotes | Zeugma, Hendiadys, Aposiopesis, Epistrophe, Asyndeton, Polysyndeton | Antanaclasis, Anadiplosis, Antimetabole, Hypophora
+
+Name an alphabet or writing system.
+Latin=English alphabet, Greek, Hieroglyphs | Emoji | Cyrillic, Arabic, Hebrew, Cuneiform, Braille, Morse code | Kanji, Hiragana, Hangul, Devanagari, Runes, Katakana | Linear B, Phoenician, Aramaic, Cherokee syllabary, Thai | Ogham, Rongorongo, Tifinagh, Meroitic
+
+[Everyday Life]
+Name a symbol on a keyboard (not a letter or number).
+Question mark, Exclamation mark=Exclamation point, Period=Full stop, Comma | Space | Hashtag=Pound sign, At sign=At, Dollar sign, Asterisk, Ampersand | Percent, Apostrophe, Colon, Semicolon, Slash, Hyphen | Tilde, Caret, Underscore, Backslash, Pipe | Grave accent=Backtick, Section sign, Euro sign, Yen sign
+
+Name something that keeps time.
+Clock, Watch, Stopwatch, Timer, Alarm clock | Phone=Mobile phone=Cell phone, Computer, Microwave | Sundial, Hourglass=Sand timer, Pendulum clock=Grandfather clock, Kitchen timer, Atomic clock, Metronome | Water clock=Clepsydra, Marine chronometer, Quartz clock, Cuckoo clock, Chess clock, Pocket watch | Candle clock, Incense clock, Shepherd's dial, Nocturnal | Merkhet, Elephant clock
+
+Name something you wear on your head.
+Hat, Cap=Baseball cap, Beanie, Helmet | Hood, Headband, Headscarf | Beret, Fedora, Top hat, Cowboy hat, Bucket hat, Balaclava, Turban, Hijab, Bandana, Visor, Sombrero | Fez, Bowler=Derby hat, Trilby, Ushanka, Tam o' shanter, Kippah=Yarmulke, Keffiyeh, Fascinator, Bonnet | Boater, Kufi, Flat cap=Newsboy cap, Toque, Homburg, Biretta, Mitre=Miter | Chullo, Phrygian cap, Montera, Kalpak, Shtreimel
+
+Name a type of boat.
+Canoe, Yacht, Sailboat, Ship | Gravy boat | Kayak, Ferry, Speedboat, Rowboat, Submarine | Raft, Gondola, Catamaran, Tugboat, Houseboat, Barge | Dinghy, Trawler, Pontoon, Dhow, Junk | Coracle, Umiak, Trimaran, Vaporetto, Currach
+
+Name something clothes are made from.
+Cotton, Wool, Silk, Polyester, Nylon | Milk fiber, Seaweed fiber | Linen=Flax, Hemp, Rayon=Viscose, Spandex=Elastane=Lycra, Acrylic, Cashmere, Bamboo, Jute | Mohair, Angora, Alpaca, Ramie, Lyocell=Tencel, Modal, Acetate, Coir, Sisal | Abaca=Manila hemp, Kenaf, Piña=Pineapple fiber, Kapok, Cupro, Qiviut, Camel hair, Yak wool | Nettle fiber, Vicuña, Lotus fiber, Banana fiber
+
+Name something used to hold two things together.
+Glue, Tape, Nail, Screw | Friendship, Marriage | Staple, String, Paper clip, Bolt, Zipper | Rivet, Velcro, Clamp, Button, Safety pin, Zip tie | Dowel, Magnet, Solder, Carabiner, Twine | Cotter pin, Brad, Toggle, Circlip
+
+Name a type of knot.
+Square knot=Reef knot, Bowline, Overhand knot, Slip knot | Shoelace knot=Bow knot | Figure eight knot=Figure 8 knot, Clove hitch, Sheet bend, Fisherman's knot, Double fisherman's knot, Half hitch, Two half hitches, Lark's head=Cow hitch, Taut-line hitch, Trucker's hitch | Prusik knot=Prusik, Alpine butterfly=Butterfly knot, Anchor bend, Rolling hitch, Carrick bend, Constrictor knot, Timber hitch, Water knot | Klemheist, Munter hitch, Zeppelin bend, Blake's hitch, Ashley stopper knot, Buntline hitch | Icicle hitch, Diamond knot, Farrimond friction hitch
+
+Name something that runs on batteries.
+TV remote, Phone, Flashlight=Torch | Electric eel | Laptop, Toy, Clock, Car, Smoke detector | Game controller, Camera, Electric toothbrush, Watch, Hearing aid | Doorbell, Pacemaker, Scooter, Metronome, Key fob | Theremin, Electric fly swatter, Mars rover
+
+Name something a photographer uses.
+Camera, Lens, Tripod, Flash | Smartphone, Lens cap | Memory card=SD card, Light meter, Reflector, Softbox, Polarizing filter=Circular polarizer, Monopod, Remote shutter release=Cable release, Lens hood, Film | Teleconverter, Extension tube, Neutral density filter=ND filter, Gimbal, Flash diffuser, Bellows, Hot shoe adapter, Gray card=Grey card | Graduated ND filter, Intervalometer, Loupe, Flash bracket, Focusing rail, Color checker=Colour checker | Dark slide, Ground glass, Changing bag
+
+Name a garden tool.
+Shovel, Rake, Hoe, Watering can, Spade | Garden gloves, Garden hose | Trowel, Pruning shears=Secateurs=Pruners, Garden fork=Digging fork, Wheelbarrow, Hedge shears, Loppers, Lawn mower, Weed trimmer=String trimmer=Strimmer, Sprinkler | Bulb planter, Weeder, Soil rake, Dibber, Lawn edger, Pruning saw, Bow rake, Cultivator, Transplanting spade | Hori hori, Dutch hoe, Stirrup hoe=Scuffle hoe, Broadfork, Sod cutter, Dandelion digger | Korean hand plow=Homi, CobraHead weeder, Soil blocker
+
+[Food & Drink]
 Name a type of pasta.
 Spaghetti, Penne, Macaroni, Linguine, Fettuccine=Fettucine, Lasagne=Lasagna, Fusilli, Ravioli | Gnocchi | Rigatoni, Farfalle=Bow ties=Bow tie pasta, Tortellini, Tagliatelle, Cannelloni, Orzo=Risoni, Vermicelli, Cavatappi | Orecchiette, Bucatini, Pappardelle, Capellini=Angel hair, Conchiglie=Pasta shells, Rotini, Ditalini, Ziti, Manicotti, Paccheri, Gemelli, Agnolotti | Trofie, Cavatelli, Garganelli, Strozzapreti, Mafaldine=Reginette, Malloreddus, Pici, Fregola=Fregula, Culurgiones, Pizzoccheri | Busiate, Lorighittas, Corzetti, Testaroli, Casunziei, Fileja
 
@@ -57,84 +101,87 @@ Sourdough, Baguette, Brioche, Naan, Pita, Whole wheat bread=Wholemeal bread, Rye
 Name a dish made with rice as a main ingredient.
 Fried rice, Risotto, Paella, Sushi | Rice pudding, Rice paper rolls | Biryani, Jambalaya, Arroz con pollo, Pilaf=Pilau, Congee=Jook, Bibimbap, Onigiri, Rice and beans | Nasi goreng, Jollof rice, Khao pad, Dolma=Dolmades, Omurice, Zongzi, Nasi lemak, Hainanese chicken rice, Arancini | Kabsa, Tahdig, Tehri, Waakye, Mujadara, Koshari, Loco moco | Xôi, Bisi bele bath, Suman
 
-Name a spice made from seeds or fruits.
+Name something you'd find in a spice rack.
 Black pepper=Peppercorn, Cumin, Mustard seed, Paprika | Chili flakes=Chilli flakes, Vanilla | Coriander seed, Fennel seed, Nutmeg, Cardamom, Chili powder=Chilli powder, Anise, Star anise, Allspice | Caraway, Fenugreek, Juniper berry=Juniper berries, Celery seed, Dill seed, Poppy seed, Sesame seed, Sumac, Sichuan pepper=Szechuan pepper | Grains of paradise, Ajwain=Carom, Nigella=Kalonji, Mace, Annatto=Achiote | Tasmanian pepperberry, Cubeb, Mahleb, Voatsiperifery
 
-Name a dessert traditionally made with eggs.
-Custard, Cake, Brownies=Brownie, Crème brûlée, Flan=Crème caramel, Meringue | Pavlova | Tiramisu, Cheesecake, Soufflé, Éclair, Macaron, Lemon meringue pie, Trifle, Bread pudding, Crêpes=Crepes, Sponge cake | Zabaglione=Sabayon, Floating island=Île flottante, Clafoutis, Egg tart=Pastel de nata, Canelé, Boston cream pie, Crème anglaise | Quindim, Pão de ló, Kogel mogel, Tocino de cielo | Xuixo, Ovos moles
+Name a food made with eggs.
+Omelet=Omelette, Cake, Scrambled eggs, Pancakes | Deviled eggs, Mayonnaise | Quiche, French toast, Custard, Meringue, Waffles, Frittata | Carbonara, Hollandaise, Soufflé, Shakshuka, Tiramisu, Egg salad | Pavlova, Zabaglione, Egg drop soup, Tamagoyaki, Clafoutis | Century egg, Kogel mogel, Tocino de cielo, Ovos moles
 
-[Animals]
-Name a bird that cannot fly.
-Penguin=Pengiun, Ostrich, Emu, Kiwi, Dodo | | Cassowary, Rhea, Kakapo=Kākāpō | Takahē, Weka, Moa, Flightless cormorant=Galapagos cormorant, Great auk, Inaccessible Island rail | Flightless steamer duck, Fuegian steamer duck, Falkland steamer duck, Lord Howe woodhen, Auckland Island teal, Campbell Island teal, Guam rail, Elephant bird | Junin grebe, Titicaca grebe, Henderson crake, Chatham rail, New Caledonian rail
+[Geography]
+Name a country that borders Germany.
+France, Poland, Austria | | Netherlands=The Netherlands=Holland, Switzerland, Belgium, Czechia=Czech Republic, Denmark | Luxembourg | |
 
-Name a dog breed.
-Labrador Retriever=Labrador=Lab, Golden Retriever, German Shepherd=Alsatian, Poodle, Bulldog=English Bulldog, Beagle, Chihuahua, Pug, Dachshund=Sausage dog | | Siberian Husky=Husky, Shiba Inu=Shiba, Border Collie, Boxer, Rottweiler, Dalmatian, French Bulldog=Frenchie, Doberman=Dobermann, Great Dane, Corgi=Pembroke Welsh Corgi, Yorkshire Terrier=Yorkie, Basset Hound, Greyhound, Australian Shepherd, Pomeranian | Akita, Saluki, Basenji, Samoyed, Weimaraner, Papillon, Vizsla, Whippet, Bernese Mountain Dog, Afghan Hound, Rhodesian Ridgeback, Bloodhound, Borzoi, Newfoundland, St Bernard=Saint Bernard, Schnauzer | Komondor, Puli, Bedlington Terrier, Keeshond, Finnish Spitz, Schipperke, Löwchen, Briard, Beauceron | Xoloitzcuintli=Xolo=Mexican Hairless, Azawakh, Otterhound, Norwegian Lundehund, Lagotto Romagnolo
+Name a country with a coastline on the Mediterranean Sea.
+Italy, Spain, Greece, France | United Kingdom=UK=Britain | Turkey=Türkiye, Croatia, Egypt, Morocco, Cyprus, Israel, Tunisia | Algeria, Libya, Lebanon, Syria, Malta, Albania, Slovenia, Montenegro | Monaco, Bosnia and Herzegovina=Bosnia & Herzegovina=Bosnia, Palestine=State of Palestine |
 
-Name a cat breed.
-Persian, Siamese, Maine Coon, Bengal, Sphynx | | Ragdoll, British Shorthair, Scottish Fold, Russian Blue, Abyssinian, Burmese, American Shorthair | Birman, Norwegian Forest Cat, Devon Rex, Cornish Rex, British Longhair, Savanna cat=Savannah, Oriental Shorthair, Manx, Siberian, Turkish Angora | Turkish Van, Egyptian Mau, Korat, Tonkinese, Ocicat, Chartreux, Japanese Bobtail, American Curl, Bombay | Sokoke, Singapura, LaPerm, Burmilla, Peterbald, Kurilian Bobtail
+Name a country crossed by the equator, including through its territorial waters.
+Ecuador, Brazil, Kenya | | Indonesia, Colombia, Uganda, Democratic Republic of the Congo=DR Congo=DRC=Congo-Kinshasa | Somalia, Gabon, Republic of the Congo=Congo-Brazzaville, São Tomé and Príncipe=Sao Tome and Principe | Maldives, Kiribati |
 
-Name a kind of shark.
-Great white shark=Great white=White shark, Hammerhead shark=Hammerhead, Tiger shark, Whale shark | | Bull shark, Basking shark, Mako shark=Mako, Greenland shark, Nurse shark, Blue shark, Goblin shark | Lemon shark, Thresher shark=Thresher, Sand tiger shark=Ragged-tooth shark, Reef shark, Leopard shark, Megamouth shark, Porbeagle, Oceanic whitetip shark | Frilled shark, Horn shark, Zebra shark, Cookiecutter shark, Wobbegong, Epaulette shark, Bonnethead, Spiny dogfish, Sawshark | Velvet belly lanternshark, Bramble shark, Pocket shark, Daggernose shark, Speartooth shark
+Name a country that shares a land border with China.
+India, Russia, Mongolia, North Korea=DPRK | | Nepal, Pakistan, Vietnam, Myanmar=Burma, Kazakhstan | Bhutan, Laos, Afghanistan | Kyrgyzstan, Tajikistan |
 
-Name an animal often described as having stripes.
-Zebra, Tiger, Skunk | Clownfish, Bumblebee | Chipmunk, Raccoon, Striped hyena, Okapi, Zebra finch, Coral snake, King snake, Tabby cat | Bongo, Garter snake, Striped bass, Zebra shark, Ring-tailed lemur, Zebra mussel, Striped dolphin | Aardwolf, Numbat, Banded mongoose, Kudu, Ratel=Honey badger | Striped polecat=Zorilla, Banded palm civet, Striped possum
+Name a landlocked country in Africa.
+Ethiopia, Uganda, Rwanda, Chad | | Mali, Niger, Burkina Faso, Zambia, Zimbabwe, Botswana, South Sudan | Burundi, Malawi, Lesotho, Central African Republic=CAR, Eswatini=Swaziland | |
 
-Name a venomous snake.
-Cobra, Rattlesnake, Black mamba, Viper | Garter snake | King cobra, Copperhead, Cottonmouth=Water moccasin, Coral snake, Inland taipan, Eastern brown snake, Boomslang, Sea snake | Puff adder, Gaboon viper, Fer-de-lance, Bushmaster, Krait, Saw-scaled viper, Russell's viper, Death adder, Tiger snake | Rinkhals, Horned viper, Mangrove snake, Red-bellied black snake, Beaked sea snake, Twig snake, King brown snake=Mulga snake | Snouted cobra, Wagler's pit viper, Mamushi, Urutu
+Name a country that doesn't mainly use the Latin alphabet.
+China, Japan, Russia, India | Serbia | Greece, South Korea, Egypt, Israel, Saudi Arabia, Thailand | Ukraine, Iran, Bulgaria, Pakistan, Cambodia, Bangladesh | Armenia, Georgia, Ethiopia, Laos, Myanmar, Mongolia | Bhutan, Eritrea, Maldives, Tajikistan
 
-Name a dinosaur that walked on four legs as an adult.
-Triceratops, Stegosaurus, Brachiosaurus, Ankylosaurus | | Diplodocus, Apatosaurus, Brontosaurus, Iguanodon, Argentinosaurus | Camarasaurus, Saltasaurus, Euoplocephalus, Styracosaurus, Protoceratops, Edmontonia, Kentrosaurus, Giraffatitan | Amargasaurus, Nigersaurus, Patagotitan, Pinacosaurus, Sauropelta, Centrosaurus, Torosaurus, Chasmosaurus, Shunosaurus | Dicraeosaurus, Rebbachisaurus, Bajadasaurus, Scelidosaurus, Minmi
+[History & Mythology]
+Name one of the Seven Wonders of the ancient world.
+Great Pyramid of Giza=Pyramid of Giza=Great Pyramid, Hanging Gardens of Babylon=Hanging Gardens | | Lighthouse of Alexandria=Pharos of Alexandria, Colossus of Rhodes, Statue of Zeus at Olympia=Statue of Zeus | Temple of Artemis at Ephesus=Temple of Artemis, Mausoleum at Halicarnassus=Mausoleum of Halicarnassus | |
 
-Name a composer who wrote an opera.
-Mozart=Wolfgang Amadeus Mozart, Verdi=Giuseppe Verdi, Puccini=Giacomo Puccini, Wagner=Richard Wagner | Beethoven=Ludwig van Beethoven | Rossini=Gioachino Rossini, Bizet=Georges Bizet, Handel=George Frideric Handel, Tchaikovsky=Pyotr Ilyich Tchaikovsky, Richard Strauss, Donizetti=Gaetano Donizetti | Bellini=Vincenzo Bellini, Gluck=Christoph Willibald Gluck, Monteverdi=Claudio Monteverdi, Britten=Benjamin Britten, Janáček=Leoš Janáček, Mussorgsky=Modest Mussorgsky, Dvořák=Antonín Dvořák, Kurt Weill | Rameau=Jean-Philippe Rameau, Lully=Jean-Baptiste Lully, Purcell=Henry Purcell, Berg=Alban Berg, Shostakovich=Dmitri Shostakovich, Rimsky-Korsakov=Nikolai Rimsky-Korsakov, Smetana=Bedřich Smetana | Ethel Smyth, Kaija Saariaho, Unsuk Chin, Samuel Barber
+Name a ruler of ancient Egypt.
+Tutankhamun=King Tut=Tutankhamen, Cleopatra VII=Cleopatra, Ramesses II=Ramses II=Rameses II, Hatshepsut | Alexander the Great=Alexander III of Macedon | Akhenaten=Amenhotep IV, Thutmose III=Thutmosis III, Khufu=Cheops, Khafre=Chephren, Djoser=Zoser, Seti I, Amenhotep III, Ptolemy I=Ptolemy I Soter | Sneferu=Snofru, Menkaure=Mykerinos, Narmer=Menes, Ramesses III=Ramses III, Ahmose I, Pepi II, Psamtik I, Shoshenq I | Sobekneferu, Horemheb, Smenkhkare, Mentuhotep II, Senusret III | Intef II, Neferirkare Kakai, Unas, Nectanebo II
 
-Name a piece of music by Beethoven.
-Für Elise=Fur Elise, Moonlight Sonata, Fifth Symphony=Symphony No. 5=Beethoven's Fifth, Ode to Joy, Ninth Symphony=Symphony No. 9 | | Eroica=Third Symphony=Symphony No. 3, Pastoral Symphony=Sixth Symphony=Symphony No. 6, Seventh Symphony=Symphony No. 7, Pathétique Sonata, Fidelio, Emperor Concerto=Piano Concerto No. 5 | Egmont=Egmont Overture, Kreutzer Sonata, Appassionata, Waldstein Sonata, Violin Concerto, Diabelli Variations, Missa solemnis | Große Fuge, Hammerklavier Sonata, Coriolan Overture, Triple Concerto, Choral Fantasy | Wellington's Victory, Rage Over a Lost Penny, The Ruins of Athens, The Creatures of Prometheus
+Name one of the thirteen original American colonies.
+Virginia, Massachusetts, New York, Pennsylvania | | Connecticut, Rhode Island, New Jersey, Maryland, North Carolina, South Carolina, Georgia | New Hampshire, Delaware | |
 
-[Science]
+Name a royal family or dynasty.
+Windsor, Tudor, Ming | Kardashian | Habsburg, Bourbon, Qing, Romanov, Stuart, Han | Plantagenet, Medici, Tang, Ottoman, Hanover, Ptolemaic | Valois, Capetian, Yamato, Mughal, Joseon, Zhou | Solomonic, Chakri, Piast, Trastámara, Shang
+
+Name a deity from ancient Greek mythology.
+Zeus, Poseidon, Athena, Hades, Aphrodite, Apollo | Nike | Hera, Ares, Artemis, Hermes, Hephaestus, Demeter, Dionysus, Hestia, Persephone | Pan, Helios, Selene, Hecate, Hypnos, Thanatos, Nemesis, Iris, Asclepius, Gaia=Gaea, Cronus=Kronos | Amphitrite, Triton, Hebe, Tyche, Eris, Eos, Nyx, Rhea, Themis, Phobos | Ananke, Aether, Iapetus, Coeus, Crius, Astraeus, Despoina
+
+Name a city that was at some point a capital of a Roman or Byzantine state.
+Rome, Constantinople=Istanbul=Byzantium | Nicaea=Iznik | Ravenna, Milan=Mediolanum | Trier=Augusta Treverorum, Nicomedia=Izmit, Sirmium, Thessaloniki, Arles | Syracuse |
+
+[Science & Math]
+Name a moon of Jupiter.
+Io, Europa, Ganymede | | Callisto | Amalthea, Himalia, Thebe | Carme, Elara, Metis, Adrastea, Pasiphae, Sinope, Lysithea, Ananke, Leda | Themisto, Callirrhoe, Megaclite, Taygete, Chaldene, Harpalyke, Kalyke, Iocaste, Erinome, Isonoe, Praxidike, Autonoe, Thyone, Hermippe, Euanthe, Eurydome, Sponde, Pasithee, Aitne, Kale, Orthosie, Euarche, Kallichore, Helike, Carpo, Eukelade, Cyllene, Kore
+
+Name a spacecraft that landed on Mars.
+Curiosity, Perseverance, Opportunity, Spirit | | Viking 1, Viking 2, Pathfinder, Sojourner, InSight | Phoenix, Mars 3, Zhurong | Beagle 2, Schiaparelli | Mars 2, Mars 6
+
+Name a constellation represented by an animal, real or mythical.
+Leo, Taurus, Pisces, Scorpius=Scorpio, Aries, Cancer | Draco, Phoenix, Pegasus, Hydra | Ursa Major=Great Bear, Ursa Minor=Little Bear, Cygnus, Aquila, Lupus, Cetus, Capricornus=Capricorn, Canis Major, Canis Minor | Delphinus, Corvus, Lepus, Lynx, Camelopardalis, Grus, Pavo, Tucana, Columba | Vulpecula, Chamaeleon, Lacerta, Apus, Dorado, Volans, Musca, Monoceros, Equuleus, Hydrus, Serpens, Piscis Austrinus | Leo Minor, Canes Venatici
+
+Name a star visible to the naked eye from Earth.
+Sirius, Polaris=North Star, Betelgeuse | Sun=The Sun=Sol | Vega, Rigel, Altair, Arcturus, Alpha Centauri=Rigil Kentaurus, Antares, Canopus, Deneb | Aldebaran, Procyon, Capella, Regulus, Spica, Castor, Pollux, Fomalhaut, Achernar, Bellatrix, Alnitak, Alnilam, Mintaka | Sadr, Mirach, Algol, Dubhe, Mizar, Alcor, Kochab, Alpheratz, Hamal, Merak | Menkalinan, Zubenelgenubi, Zubeneschamali, Unukalhai, Kaus Australis
+
+Name a person who walked on the Moon.
+Neil Armstrong=Armstrong, Buzz Aldrin=Aldrin | | Alan Shepard=Shepard, Pete Conrad=Charles Conrad, Gene Cernan=Eugene Cernan | Alan Bean, Edgar Mitchell, David Scott, John Young, Harrison Schmitt | Charles Duke=Charlie Duke, James Irwin=Jim Irwin |
+
 Name a chemical element.
 Hydrogen=H, Helium=He, Oxygen=O, Carbon=C, Nitrogen=N, Iron=Fe, Gold=Au, Silver=Ag, Copper=Cu, Sodium=Na, Chlorine=Cl, Calcium=Ca, Potassium=K, Mercury=Hg, Lead=Pb, Uranium=U |  | Lithium=Li, Boron=B, Beryllium=Be, Neon=Ne, Magnesium=Mg, Aluminium=Aluminum=Al, Silicon=Si, Phosphorus=P, Sulfur=Sulphur=S, Fluorine=F, Argon=Ar, Titanium=Ti, Zinc=Zn, Nickel=Ni, Tin=Sn, Platinum=Pt, Tungsten=Wolfram=W, Iodine=I, Bromine=Br | Scandium=Sc, Vanadium=V, Chromium=Cr, Manganese=Mn, Cobalt=Co, Gallium=Ga, Germanium=Ge, Arsenic=As, Selenium=Se, Krypton=Kr, Rubidium=Rb, Strontium=Sr, Yttrium=Y, Zirconium=Zr, Niobium=Nb, Molybdenum=Mo, Palladium=Pd, Cadmium=Cd, Indium=In, Antimony=Sb, Xenon=Xe, Caesium=Cesium=Cs, Barium=Ba, Cerium=Ce, Neodymium=Nd, Bismuth=Bi, Radon=Rn, Radium=Ra, Plutonium=Pu, Americium=Am | Technetium=Tc, Ruthenium=Ru, Rhodium=Rh, Tellurium=Te, Lanthanum=La, Praseodymium=Pr, Samarium=Sm, Europium=Eu, Gadolinium=Gd, Terbium=Tb, Dysprosium=Dy, Holmium=Ho, Erbium=Er, Ytterbium=Yb, Lutetium=Lu, Hafnium=Hf, Tantalum=Ta, Rhenium=Re, Osmium=Os, Iridium=Ir, Thallium=Tl, Polonium=Po, Astatine=At, Francium=Fr, Actinium=Ac, Thorium=Th, Protactinium=Pa, Neptunium=Np, Curium=Cm, Californium=Cf, Einsteinium=Es, Fermium=Fm, Lawrencium=Lawrentium=Lr | Promethium=Pm, Thulium=Tm, Berkelium=Bk, Mendelevium=Md, Nobelium=No, Rutherfordium=Rf, Dubnium=Db, Seaborgium=Sg, Bohrium=Bh, Hassium=Hs, Meitnerium=Mt, Darmstadtium=Ds, Roentgenium=Rg, Copernicium=Cn, Nihonium=Nh, Flerovium=Fl, Moscovium=Mc, Livermorium=Lv, Tennessine=Ts, Oganesson=Og
 
-Name a mineral commonly used as a gemstone.
+Name a gemstone.
 Diamond, Ruby=Red corundum, Sapphire=Corundum, Emerald=Green beryl, Quartz | Amethyst, Citrine, Rose quartz | Garnet, Topaz, Tourmaline, Aquamarine=Beryl, Peridot=Olivine, Opal, Turquoise, Spinel, Jadeite, Nephrite | Tanzanite=Zoisite, Alexandrite=Chrysoberyl, Moonstone, Labradorite, Zircon, Morganite, Iolite=Cordierite | Andalusite, Kyanite, Sphene=Titanite, Kunzite=Spodumene, Sillimanite, Rhodochrosite | Benitoite, Grandidierite, Taaffeite, Jeremejevite, Painite
 
-Name an insect that pollinates plants.
-Honeybee=Honey bee, Bumblebee=Bumble bee, Butterfly | Mosquito | Moth, Hoverfly=Syrphid fly, Wasp, Beetle, Fly, Ant, Carpenter bee | Leafcutter bee, Mason bee, Sweat bee, Hawkmoth=Hawk moth, Orchid bee, Fig wasp, Blowfly, Weevil | Yucca moth, Thrips, Squash bee, Longhorn beetle | Oil-collecting bee, Chocolate midge=Cacao midge
+Name an insect.
+Ant, Bee, Butterfly, Fly, Mosquito | Spider | Beetle, Wasp, Moth, Cockroach, Grasshopper, Ladybug | Dragonfly, Cricket, Termite, Praying mantis, Flea | Cicada, Earwig, Stick insect, Aphid, Silverfish | Lacewing, Ice crawler, Mantidfly, Webspinner
 
 Name a type of electromagnetic radiation.
 Visible light=Light, Radio waves=Radio, X-rays=X ray=XRays, Ultraviolet=UV | Laser light=Laser | Infrared=IR, Microwaves=Microwave, Gamma rays=Gamma radiation | Terahertz radiation, Extreme ultraviolet=EUV, Far infrared, Near infrared | Millimeter waves=Millimetre waves, Vacuum ultraviolet |
 
-[Books & language]
-Name a Shakespeare play.
-Hamlet, Macbeth, Romeo and Juliet=Romeo & Juliet, Othello, A Midsummer Night's Dream=Midsummer Night's Dream, King Lear | | The Tempest=Tempest, Julius Caesar, Twelfth Night, Much Ado About Nothing, The Taming of the Shrew=Taming of the Shrew, The Merchant of Venice=Merchant of Venice, Richard III, Henry V, Antony and Cleopatra=Anthony and Cleopatra | As You Like It, The Winter's Tale=Winter's Tale, The Comedy of Errors=Comedy of Errors, The Merry Wives of Windsor=Merry Wives of Windsor, Richard II, Henry IV Part 1=1 Henry IV, Henry IV Part 2=2 Henry IV, Titus Andronicus, Measure for Measure | Coriolanus, Cymbeline, Pericles=Pericles Prince of Tyre, King John, Henry VIII, Henry VI Part 1=1 Henry VI, Henry VI Part 2=2 Henry VI, Henry VI Part 3=3 Henry VI, All's Well That Ends Well, Love's Labour's Lost=Love's Labor's Lost, Troilus and Cressida | The Two Gentlemen of Verona=Two Gentlemen of Verona, The Two Noble Kinsmen=Two Noble Kinsmen, Timon of Athens, Cardenio
+[Sports & Games]
+Name a city that has hosted the Olympics.
+London, Paris, Tokyo, Beijing | Stockholm | Los Angeles, Athens, Sydney, Rio de Janeiro, Vancouver | Barcelona, Atlanta, Sochi, Seoul, Salt Lake City, Turin | Calgary, Lillehammer, Munich, Montreal, Nagano, Sarajevo | Antwerp, St Moritz, Squaw Valley, Garmisch-Partenkirchen
 
-Name a letter of the Greek alphabet.
-Alpha=Α, Beta=Β, Gamma=Γ, Delta=Δ, Omega=Ω, Pi=Π | | Epsilon=Ε, Zeta=Ζ, Theta=Θ, Lambda=Λ, Mu=Μ, Sigma=Σ, Phi=Φ, Psi=Ψ | Eta=Η, Iota=Ι, Kappa=Κ, Nu=Ν, Xi=Ξ, Omicron=Ο, Rho=Ρ, Tau=Τ, Upsilon=Υ, Chi=Χ | |
-
-Name a language written primarily in Cyrillic today.
-Russian, Ukrainian, Bulgarian, Serbian | Mongolian, Kazakh | Belarusian, Macedonian, Kyrgyz, Tajik | Tatar, Chechen, Bashkir, Ossetian, Yakut=Sakha, Buryat, Chuvash | Abkhaz, Adyghe, Udmurt, Komi, Mari, Tuvan, Ingush, Avar, Kalmyk | Nanai, Evenki, Khakas, Dargwa
-
-Name a punctuation mark used in English.
-Period=Full stop, Comma, Question mark, Exclamation mark=Exclamation point, Apostrophe | Slash=Forward slash, Ellipsis | Colon, Semicolon, Hyphen, Dash, Quotation mark=Quote marks, Parentheses=Parenthesis=Round brackets, Square brackets, Em dash, En dash | Interrobang, Braces=Curly brackets, Asterisk, Bullet point | Dagger, Double dagger, Section sign, Pilcrow | Prime, Guillemets
-
-Name a language in the Romance language family.
-Spanish, French, Italian, Portuguese | Latin | Romanian, Catalan, Romansh, Galician, Occitan | Sardinian, Sicilian, Corsican, Asturian, Aragonese, Neapolitan, Venetian | Ladin, Friulian, Ligurian, Piedmontese, Mirandese, Aromanian | Megleno-Romanian, Istro-Romanian, Fala, Gallo
-
-Name a figure of speech.
-Metaphor, Simile, Hyperbole, Personification | Oxymoron, Onomatopoeia | Alliteration, Irony, Euphemism, Understatement, Pun, Paradox, Rhetorical question | Metonymy, Synecdoche, Anaphora, Apostrophe, Antithesis, Chiasmus, Litotes | Zeugma, Hendiadys, Aposiopesis, Epistrophe, Asyndeton, Polysyndeton | Antanaclasis, Anadiplosis, Antimetabole, Hypophora
-
-[Sports]
-Name a city that hosted the Summer Olympics before 2025.
-Paris, London, Tokyo, Beijing, Los Angeles=LA, Athens | Stockholm | Melbourne, Atlanta, Sydney, Rio de Janeiro=Rio, Barcelona, Seoul, Rome, Berlin, Mexico City, Moscow, Munich | Montreal, Helsinki, Amsterdam, Antwerp, St Louis=Saint Louis | |
-
-Name a city or place that hosted the Winter Olympics before 2025.
-Sochi, Beijing, Vancouver, Salt Lake City | Squaw Valley=Olympic Valley=Palisades Tahoe | Pyeongchang, Torino=Turin, Nagano, Lillehammer, Calgary, Lake Placid, Innsbruck, Chamonix, Sapporo | Albertville, Grenoble, Sarajevo, Cortina d'Ampezzo, St Moritz=Saint Moritz, Oslo | Garmisch-Partenkirchen, Lake Tahoe |
-
-Name a track or field event contested at the 2024 Summer Olympics.
+Name a track and field event.
 100 metres=100 meters=100m, Marathon, Long jump, High jump | Decathlon, Heptathlon | 200 metres=200 meters=200m, 400 metres=400 meters=400m, 800 metres=800 meters=800m, 1500 metres=1500 meters=1500m, 5000 metres=5000 meters=5000m, 10000 metres=10000 meters=10000m, Pole vault, Shot put, Discus=Discus throw, Javelin=Javelin throw, Triple jump, Hammer throw | 100 m hurdles=100m hurdles, 110 m hurdles=110m hurdles, 400 m hurdles=400m hurdles, 3000 m steeplechase=Steeplechase, 4 × 100 m relay=4x100 relay, 4 × 400 m relay=4x400 relay | 20 km race walk=20km walk, Mixed 4 × 400 m relay=Mixed 4x400 relay, Marathon race walk relay=Mixed marathon race walk relay |
 
-Name a standard position in association football, also called soccer.
-Goalkeeper=Keeper=Goalie=GK, Striker=Centre forward=Center forward, Defender, Midfielder | False nine=False 9 | Centre back=Center back=CB, Full back=Fullback, Left back=LB, Right back=RB, Winger, Defensive midfielder=CDM, Attacking midfielder=CAM, Central midfielder=CM, Wing back=Wingback, Left winger=LW, Right winger=RW | Sweeper=Libero, Second striker=Support striker, Deep-lying playmaker, Box-to-box midfielder | Trequartista, Regista | Raumdeuter
+Name a playing position in any professional sport.
+Goalkeeper=Goalie, Quarterback, Striker, Pitcher | Coach | Catcher, Defender, Midfielder, Point guard, Center, Shortstop | Wide receiver, Linebacker, Power forward, Winger, Wicketkeeper | Fly-half, Hooker, Libero, Silly point, Goal attack | Nightwatchman, Raumdeuter, Loosehead prop, Rover
 
 Name a standard swimming stroke or recognized variant.
 Freestyle=Front crawl=Crawl, Breaststroke, Backstroke, Butterfly=Fly | Dog paddle | Sidestroke, Elementary backstroke, Combat sidestroke | Trudgen, Double overarm backstroke | Lifesaving backstroke |
@@ -147,54 +194,3 @@ Ollie, Kickflip, Heelflip, Manual | Caveman | Shuvit=Shove-it, Pop shuvit=Pop sh
 
 Name an official Olympic alpine skiing event or discipline.
 Downhill, Slalom | | Giant slalom=GS, Super-G=Super G=Super giant slalom, Alpine combined=Combined | Mixed team parallel=Mixed team event=Parallel team event | Team combined |
-
-[History]
-Name one of the Seven Wonders of the ancient world.
-Great Pyramid of Giza=Pyramid of Giza=Great Pyramid, Hanging Gardens of Babylon=Hanging Gardens | | Lighthouse of Alexandria=Pharos of Alexandria, Colossus of Rhodes, Statue of Zeus at Olympia=Statue of Zeus | Temple of Artemis at Ephesus=Temple of Artemis, Mausoleum at Halicarnassus=Mausoleum of Halicarnassus | |
-
-
-Name a ruler of ancient Egypt.
-Tutankhamun=King Tut=Tutankhamen, Cleopatra VII=Cleopatra, Ramesses II=Ramses II=Rameses II, Hatshepsut | Alexander the Great=Alexander III of Macedon | Akhenaten=Amenhotep IV, Thutmose III=Thutmosis III, Khufu=Cheops, Khafre=Chephren, Djoser=Zoser, Seti I, Amenhotep III, Ptolemy I=Ptolemy I Soter | Sneferu=Snofru, Menkaure=Mykerinos, Narmer=Menes, Ramesses III=Ramses III, Ahmose I, Pepi II, Psamtik I, Shoshenq I | Sobekneferu, Horemheb, Smenkhkare, Mentuhotep II, Senusret III | Intef II, Neferirkare Kakai, Unas, Nectanebo II
-
-Name one of the thirteen original American colonies.
-Virginia, Massachusetts, New York, Pennsylvania | | Connecticut, Rhode Island, New Jersey, Maryland, North Carolina, South Carolina, Georgia | New Hampshire, Delaware | |
-
-Name a European dynasty or royal house.
-Tudor=House of Tudor, Windsor=House of Windsor, Bourbon=House of Bourbon, Habsburg=Hapsburg=House of Habsburg | Medici=House of Medici | Stuart=Stewart=House of Stuart, Plantagenet=House of Plantagenet, Romanov=House of Romanov, Hanover=House of Hanover, Hohenzollern=House of Hohenzollern, Savoy=House of Savoy | Capet=House of Capet=Capetian, Valois=House of Valois, Braganza=House of Braganza, Wittelsbach=House of Wittelsbach, Orange-Nassau=House of Orange-Nassau, Grimaldi=House of Grimaldi | Vasa=House of Vasa, Oldenburg=House of Oldenburg, Wettin=House of Wettin, Rurik=Rurikid dynasty, Árpád=House of Arpad, Přemyslid | Piast, Trastámara, Glücksburg, Estridsen
-
-Name a written script or writing system used in the ancient world.
-Egyptian hieroglyphs=Hieroglyphs, Cuneiform, Greek alphabet=Greek, Latin alphabet=Latin | Roman cursive | Phoenician alphabet=Phoenician, Linear B, Demotic, Hieratic, Oracle bone script, Aramaic alphabet=Aramaic, Maya glyphs=Mayan hieroglyphs=Maya script | Linear A, Ugaritic, Cypriot syllabary, Brahmi, Kharosthi, Etruscan alphabet=Etruscan, Elder Futhark=Runes, Paleo-Hebrew alphabet=Paleo-Hebrew | Meroitic, Coptic alphabet=Coptic, Lycian alphabet=Lycian, Lydian alphabet=Lydian, Ge'ez script=Ge'ez, Old South Arabian script | Proto-Elamite, Linear Elamite, Byblos syllabary, Carian alphabet
-
-Name a deity from ancient Greek mythology.
-Zeus, Poseidon, Athena, Hades, Aphrodite, Apollo | Nike | Hera, Ares, Artemis, Hermes, Hephaestus, Demeter, Dionysus, Hestia, Persephone | Pan, Helios, Selene, Hecate, Hypnos, Thanatos, Nemesis, Iris, Asclepius, Gaia=Gaea, Cronus=Kronos | Amphitrite, Triton, Hebe, Tyche, Eris, Eos, Nyx, Rhea, Themis, Phobos | Ananke, Aether, Iapetus, Coeus, Crius, Astraeus, Despoina
-
-Name a city that was at some point a capital of a Roman or Byzantine state.
-Rome, Constantinople=Istanbul=Byzantium | Nicaea=Iznik | Ravenna, Milan=Mediolanum | Trier=Augusta Treverorum, Nicomedia=Izmit, Sirmium, Thessaloniki, Arles | Syracuse |
-
-[Everyday life]
-Name something that keeps time.
-Clock, Watch, Stopwatch, Timer, Alarm clock | Phone=Mobile phone=Cell phone, Computer, Microwave | Sundial, Hourglass=Sand timer, Pendulum clock=Grandfather clock, Kitchen timer, Atomic clock, Metronome | Water clock=Clepsydra, Marine chronometer, Quartz clock, Cuckoo clock, Chess clock, Pocket watch | Candle clock, Incense clock, Shepherd's dial, Nocturnal | Merkhet, Elephant clock
-
-Name a piece of clothing worn on the head.
-Hat, Cap=Baseball cap, Beanie, Helmet | Hood, Headband, Headscarf | Beret, Fedora, Top hat, Cowboy hat, Bucket hat, Balaclava, Turban, Hijab, Bandana, Visor, Sombrero | Fez, Bowler=Derby hat, Trilby, Ushanka, Tam o' shanter, Kippah=Yarmulke, Keffiyeh, Fascinator, Bonnet | Boater, Kufi, Flat cap=Newsboy cap, Toque, Homburg, Biretta, Mitre=Miter | Chullo, Phrygian cap, Montera, Kalpak, Shtreimel
-
-Name a kind of boat propelled by paddling or rowing.
-Canoe, Kayak, Rowboat=Dinghy | Stand-up paddleboard=SUP | Raft, Dragon boat, Racing shell, Scull, Dory, Gondola | Coracle, Outrigger canoe, Pirogue, Sampan, Whaleboat, Skiff, Longboat, Whitehall rowboat | Umiak, Baidarka, Bull boat, Currach, Waka | Koryak kayak, Chumash tomol, Dugout mokoro=Mokoro
-
-Name a material used for textile fibers.
-Cotton, Wool, Silk, Polyester, Nylon | Milk fiber, Seaweed fiber | Linen=Flax, Hemp, Rayon=Viscose, Spandex=Elastane=Lycra, Acrylic, Cashmere, Bamboo, Jute | Mohair, Angora, Alpaca, Ramie, Lyocell=Tencel, Modal, Acetate, Coir, Sisal | Abaca=Manila hemp, Kenaf, Piña=Pineapple fiber, Kapok, Cupro, Qiviut, Camel hair, Yak wool | Nettle fiber, Vicuña, Lotus fiber, Banana fiber
-
-Name a type of fastener used to join materials.
-Screw, Nail, Bolt, Staple, Rivet | Zip tie=Cable tie | Nut, Dowel, Pin, Snap fastener=Press stud, Hook and loop=Velcro, Paper clip, Cotter pin=Split pin, Eyelet | Lag screw=Lag bolt, Carriage bolt, Blind rivet=Pop rivet, Threaded insert, C-clamp, Circlip=Snap ring, Clevis pin, Spring pin=Roll pin | Chicago screw=Binding post, Huck bolt, Dzus fastener, E-clip, Cage nut | Tinnerman nut=Speed nut, Taper pin
-
-Name a type of knot.
-Square knot=Reef knot, Bowline, Overhand knot, Slip knot | Shoelace knot=Bow knot | Figure eight knot=Figure 8 knot, Clove hitch, Sheet bend, Fisherman's knot, Double fisherman's knot, Half hitch, Two half hitches, Lark's head=Cow hitch, Taut-line hitch, Trucker's hitch | Prusik knot=Prusik, Alpine butterfly=Butterfly knot, Anchor bend, Rolling hitch, Carrick bend, Constrictor knot, Timber hitch, Water knot | Klemheist, Munter hitch, Zeppelin bend, Blake's hitch, Ashley stopper knot, Buntline hitch | Icicle hitch, Diamond knot, Farrimond friction hitch
-
-Name a type of battery used in electronics or vehicles.
-AA=Double A, AAA=Triple A, 9-volt=9V, Lithium-ion=Li-ion, Alkaline | Power bank, Button cell=Coin cell | C battery=C cell, D battery=D cell, Lead-acid battery=Lead acid, Nickel-metal hydride=NiMH, Lithium polymer=LiPo, Zinc-carbon=Zinc carbon, CR2032 | Nickel-cadmium=NiCd, Silver oxide, Zinc-air=Zinc air, CR2025, CR2016, AAAA, CR123A, 18650 | 21700, LR44, SR626SW, 4LR44, CR2450 | 10440, A23, A27
-
-Name a piece of equipment used in photography.
-Camera, Lens, Tripod, Flash | Smartphone, Lens cap | Memory card=SD card, Light meter, Reflector, Softbox, Polarizing filter=Circular polarizer, Monopod, Remote shutter release=Cable release, Lens hood, Film | Teleconverter, Extension tube, Neutral density filter=ND filter, Gimbal, Flash diffuser, Bellows, Hot shoe adapter, Gray card=Grey card | Graduated ND filter, Intervalometer, Loupe, Flash bracket, Focusing rail, Color checker=Colour checker | Dark slide, Ground glass, Changing bag
-
-Name a garden tool.
-Shovel, Rake, Hoe, Watering can, Spade | Garden gloves, Garden hose | Trowel, Pruning shears=Secateurs=Pruners, Garden fork=Digging fork, Wheelbarrow, Hedge shears, Loppers, Lawn mower, Weed trimmer=String trimmer=Strimmer, Sprinkler | Bulb planter, Weeder, Soil rake, Dibber, Lawn edger, Pruning saw, Bow rake, Cultivator, Transplanting spade | Hori hori, Dutch hoe, Stirrup hoe=Scuffle hoe, Broadfork, Sod cutter, Dandelion digger | Korean hand plow=Homi, CobraHead weeder, Soil blocker
