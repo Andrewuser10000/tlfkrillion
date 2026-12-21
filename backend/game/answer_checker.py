@@ -129,6 +129,9 @@ For incorrect: {{"correct": false}}
             }
         ],
         "generationConfig": {
+            "thinkingConfig": {
+                "thinkingLevel": "low",
+            },
             "responseMimeType": "application/json",
         },
     }
