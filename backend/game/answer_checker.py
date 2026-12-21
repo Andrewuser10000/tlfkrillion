@@ -1,4 +1,4 @@
-"""Check an unrecognized game answer using Groq."""
+"""Check an unrecognized game answer using Google Gemini 4 Hydrogen."""
 
 from __future__ import annotations
 
@@ -7,8 +7,8 @@ from typing import Any
 
 from aiohttp import ClientError, ClientSession, ClientTimeout
 
-GROQ_API_URL = "https://api.groq.com/openai/v1/chat/completions"
-GROQ_MODEL = "openai/gpt-oss-120b"
+GEMINI_API_URL = "https://googleapis.com/v1beta/models/"
+GEMINI_MODEL = "gemini-4-hydrogen"
 
 ANSWER_TIERS = {
     "plankton",
@@ -44,8 +44,11 @@ class AnswerCheckError(Exception):
 def _parse_result(content: Any) -> dict[str, Any] | None:
     if not isinstance(content, str):
         return None
+    cleaned = content.strip()
+    if cleaned.startswith("```"):
+        cleaned = cleaned.removeprefix("```json").removeprefix("```").removesuffix("```").strip()
     try:
-        result = json.loads(content.strip())
+        result = json.loads(cleaned)
     except json.JSONDecodeError:
         return None
     if not isinstance(result, dict) or type(result.get("correct")) is not bool:
@@ -84,7 +87,7 @@ async def check_answer(
 ) -> dict[str, Any]:
     if not api_key:
         raise AnswerCheckError(
-            "AI answer checking is not configured. Ask an admin to add the Groq API key."
+            "AI answer checking is not configured. Ask an admin to add the Gemini API key."
         )
 
     instructions = f"""
@@ -109,57 +112,67 @@ For incorrect: {{"correct": false}}
 """.strip()
 
     payload = {
-        "model": GROQ_MODEL,
-        "temperature": 0.1,
-        "response_format": {"type": "json_object"},
-        "messages": [
-            {"role": "system", "content": instructions},
+        "systemInstruction": {
+            "parts": [{"text": instructions}],
+        },
+        "contents": [
             {
                 "role": "user",
-                "content": json.dumps(
-                    {"question": prompt, "hint": hint, "player_answer": answer},
-                    ensure_ascii=False,
-                ),
-            },
+                "parts": [
+                    {
+                        "text": json.dumps(
+                            {"question": prompt, "hint": hint, "player_answer": answer},
+                            ensure_ascii=False,
+                        )
+                    }
+                ],
+            }
         ],
+        "generationConfig": {
+            "responseMimeType": "application/json",
+        },
     }
 
+    url = f"{GEMINI_API_URL}{GEMINI_MODEL}:generateContent"
     headers = {
-        "Authorization": f"Bearer {api_key}",
+        "x-goog-api-key": api_key.strip(),
         "Content-Type": "application/json",
     }
 
     try:
         async with (
-            ClientSession(timeout=ClientTimeout(total=20)) as session,
-            session.post(GROQ_API_URL, headers=headers, json=payload) as response,
+            ClientSession(timeout=ClientTimeout(total=25)) as session,
+            session.post(url, headers=headers, json=payload) as response,
         ):
             if response.status != 200:
                 err_text = await response.text()
-                print(f"GROQ_ERROR status={response.status} body={err_text}", flush=True)
+                print(f"GEMINI_ERROR status={response.status} body={err_text}", flush=True)
+                if response.status in (400, 404):
+                    raise AnswerCheckError(f"Gemini rejected the request ({response.status}). Check backend logs.")
                 if response.status in (401, 403):
-                    raise AnswerCheckError("Groq rejected the API key. Check OPENAI_API_KEY in Railway.")
+                    raise AnswerCheckError("Gemini rejected the API key. Check OPENAI_API_KEY in Railway.")
                 if response.status == 429:
-                    raise AnswerCheckError("Groq API rate limit reached. Please try again later.")
-                raise AnswerCheckError(f"Groq answer checking failed (HTTP {response.status}).")
+                    raise AnswerCheckError("Gemini API rate limit reached. Please try again later.")
+                raise AnswerCheckError(f"Gemini answer checking failed (HTTP {response.status}).")
 
             body = await response.json()
     except AnswerCheckError:
         raise
     except (TimeoutError, ClientError, json.JSONDecodeError) as error:
-        raise AnswerCheckError("Groq took too long to respond. Please try again.") from error
+        raise AnswerCheckError("Gemini took too long to respond. Please try again.") from error
     except Exception as error:
-        print(f"GROQ_UNEXPECTED_ERROR: {error!r}", flush=True)
-        raise AnswerCheckError("Groq encountered an unexpected error.") from error
+        print(f"GEMINI_UNEXPECTED_ERROR: {error!r}", flush=True)
+        raise AnswerCheckError("Gemini encountered an unexpected error.") from error
 
     try:
-        content = body["choices"][0]["message"]["content"]
+        parts = body["candidates"][0]["content"]["parts"]
+        content = "".join(part.get("text", "") for part in parts if not part.get("thought"))
         result = _parse_result(content)
     except (KeyError, IndexError, TypeError):
         result = None
 
     if result is None:
-        raise AnswerCheckError("Groq could not confidently verify that answer. Please try another.")
+        raise AnswerCheckError("Gemini could not confidently verify that answer. Please try another.")
 
     if (
         result["correct"]
