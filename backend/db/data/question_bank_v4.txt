@@ -1,48 +1,17 @@
 # New prompts for migration 013. Answers run from the most obvious to the most obscure.
 # Six groups: Plankton | Too Clever | Schooler | Rare | Deep Cut | One in a Krillion.
 
-[Food & drink]
-Name a soup traditionally served hot.
-Tomato soup, Chicken noodle soup, French onion soup | Minestrone, Miso soup | Pumpkin soup, Potato leek soup, Clam chowder, Lentil soup | Mulligatawny, Caldo verde, Ribollita | Żurek, Ajiaco, Sopa de lima | Ezogelin çorbası, Shchi, Kjötsúpa
-
-Name a frozen dessert.
-Ice cream, Popsicle, Sorbet | Gelato, Frozen yogurt | Granita, Kulfi, Mochi ice cream, Ice cream sandwich | Semifreddo, Bingsu, Halo-halo | Spaghettieis, Dondurma, Ais kacang | Faludeh, Es doger, Piragua
-
-Name a dumpling dish.
-Potstickers, Wontons, Ravioli | Gyoza, Pierogi | Momo, Mandu, Khinkali, Gnocchi | Pelmeni, Manti, Shumai | Kreplach, Cepelinai, Buuz | Chuchvara, Shish barak, Dushbara
-
-Name a nut or seed commonly used to make an edible oil.
-Peanut, Sunflower seed, Sesame seed | Coconut, Corn germ | Canola seed=Rapeseed, Grapeseed, Walnut, Flaxseed | Pumpkin seed, Macadamia nut, Hazelnut | Perilla seed, Safflower seed, Camellia seed | Niger seed, Sacha inchi seed, Kalahari melon seed
-
-Name a nonalcoholic drink traditionally served cold.
-Lemonade, Iced tea, Orange juice | Milkshake, Iced coffee | Root beer, Ginger ale, Smoothie, Chocolate milk | Horchata, Lassi, Ayran | Agua de jamaica, Tamarind juice, Sugarcane juice | Sobia, Nam manao, Aam panna
-
-Name a traditional Italian food that is neither pasta nor pizza.
-Risotto, Gelato, Tiramisu | Focaccia, Minestrone | Arancini, Polenta, Osso buco, Panna cotta | Saltimbocca, Panzanella, Ribollita | Frico, Bagna càuda, Panelle | Fainà, Ciauscolo, Pani câ meusa
-
-Name a variety of cultivated citrus fruit.
-Orange, Lemon, Lime | Grapefruit, Tangerine | Clementine, Mandarin orange, Pomelo, Kumquat | Yuzu, Bergamot orange, Blood orange | Etrog, Calamansi, Sudachi | Hyuganatsu, Kabosu, Hassaku
-
-Name a fresh or dried herb used to season savoury food.
-Basil, Parsley, Oregano | Thyme, Rosemary | Dill, Cilantro=Coriander leaf, Mint, Sage | Tarragon, Marjoram, Chervil | Lovage, Summer savory, Epazote | Huacatay, Papalo, Culantro
-
-Name a traditional French pastry or cake.
-Croissant, Éclair, Macaron | Mille-feuille, Madeleine | Pain au chocolat, Profiterole, Brioche, Crêpe | Paris–Brest, Kouign-amann, Tarte Tatin | Canelé, Financier, Saint-Honoré | Puits d'amour, Gâteau Nantais, Jésuite
-
-Name a dish made primarily with potatoes.
-French fries, Mashed potatoes, Baked potato | Hash browns, Potato salad | Roast potatoes, Potato soup, Potato pancakes, Potato chips | Gratin dauphinois, Rösti, Patatas bravas | Aloo tikki, Papas arrugadas, Boxty | Himmel und Erde, Truffade, Skordalia
-
-[Animals]
-Name a species of bear or a named subspecies of one.
+[Animals & Nature]
+Name a type of bear.
 Polar bear, Giant panda, Brown bear | American black bear, Grizzly bear | Asiatic black bear, Sun bear, Sloth bear, Spectacled bear | Kodiak bear, Himalayan brown bear, Syrian brown bear | Kermode bear, Tibetan blue bear, Gobi bear | Marsican brown bear, Cinnamon bear, Glacier bear
 
-Name a species of owl.
+Name a type of owl.
 Barn owl, Snowy owl, Great horned owl | Tawny owl, Burrowing owl | Eurasian eagle-owl, Little owl, Long-eared owl, Short-eared owl | Barred owl, Spotted owl, Elf owl | Northern hawk-owl, Boreal owl, Spectacled owl | Blakiston's fish owl, Forest owlet, Pernambuco pygmy owl
 
-Name a species of whale or dolphin.
+Name a type of whale or dolphin.
 Blue whale, Humpback whale, Orca=Killer whale | Beluga, Narwhal | Sperm whale, Bottlenose dolphin=Common bottlenose dolphin, Gray whale, Fin whale | Minke whale=Common minke whale, Bowhead whale, Risso's dolphin | Irrawaddy dolphin, Commerson's dolphin, Pacific white-sided dolphin | Sowerby's beaked whale, Pygmy right whale, Fraser's dolphin
 
-Name a species of wild cat.
+Name a type of wild cat.
 Lion, Tiger, Leopard | Jaguar, Cheetah | Snow leopard, Cougar=Puma=Mountain lion, Ocelot, Eurasian lynx | Serval, Caracal, Bobcat | Pallas's cat, Fishing cat, Sand cat | Bay cat, Flat-headed cat, Andean mountain cat
 
 Name a species or recognized group of butterfly.
@@ -51,17 +20,103 @@ Monarch, Painted lady, Cabbage white=Small white | Red admiral, Common blue | Pe
 Name a kind of beetle.
 Ladybird=Ladybug, Stag beetle, Dung beetle | Firefly, Weevil | Rhinoceros beetle, Ground beetle, Tiger beetle, Colorado potato beetle | Jewel beetle, Carrion beetle, Click beetle | Whirligig beetle, Rove beetle, Bombardier beetle | Giraffe weevil, Violin beetle, Titan beetle
 
+Name something you find at the beach.
+Sand, Shells, Water | Sharks | Towel, Umbrella, Crab, Seaweed, Sandcastle | Lifeguard, Driftwood, Pebbles, Seagull, Bucket | Sea glass, Jellyfish, Dune, Groyne | Mermaid's purse, Foraminifera, Ambergris
 
-[Music]
-Name a non-string instrument played in a symphony or opera orchestra.
-Flute, Trumpet, Timpani | Clarinet, Trombone | Oboe, Bassoon, French horn, Tuba | Piccolo, Cor anglais=English horn, Bass clarinet | Contrabassoon, Celesta, Glockenspiel | Cimbasso, Wagner tuba, Heckelphone
+[Arts & Entertainment]
+Name an instrument you blow into.
+Flute, Trumpet, Recorder | Balloon | Saxophone, Clarinet, Trombone, Harmonica, Tuba | Oboe, French horn, Bagpipes, Kazoo, Whistle | Bassoon, Didgeridoo, Pan pipes, Ocarina | Shakuhachi, Serpent, Sheng, Alphorn
 
+Name a movie where the main character is an animal that can talk.
+The Lion King, Toy Story, Shrek | Finding Nemo, Zootopia | Ratatouille, Kung Fu Panda, Babe, Stuart Little | Paddington, Fantastic Mr. Fox, Charlotte's Web | Who Framed Roger Rabbit, Rango, The Secret of NIMH | Watership Down, All Dogs Go to Heaven, Fritz the Cat
 
-[History]
-Name a historical Chinese dynasty.
-Han, Tang, Ming | Qing, Yuan | Song, Qin, Zhou, Shang | Sui, Jin, Liao | Xia, Western Xia, Northern Wei | Later Liang, Later Tang, Southern Qi
+Name a TV show with a one-word title that aired for at least five seasons.
+Friends, Seinfeld, Lost | Supernatural, Dexter | Cheers, Frasier, Arrow, House | Shameless, Vikings, Fargo | Smallville, Psych, Monk | Farscape, Babylon 5, Columbo
 
-Name a battle or named military operation of the Second World War.
+[Books & Language]
+Name a book with a number in its title.
+Nineteen Eighty-Four=1984, Fahrenheit 451, Catch-22 | Slaughterhouse-Five, The Three Musketeers | The 39 Steps, One Hundred Years of Solitude, The Two Towers, Three Men in a Boat | The House of the Seven Gables, The Crying of Lot 49, The Number of the Beast | The Seven Deaths of an Empire, The Seven Dials Mystery, Five Children and It | Lanark A Life in Four Books, The Five Red Herrings, The Three Impostors
+
+Name a compound word that starts with the word "sun" or "moon".
+Sunflower, Sunshine, Moonlight | Sunglasses, Sunscreen | Sunburn, Sunset, Sunrise, Moonwalk | Sunbeam, Moonbeam, Sunroof | Sundial, Moonstone, Sunfish | Sunspot, Moonshine, Moonscape
+
+[Everyday Life]
+Name something that gets given a rating or score.
+Movie, Test, Restaurant | Your looks | Hotel, Video game, Uber driver, Earthquake, Hurricane | Wine, Credit, Gymnastics routine, Tornado | Diamond, Chili pepper, Film age rating, Ski run | Bond, Sunscreen, Restaurant hygiene, Whiskey
+
+Name something with a lens.
+Camera, Glasses, Eye | Lentil | Telescope, Microscope, Phone, Binoculars | Magnifying glass, Projector, Contact lens, Goggles | Periscope, Lighthouse, Peephole, Endoscope | Loupe, Sextant, Fresnel solar cooker
+
+Name something that flies (not a bird or plane).
+Bat, Bee, Kite | Time | Helicopter, Butterfly, Drone, Balloon | Rocket, Frisbee, Blimp, Flying fish | Flying squirrel, Glider, Boomerang, Dandelion seed | Flying snake, Colugo, Samara
+
+Name something with wheels.
+Car, Bike, Bus | Steering wheel | Skateboard, Train, Truck, Roller skates, Scooter | Wheelchair, Suitcase, Shopping cart, Stroller, Office chair | Wheelbarrow, Unicycle, Gurney, Tractor | Penny-farthing, Segway, Draisine
+
+Name something you'd find in a toolbox.
+Hammer, Screwdriver, Wrench | Tools | Pliers, Nails, Screws, Tape measure, Drill | Saw, Allen key, Level, Utility knife | Chisel, Socket set, Wire stripper, Stud finder | Nail punch, Deburring tool, Feeler gauge
+
+Name something you'd find on a kitchen counter.
+Toaster, Microwave, Kettle | Dust | Coffee maker, Knife block, Fruit bowl, Blender | Cutting board, Paper towel holder, Air fryer, Spice rack | Bread bin, Stand mixer, Utensil crock, Dish rack | Butter bell, Mortar and pestle, Egg skelter
+
+Name something used to measure.
+Ruler, Tape measure, Scale | Your foot | Thermometer, Measuring cup, Protractor, Clock | Speedometer, Calipers, Barometer, Measuring spoon | Odometer, Spirit level, Anemometer, Hygrometer | Theodolite, Planimeter, Brannock device
+
+Name something you can draw or paint with.
+Pencil, Paint brush, Crayon | Finger | Pen, Marker, Chalk, Charcoal | Watercolor, Oil paint, Pastel, Spray paint | Ink, Gouache, Quill, Airbrush, Henna | Silverpoint, Sanguine, Encaustic
+
+Name a type of shoe.
+Sneaker, Sandal, Boot | Clog, Loafer | Moccasin, Slipper, Oxford shoe, Flip-flop | Brogue, Espadrille, Wedge | Geta, Khussa, Winklepicker | Jutti, Opanka, Poulaine
+
+[Food & Drink]
+Name a type of soup.
+Tomato soup, Chicken noodle soup, French onion soup | Minestrone, Miso soup | Pumpkin soup, Potato leek soup, Clam chowder, Lentil soup | Mulligatawny, Caldo verde, Ribollita | Żurek, Ajiaco, Sopa de lima | Ezogelin çorbası, Shchi, Kjötsúpa
+
+Name a frozen dessert.
+Ice cream, Popsicle, Sorbet | Gelato, Frozen yogurt | Granita, Kulfi, Mochi ice cream, Ice cream sandwich | Semifreddo, Bingsu, Halo-halo | Spaghettieis, Dondurma, Ais kacang | Faludeh, Es doger, Piragua
+
+Name a dumpling dish.
+Potstickers, Wontons, Ravioli | Gyoza, Pierogi | Momo, Mandu, Khinkali, Gnocchi | Pelmeni, Manti, Shumai | Kreplach, Cepelinai, Buuz | Chuchvara, Shish barak, Dushbara
+
+Name a type of cooking oil.
+Olive oil, Vegetable oil, Sunflower oil | Butter | Canola=Rapeseed, Coconut oil, Sesame oil, Peanut oil | Corn oil, Avocado oil, Soybean oil, Palm oil | Grapeseed oil, Walnut oil, Rice bran oil, Flaxseed oil | Perilla oil, Argan oil, Camellia oil, Niger seed oil
+
+Name a drink you'd have with ice.
+Lemonade, Iced tea, Orange juice | Milkshake, Iced coffee | Root beer, Ginger ale, Smoothie, Chocolate milk | Horchata, Lassi, Ayran | Agua de jamaica, Tamarind juice, Sugarcane juice | Sobia, Nam manao, Aam panna
+
+Name an Italian food (not pasta or pizza).
+Risotto, Gelato, Tiramisu | Focaccia, Minestrone | Arancini, Polenta, Osso buco, Panna cotta | Saltimbocca, Panzanella, Ribollita | Frico, Bagna càuda, Panelle | Fainà, Ciauscolo, Pani câ meusa
+
+Name a variety of cultivated citrus fruit.
+Orange, Lemon, Lime | Grapefruit, Tangerine | Clementine, Mandarin orange, Pomelo, Kumquat | Yuzu, Bergamot orange, Blood orange | Etrog, Calamansi, Sudachi | Hyuganatsu, Kabosu, Hassaku
+
+Name a French pastry or cake.
+Croissant, Éclair, Macaron | Mille-feuille, Madeleine | Pain au chocolat, Profiterole, Brioche, Crêpe | Paris–Brest, Kouign-amann, Tarte Tatin | Canelé, Financier, Saint-Honoré | Puits d'amour, Gâteau Nantais, Jésuite
+
+Name a food made from potatoes.
+French fries, Mashed potatoes, Baked potato | Hash browns, Potato salad | Roast potatoes, Potato soup, Potato pancakes, Potato chips | Gratin dauphinois, Rösti, Patatas bravas | Aloo tikki, Papas arrugadas, Boxty | Himmel und Erde, Truffade, Skordalia
+
+[Geography]
+Name an island in the Mediterranean Sea.
+Sicily, Sardinia, Cyprus | Crete, Corsica | Malta, Mallorca, Rhodes, Ibiza | Elba, Lesbos, Menorca | Chios, Djerba, Pantelleria | Kastellorizo, Vis, Ustica
+
+Name a desert.
+Sahara, Gobi, Kalahari | Atacama, Mojave | Namib, Sonoran Desert, Arabian Desert, Thar Desert | Chihuahuan Desert, Taklamakan, Great Victoria Desert | Karakum, Kyzylkum, Sechura Desert | Dasht-e Lut, Ustyurt Plateau Desert, Little Sandy Desert
+
+Name a country with exactly 5 letters in its name.
+China, Japan, India | Italy, Spain | Egypt, Chile, Qatar, Kenya | Libya, Sudan, Nepal | Malta, Haiti | Samoa, Tonga, Palau, Nauru, Yemen, Syria, Ghana, Niger, Benin, Gabon
+
+Name a country that ends in A.
+China, India, Canada, Australia | Russia, South Africa, Argentina, South Korea | North Korea, Austria, Saudi Arabia, Indonesia, Cuba, Jamaica | Colombia, Venezuela, Malaysia, Romania, Czechia, Croatia | Serbia, Nigeria, Kenya, Ethiopia, Tunisia | Algeria, Libya, Sri Lanka, Mongolia, Cambodia, Bulgaria, Georgia, Armenia, Slovakia, Slovenia, Lithuania, Latvia, Estonia, Malta, Costa Rica, Panama, Guatemala, Nicaragua, Bolivia, Guyana, Grenada, Saint Lucia, Antigua and Barbuda, Dominica, Papua New Guinea, Samoa, Tonga, Federated States of Micronesia, Syria, Bosnia and Herzegovina, North Macedonia, Albania, Moldova, Andorra, Angola, Namibia, Botswana, Zambia, Tanzania, Uganda, Ghana, Somalia, Eritrea, Rwanda, Liberia, Guinea, Equatorial Guinea, Mauritania, Gambia
+
+Name an island country.
+Japan, United Kingdom, Australia | Iceland, Cuba | Madagascar, New Zealand, Ireland, Jamaica | Sri Lanka, Singapore, Fiji | Malta, Bahrain, Seychelles | Tuvalu, Nauru, Palau
+
+Name a mountain or mountain range.
+Mount Everest, Alps, Rocky Mountains | Splash Mountain | Himalayas, Andes, K2, Kilimanjaro, Mount Fuji | Denali, Matterhorn, Appalachians, Mont Blanc, Urals | Annapurna, Atlas Mountains, Pyrenees, Aconcagua | Vinson Massif, Gangkhar Puensum, Drakensberg
+
+[History & Mythology]
+Name a World War II battle or operation.
 Stalingrad, Normandy=D-Day=Operation Overlord, Pearl Harbor | Midway, Battle of Britain | El Alamein=Second Battle of El Alamein, Kursk, Iwo Jima, Battle of the Bulge | Operation Market Garden, Monte Cassino, Guadalcanal | Battle of Hurtgen Forest, Operation Bagration, Battle of Kohima | Operation Dragoon, Battle of Mers-el-Kébir, Battle of the Komandorski Islands
 
 Name a US president who served before 1900.
@@ -69,197 +124,6 @@ George Washington, Abraham Lincoln, Thomas Jefferson | John Adams, Ulysses S. Gr
 
 Name a deity from Norse mythology.
 Thor, Odin, Loki | Freyja, Frigg | Baldr, Týr, Heimdall, Freyr | Njörðr, Skaði, Sif | Iðunn, Bragi, Forseti | Ullr, Víðarr, Vé
-
-
-[Books & language]
-Name a language in the Germanic language family.
-English, German, Dutch | Swedish, Norwegian | Danish, Icelandic, Afrikaans, Yiddish | Faroese, Luxembourgish, Scots | West Frisian, Low German, Gothic | Elfdalian, Saterland Frisian, Wymysorys
-
-Name a language in the Slavic language family.
-Russian, Polish, Ukrainian | Czech, Serbian | Bulgarian, Croatian, Slovak, Belarusian | Slovenian, Macedonian, Bosnian | Kashubian, Rusyn, Upper Sorbian | Lower Serbian, Polabian, Church Slavonic
-
-Name a novel with a number in its title.
-Nineteen Eighty-Four=1984, Fahrenheit 451, Catch-22 | Slaughterhouse-Five, The Three Musketeers | The 39 Steps, One Hundred Years of Solitude, The Two Towers, Three Men in a Boat | The House of the Seven Gables, The Crying of Lot 49, The Number of the Beast | The Seven Deaths of an Empire, The Seven Dials Mystery, Five Children and It | Lanark A Life in Four Books, The Five Red Herrings, The Three Impostors
-
-
-[Science]
-Name a mineral in the silicate class.
-Quartz, Feldspar, Mica | Olivine, Talc | Garnet, Tourmaline, Beryl, Topaz | Kyanite, Zircon, Wollastonite | Prehnite, Sillimanite, Staurolite | Zektzerite, Cavansite, Eudialyte
-
-Name a named rock or sediment found on Earth.
-Granite, Basalt, Limestone | Marble, Sandstone | Slate, Obsidian, Pumice, Shale | Gabbro, Rhyolite, Breccia | Anorthosite, Eclogite, Phyllite | Larvikite, Unakite, Shonkinite
-
-Name a muscle in the human body.
-Biceps brachii=Biceps, Triceps brachii=Triceps, Deltoid | Pectoralis major, Gluteus maximus | Rectus abdominis, Trapezius, Latissimus dorsi, Gastrocnemius | Soleus, Sartorius, Masseter | Piriformis, Coracobrachialis, Subscapularis | Stapedius, Tensor tympani, Opponens digiti minimi
-
-Name a named scale or index used to describe a natural phenomenon.
-Richter scale, Beaufort scale, pH scale | Saffir–Simpson scale, Fujita scale | Mohs scale, UV index, Volcanic Explosivity Index, Moment magnitude scale | Mercalli scale, Palmer Drought Severity Index, Heat index | European Macroseismic Scale, Torro scale, Keetch–Byram Drought Index | Shindo scale, Haines index, Kp index
-
-Name a named type of optical instrument.
-Microscope, Telescope, Camera | Binoculars, Periscope | Spectrometer, Endoscope, Kaleidoscope, Refractometer | Polarimeter, Interferometer, Collimator | Heliometer, Cathetometer, Goniophotometer | Nephelometer, Autocollimator, Telecentric projector
-
-Name a unit of time or a conventional division of time.
-Second, Minute, Hour | Day, Week | Month, Year, Decade, Century | Millisecond, Microsecond, Nanosecond | Picosecond, Femtosecond, Sidereal day | Svedberg, Planck time, Jiffy
-
-Name a chemical element whose chemical symbol has two letters.
-Gold=Au, Silver=Ag, Iron=Fe, Copper=Cu | Helium=He, Neon=Ne, Calcium=Ca, Sodium=Na | Chlorine=Cl, Lead=Pb, Mercury=Hg, Silicon=Si, Aluminum=Aluminium=Al, Zinc=Zn | Magnesium=Mg, Lithium=Li, Tin=Sn, Nickel=Ni, Titanium=Ti, Platinum=Pt | Argon=Ar, Bromine=Br, Krypton=Kr, Xenon=Xe, Radon=Rn | Cobalt=Co, Chromium=Cr, Manganese=Mn, Arsenic=As, Beryllium=Be, Barium=Ba, Cadmium=Cd, Plutonium=Pu, Radium=Ra, Selenium=Se, Strontium=Sr, Antimony=Sb, Bismuth=Bi, Molybdenum=Mo, Zirconium=Zr, Germanium=Ge, Gallium=Ga, Rubidium=Rb, Cesium=Caesium=Cs, Francium=Fr, Scandium=Sc, Hafnium=Hf, Rhodium=Rh, Palladium=Pd, Iridium=Ir, Osmium=Os, Ruthenium=Ru, Niobium=Nb, Tantalum=Ta, Rhenium=Re, Tellurium=Te, Thallium=Tl, Indium=In, Technetium=Tc, Promethium=Pm, Thorium=Th, Actinium=Ac, Neptunium=Np, Americium=Am, Curium=Cm, Berkelium=Bk, Californium=Cf, Einsteinium=Es, Fermium=Fm, Mendelevium=Md, Nobelium=No, Lawrencium=Lr, Rutherfordium=Rf, Dubnium=Db, Seaborgium=Sg, Bohrium=Bh, Hassium=Hs, Meitnerium=Mt, Darmstadtium=Ds, Roentgenium=Rg, Copernicium=Cn, Nihonium=Nh, Flerovium=Fl, Moscovium=Mc, Livermorium=Lv, Tennessine=Ts, Oganesson=Og, Lanthanum=La, Cerium=Ce, Praseodymium=Pr, Neodymium=Nd, Samarium=Sm, Europium=Eu, Gadolinium=Gd, Terbium=Tb, Dysprosium=Dy, Holmium=Ho, Erbium=Er, Thulium=Tm, Ytterbium=Yb, Lutetium=Lu
-
-Name a chemical element whose English name ends in -ium.
-Helium=He, Calcium=Ca, Sodium=Na, Uranium=U | Potassium=K, Magnesium=Mg, Lithium=Li, Titanium=Ti | Chromium=Cr, Beryllium=Be, Barium=Ba, Cadmium=Cd, Plutonium=Pu, Radium=Ra | Selenium=Se, Strontium=Sr, Vanadium=V, Zirconium=Zr, Germanium=Ge, Gallium=Ga | Rubidium=Rb, Cesium=Caesium=Cs, Francium=Fr, Scandium=Sc, Yttrium=Y | Hafnium=Hf, Rhodium=Rh, Palladium=Pd, Iridium=Ir, Osmium=Os, Ruthenium=Ru, Niobium=Nb, Rhenium=Re, Tellurium=Te, Thallium=Tl, Indium=In, Technetium=Tc, Promethium=Pm, Thorium=Th, Actinium=Ac, Neptunium=Np, Americium=Am, Curium=Cm, Berkelium=Bk, Californium=Cf, Einsteinium=Es, Fermium=Fm, Mendelevium=Md, Nobelium=No, Lawrencium=Lr, Rutherfordium=Rf, Dubnium=Db, Seaborgium=Sg, Bohrium=Bh, Hassium=Hs, Meitnerium=Mt, Darmstadtium=Ds, Roentgenium=Rg, Copernicium=Cn, Nihonium=Nh, Flerovium=Fl, Moscovium=Mc, Livermorium=Lv, Cerium=Ce, Praseodymium=Pr, Neodymium=Nd, Samarium=Sm, Europium=Eu, Gadolinium=Gd, Terbium=Tb, Dysprosium=Dy, Holmium=Ho, Erbium=Er, Thulium=Tm, Ytterbium=Yb, Lutetium=Lu
-
-Name a chemical element whose English name does not end in -ium.
-Hydrogen=H, Oxygen=O, Carbon=C, Nitrogen=N | Gold=Au, Silver=Ag, Iron=Fe, Copper=Cu | Neon=Ne, Chlorine=Cl, Lead=Pb, Mercury=Hg, Silicon=Si, Aluminum=Aluminium=Al | Zinc=Zn, Fluorine=F, Boron=B, Sulfur=Sulphur=S, Phosphorus=P, Tin=Sn | Nickel=Ni, Platinum=Pt, Argon=Ar, Iodine=I, Bromine=Br | Krypton=Kr, Xenon=Xe, Radon=Rn, Cobalt=Co, Manganese=Mn, Arsenic=As, Tungsten=W, Antimony=Sb, Bismuth=Bi, Molybdenum=Mo, Tantalum=Ta, Tennessine=Ts, Oganesson=Og, Lanthanum=La
-
-Name a chemical element whose English name contains the letter R.
-Hydrogen=H, Carbon=C, Nitrogen=N, Silver=Ag | Iron=Fe, Copper=Cu, Chlorine=Cl, Mercury=Hg | Uranium=U, Fluorine=F, Boron=B, Sulfur=Sulphur=S, Phosphorus=P, Argon=Ar | Bromine=Br, Krypton=Kr, Radon=Rn, Chromium=Cr, Arsenic=As, Beryllium=Be | Barium=Ba, Radium=Ra, Strontium=Sr, Zirconium=Zr, Germanium=Ge | Rubidium=Rb, Francium=Fr, Yttrium=Y, Rhodium=Rh, Iridium=Ir, Ruthenium=Ru, Rhenium=Re, Tellurium=Te, Promethium=Pm, Thorium=Th, Americium=Am, Curium=Cm, Berkelium=Bk, Californium=Cf, Fermium=Fm, Lawrencium=Lr, Rutherfordium=Rf, Seaborgium=Sg, Bohrium=Bh, Meitnerium=Mt, Darmstadtium=Ds, Roentgenium=Rg, Copernicium=Cn, Flerovium=Fl, Livermorium=Lv, Cerium=Ce, Praseodymium=Pr, Samarium=Sm, Europium=Eu, Terbium=Tb, Dysprosium=Dy, Erbium=Er, Ytterbium=Yb
-
-Name a chemical element whose English name contains the letter O.
-Hydrogen=H, Oxygen=O, Carbon=C, Nitrogen=N | Gold=Au, Iron=Fe, Copper=Cu, Neon=Ne | Sodium=Na, Chlorine=Cl, Silicon=Si, Potassium=K, Fluorine=F, Boron=B | Phosphorus=P, Argon=Ar, Iodine=I, Bromine=Br, Krypton=Kr, Xenon=Xe | Radon=Rn, Cobalt=Co, Chromium=Cr, Plutonium=Pu, Strontium=Sr | Antimony=Sb, Molybdenum=Mo, Zirconium=Zr, Rhodium=Rh, Osmium=Os, Niobium=Nb, Promethium=Pm, Thorium=Th, Californium=Cf, Nobelium=No, Rutherfordium=Rf, Seaborgium=Sg, Bohrium=Bh, Roentgenium=Rg, Copernicium=Cn, Nihonium=Nh, Flerovium=Fl, Moscovium=Mc, Livermorium=Lv, Oganesson=Og, Praseodymium=Pr, Neodymium=Nd, Europium=Eu, Gadolinium=Gd, Dysprosium=Dy, Holmium=Ho
-
-Name a chemical element whose English name has at least eight letters.
-Hydrogen=H, Nitrogen=N, Chlorine=Cl, Aluminum=Aluminium=Al | Potassium=K, Magnesium=Mg, Fluorine=F, Phosphorus=P | Titanium=Ti, Platinum=Pt, Chromium=Cr, Manganese=Mn, Beryllium=Be, Tungsten=W | Plutonium=Pu, Selenium=Se, Strontium=Sr, Antimony=Sb, Vanadium=V, Molybdenum=Mo | Zirconium=Zr, Germanium=Ge, Rubidium=Rb, Francium=Fr, Scandium=Sc | Palladium=Pd, Ruthenium=Ru, Tantalum=Ta, Tellurium=Te, Thallium=Tl, Technetium=Tc, Promethium=Pm, Actinium=Ac, Neptunium=Np, Americium=Am, Berkelium=Bk, Californium=Cf, Einsteinium=Es, Mendelevium=Md, Nobelium=No, Lawrencium=Lr, Rutherfordium=Rf, Seaborgium=Sg, Meitnerium=Mt, Darmstadtium=Ds, Roentgenium=Rg, Copernicium=Cn, Nihonium=Nh, Flerovium=Fl, Moscovium=Mc, Livermorium=Lv, Tennessine=Ts, Oganesson=Og, Lanthanum=La, Praseodymium=Pr, Neodymium=Nd, Samarium=Sm, Europium=Eu, Gadolinium=Gd, Dysprosium=Dy, Ytterbium=Yb, Lutetium=Lu
-
-Name a chemical element whose English name has at most six letters.
-Oxygen=O, Carbon=C, Gold=Au | Silver=Ag, Iron=Fe | Copper=Cu, Helium=He, Neon=Ne, Sodium=Na | Lead=Pb, Zinc=Zn, Boron=B | Sulfur=Sulphur=S, Tin=Sn | Nickel=Ni, Argon=Ar, Iodine=I, Xenon=Xe, Radon=Rn, Cobalt=Co, Barium=Ba, Radium=Ra, Cesium=Caesium=Cs, Osmium=Os, Indium=In, Curium=Cm, Cerium=Ce, Erbium=Er
-
-Name a chemical element whose English name starts with a vowel.
-Oxygen=O, Iron=Fe, Uranium=U | Aluminum=Aluminium=Al, Argon=Ar | Iodine=I, Arsenic=As, Antimony=Sb, Iridium=Ir | Osmium=Os, Indium=In, Actinium=Ac | Americium=Am, Einsteinium=Es | Oganesson=Og, Europium=Eu, Erbium=Er
-
-Name a chemical element with an even atomic number.
-Oxygen=O, Carbon=C, Iron=Fe, Helium=He | Neon=Ne, Calcium=Ca, Lead=Pb, Mercury=Hg | Uranium=U, Silicon=Si, Zinc=Zn, Magnesium=Mg, Sulfur=Sulphur=S, Tin=Sn | Nickel=Ni, Titanium=Ti, Platinum=Pt, Argon=Ar, Krypton=Kr, Xenon=Xe | Radon=Rn, Chromium=Cr, Beryllium=Be, Barium=Ba, Cadmium=Cd | Tungsten=W, Plutonium=Pu, Radium=Ra, Selenium=Se, Strontium=Sr, Molybdenum=Mo, Zirconium=Zr, Germanium=Ge, Hafnium=Hf, Palladium=Pd, Osmium=Os, Ruthenium=Ru, Tellurium=Te, Thorium=Th, Curium=Cm, Californium=Cf, Fermium=Fm, Nobelium=No, Rutherfordium=Rf, Seaborgium=Sg, Hassium=Hs, Darmstadtium=Ds, Copernicium=Cn, Flerovium=Fl, Livermorium=Lv, Oganesson=Og, Cerium=Ce, Neodymium=Nd, Samarium=Sm, Gadolinium=Gd, Dysprosium=Dy, Erbium=Er, Ytterbium=Yb, Polonium=Po
-
-Name a chemical element with an odd atomic number.
-Hydrogen=H, Nitrogen=N, Gold=Au, Silver=Ag | Copper=Cu, Sodium=Na, Chlorine=Cl, Aluminum=Aluminium=Al | Potassium=K, Fluorine=F, Lithium=Li, Boron=B, Phosphorus=P, Iodine=I | Bromine=Br, Cobalt=Co, Manganese=Mn, Arsenic=As, Antimony=Sb, Bismuth=Bi | Vanadium=V, Gallium=Ga, Rubidium=Rb, Cesium=Caesium=Cs, Francium=Fr | Scandium=Sc, Yttrium=Y, Rhodium=Rh, Iridium=Ir, Niobium=Nb, Tantalum=Ta, Rhenium=Re, Thallium=Tl, Indium=In, Technetium=Tc, Promethium=Pm, Actinium=Ac, Neptunium=Np, Americium=Am, Berkelium=Bk, Einsteinium=Es, Mendelevium=Md, Lawrencium=Lr, Dubnium=Db, Bohrium=Bh, Meitnerium=Mt, Roentgenium=Rg, Nihonium=Nh, Moscovium=Mc, Tennessine=Ts, Lanthanum=La, Praseodymium=Pr, Europium=Eu, Terbium=Tb, Holmium=Ho, Thulium=Tm, Lutetium=Lu, Astatine=At, Protactinium=Pa
-
-
-[Space]
-Name a named comet.
-Halley's Comet=1P/Halley, Hale–Bopp, Shoemaker–Levy 9 | Comet Hyakutake, Comet NEOWISE=C/2020 F3 | Comet ISON, Comet Encke, Comet 67P=Churyumov–Gerasimenko, Comet Tempel 1 | Comet Wild 2, Comet Borrelly, Comet Hartley 2 | Comet Biela, Comet Swift–Tuttle, Comet West | Comet Lexell, Comet Machholz 1, Comet 13P/Olbers
-
-
-[Sports]
-Name a named opening or defense in chess.
-Sicilian Defense, French Defense, Queen's Gambit | Ruy Lopez, Italian Game | Caro–Kann Defense, King's Indian Defense, English Opening, Scandinavian Defense | Pirc Defense, Alekhine Defense, Nimzo-Indian Defense | Grünfeld Defense, Benko Gambit, Bird's Opening | Latvian Gambit, Orangutan Opening=Sokolsky Opening, Elephant Gambit
-
-Name a sporting event contested on a bicycle.
-Road race, Time trial, BMX racing | Mountain bike cross-country, Downhill mountain biking | Cyclocross, Track sprint, Team pursuit, Keirin | Madison, Omnium, Points race | Elimination race, Scratch race, Kilometer time trial | Derny race, Individual pursuit, Cycle speedway
-
-
-[Everyday life]
-Name a tool used to drive, remove, or turn a screw or bolt.
-Flathead screwdriver, Phillips screwdriver, Allen key=Hex key | Socket wrench, Adjustable wrench | Torx driver, Nut driver, Impact driver, Ratcheting screwdriver | Robertson screwdriver, Pozidriv screwdriver, Spanner bit | Clutch-head driver, Bristol spline driver, Tri-wing driver | Pentalobe driver, Frearson screwdriver, Torq-set driver
-
-Name a material commonly used for a tabletop or countertop.
-Wood, Marble, Granite | Laminate, Stainless steel | Glass, Concrete, Quartz composite, Ceramic tile | Soapstone, Terrazzo, Bamboo | Paper composite, Recycled glass composite, Porcelain slab | Copper sheet, Zinc sheet, Lava stone
-
-Name a hand tool used to measure or mark a distance or angle.
-Ruler, Tape measure, Protractor | Carpenter's square, Calipers | Folding rule, Combination square, Marking gauge, Chalk line | Bevel gauge, Divider, Speed square | Vernier height gauge, Trammel points, Circumference tape | Sine bar, Stair gauge, Clinometer
-
-Name a type of paint, ink, or artist's colouring medium.
-Watercolour=Watercolor, Oil paint, Acrylic paint | Gouache, Pastel | Tempera, India ink, Coloured pencil, Charcoal | Casein paint, Encaustic, Alcohol ink | Silverpoint, Conté crayon, Shellac ink | Bistre, Iron gall ink, Verdigris glaze
-
-Name a hand tool used for gripping or holding a workpiece.
-Pliers, Vise=Vice, Clamp | Locking pliers, Needle-nose pliers | Slip-joint pliers, C-clamp, Bar clamp, Spring clamp | Toggle clamp, Parallel-jaw pliers, Pin vise | F-clamp, Bench dogs, Holdfast | Knipex pliers wrench, Hand screw clamp, Kant-Twist clamp
-
-Name a manually played tabletop game or a family of tabletop games.
-Chess, Monopoly, Scrabble | Checkers, Backgammon | Go, Clue=Cluedo, Risk, Battleship | Mancala, Catan, Carcassonne | Hive, Azul, Tak | Tablut, Yoté, Bagh-Chal
-
-Name a type of traditional or modern footwear.
-Sneaker, Sandal, Boot | Clog, Loafer | Moccasin, Slipper, Oxford shoe, Flip-flop | Brogue, Espadrille, Wedge | Geta, Khussa, Winklepicker | Jutti, Opanka, Poulaine
-
-
-[Geography]
-Name an island in the Mediterranean Sea.
-Sicily, Sardinia, Cyprus | Crete, Corsica | Malta, Mallorca, Rhodes, Ibiza | Elba, Lesbos, Menorca | Chios, Djerba, Pantelleria | Kastellorizo, Vis, Ustica
-
-Name an island in the Caribbean Sea or adjacent Atlantic island groups.
-Cuba, Jamaica, Puerto Rico | Hispaniola, Barbados | Trinidad, Tobago, Aruba, Curaçao | Martinique, Grenada, Saint Lucia | Montserrat, Dominica, Saba | Redonda, Navassa, Great Inagua
-
-Name a desert or named desert region on Earth.
-Sahara, Gobi, Kalahari | Atacama, Mojave | Namib, Sonoran Desert, Arabian Desert, Thar Desert | Chihuahuan Desert, Taklamakan, Great Victoria Desert | Karakum, Kyzylkum, Sechura Desert | Dasht-e Lut, Ustyurt Plateau Desert, Little Sandy Desert
-
-Name a country whose listed English name contains the letters AN together.
-France, Germany, Japan, Canada | Ireland, New Zealand, Finland, Iceland | Poland, Switzerland, Netherlands, Iran, Pakistan, Thailand | Romania, Afghanistan, Sudan, Bangladesh, Sri Lanka, Kazakhstan | Myanmar, Azerbaijan, Uzbekistan, Lithuania, Dominican Republic | Panama, Guyana, Trinidad and Tobago, Saint Kitts and Nevis, Saint Vincent and the Grenadines, Antigua and Barbuda, Vanuatu, Solomon Islands, Marshall Islands, Bhutan, Oman, Jordan, Lebanon, Tajikistan, Kyrgyzstan, Turkmenistan, Bosnia and Herzegovina, Albania, Andorra, San Marino, Angola, Botswana, Tanzania, Uganda, Ghana, South Sudan, Rwanda, Mauritania, Central African Republic, São Tomé and Príncipe
-
-Name a country whose listed English name contains the letters IA together.
-India, Australia, Russia, Austria | Saudi Arabia, Indonesia, Colombia, Malaysia | Romania, Czechia, Croatia, Serbia, Nigeria, Ethiopia | Tunisia, Algeria, Mongolia, Cambodia, Bulgaria, Georgia | Armenia, Slovakia, Slovenia, Lithuania, Latvia | Estonia, Bolivia, Saint Lucia, Federated States of Micronesia, Syria, Bosnia and Herzegovina, North Macedonia, Albania, Namibia, Zambia, Tanzania, Somalia, Liberia, Equatorial Guinea, Mauritania, Gambia
-
-Name a country whose listed English name contains the letters IN together.
-United Kingdom, China, India | Spain, Argentina | Finland, Indonesia, Philippines, Ukraine | Singapore, Dominican Republic, Suriname | Trinidad and Tobago, Saint Lucia | Saint Kitts and Nevis, Saint Vincent and the Grenadines, Dominica, Papua New Guinea, Bahrain, Bosnia and Herzegovina, Liechtenstein, San Marino, Eswatini, Guinea, Guinea-Bissau, Equatorial Guinea, Burkina Faso, Benin
-
-Name a country whose listed English name contains the letters NI together.
-United States, United Kingdom, Romania | United Arab Emirates, Afghanistan | Nigeria, Tunisia, Armenia, Slovenia | Lithuania, Estonia, Dominican Republic | Nicaragua, Trinidad and Tobago | Dominica, Turkmenistan, Bosnia and Herzegovina, North Macedonia, Albania, Tanzania, Eswatini, Mauritania, Niger, Benin
-
-Name a country whose listed English name contains two or more occurrences of the letter A.
-Japan, Canada, Australia, South Africa | Argentina, New Zealand, Austria, Saudi Arabia | Pakistan, Thailand, Jamaica, Malaysia, Romania, Croatia | Qatar, United Arab Emirates, Afghanistan, Algeria, Bangladesh, Sri Lanka | Kazakhstan, Myanmar, Cambodia, Bulgaria, Armenia | Azerbaijan, Slovakia, Lithuania, Latvia, Malta, Bahamas, Costa Rica, Panama, Guatemala, El Salvador, Nicaragua, Paraguay, Guyana, Trinidad and Tobago, Barbados, Grenada, Saint Lucia, Saint Kitts and Nevis, Saint Vincent and the Grenadines, Antigua and Barbuda, Papua New Guinea, Samoa, Vanuatu, Marshall Islands, Palau, Federated States of Micronesia, Bahrain, Tajikistan, Bosnia and Herzegovina, North Macedonia, Albania, Andorra, San Marino, Angola, Namibia, Botswana, Zambia, Madagascar, Tanzania, Uganda, Ghana, Somalia, Rwanda, Malawi, Guinea-Bissau, Equatorial Guinea, Mauritania, Burkina Faso, Central African Republic, Gambia
-
-Name a country whose listed English name contains two or more occurrences of the letter E.
-United States, Greece, New Zealand | Sweden, Netherlands | Venezuela, United Arab Emirates, Belize, Saint Vincent and the Grenadines | Papua New Guinea, Federated States of Micronesia, Timor-Leste | Yemen, Bosnia and Herzegovina | Montenegro, Liechtenstein, Holy See, Democratic Republic of the Congo, Republic of the Congo, Senegal, Eritrea, Sierra Leone, Equatorial Guinea, Central African Republic, Côte d’Ivoire, Cabo Verde, Seychelles
-
-Name a country whose listed English name contains two or more occurrences of the letter N.
-United Kingdom, Argentina, New Zealand | Finland, Netherlands | Indonesia, Afghanistan, Dominican Republic, Trinidad and Tobago | Saint Kitts and Nevis, Saint Vincent and the Grenadines, Antigua and Barbuda | Papua New Guinea, Solomon Islands | Lebanon, Turkmenistan, Bosnia and Herzegovina, Montenegro, North Macedonia, Liechtenstein, San Marino, Tanzania, Benin, Central African Republic, São Tomé and Príncipe
-
-Name a country whose listed English name has exactly 5 letters.
-China, Japan, India | Italy, Spain | Egypt, Chile, Qatar, Kenya | Libya, Sudan, Nepal | Malta, Haiti | Samoa, Tonga, Palau, Nauru, Yemen, Syria, Ghana, Niger, Benin, Gabon
-
-Name a country whose listed English name has exactly 6 letters.
-France, Brazil, Canada, Mexico | Russia, Greece, Norway, Sweden | Poland, Turkey, Israel, Serbia, Latvia, Cyprus | Belize, Panama, Guyana, Tuvalu, Brunei, Bhutan | Kuwait, Jordan, Monaco, Angola, Zambia | Uganda, Rwanda, Malawi, Guinea, Gambia
-
-Name a country whose listed English name has exactly 7 letters.
-Germany, Ireland, Denmark, Finland | Iceland, Austria, Belgium, Vietnam | Ukraine, Jamaica, Romania, Czechia, Hungary, Croatia | Nigeria, Morocco, Tunisia, Algeria, Myanmar, Belarus | Georgia, Armenia, Estonia, Bahamas, Ecuador | Bolivia, Uruguay, Grenada, Vanuatu, Bahrain, Lebanon, Albania, Moldova, Andorra, Holy See, Namibia, Senegal, Somalia, Eritrea, Burundi, Lesotho, Liberia, Comoros
-
-Name a country whose listed English name ends in A.
-China, India, Canada, Australia | Russia, South Africa, Argentina, South Korea | North Korea, Austria, Saudi Arabia, Indonesia, Cuba, Jamaica | Colombia, Venezuela, Malaysia, Romania, Czechia, Croatia | Serbia, Nigeria, Kenya, Ethiopia, Tunisia | Algeria, Libya, Sri Lanka, Mongolia, Cambodia, Bulgaria, Georgia, Armenia, Slovakia, Slovenia, Lithuania, Latvia, Estonia, Malta, Costa Rica, Panama, Guatemala, Nicaragua, Bolivia, Guyana, Grenada, Saint Lucia, Antigua and Barbuda, Dominica, Papua New Guinea, Samoa, Tonga, Federated States of Micronesia, Syria, Bosnia and Herzegovina, North Macedonia, Albania, Moldova, Andorra, Angola, Namibia, Botswana, Zambia, Tanzania, Uganda, Ghana, Somalia, Eritrea, Rwanda, Liberia, Guinea, Equatorial Guinea, Mauritania, Gambia
-
-Name a country whose listed English name ends in S.
-United States, Netherlands, Philippines | United Arab Emirates, Laos | Belarus, Cyprus, Bahamas, Honduras | Barbados, Saint Kitts and Nevis, Saint Vincent and the Grenadines | Solomon Islands, Marshall Islands | Maldives, Comoros, Mauritius, Seychelles
-
-Name a country whose listed English name contains more than one word.
-United States, United Kingdom, South Africa, South Korea | North Korea, New Zealand, Saudi Arabia, United Arab Emirates | Sri Lanka, Dominican Republic, Costa Rica, El Salvador, Trinidad and Tobago, Saint Lucia | Saint Kitts and Nevis, Saint Vincent and the Grenadines, Antigua and Barbuda, Papua New Guinea, Solomon Islands, Marshall Islands | Federated States of Micronesia, Bosnia and Herzegovina, North Macedonia, San Marino, Holy See | Democratic Republic of the Congo, Republic of the Congo, South Sudan, Sierra Leone, Equatorial Guinea, Burkina Faso, Central African Republic, Côte d’Ivoire, Cabo Verde, São Tomé and Príncipe
-
-Name a US state whose listed English name has eight or more letters.
-California, Washington, Colorado, Illinois | Massachusetts, Pennsylvania, Michigan, New Jersey | Virginia, North Carolina, South Carolina, Tennessee, Kentucky, Louisiana | New Mexico, Oklahoma, Mississippi, Wisconsin, Minnesota, Maryland | Missouri, Connecticut, South Dakota, North Dakota, Nebraska | Arkansas, West Virginia, New Hampshire, Delaware, Rhode Island
-
-Name a US state whose listed English name does not contain the letter E.
-California, Florida, Hawaii, Alaska | Washington, Arizona, Colorado, Illinois | Ohio, Michigan, Virginia, North Carolina, South Carolina, Louisiana | Oklahoma, Alabama, Mississippi, Wisconsin, Indiana, Maryland | Missouri, Iowa, Kansas, Utah, South Dakota | North Dakota, Arkansas, Idaho, Montana, Wyoming
-
-[Pop Culture & Entertainment]
-Name a movie where the main character is an animal that can talk.
-The Lion King, Toy Story, Shrek | Finding Nemo, Zootopia | Ratatouille, Kung Fu Panda, Babe, Stuart Little | Paddington, Fantastic Mr. Fox, Charlotte's Web | Who Framed Roger Rabbit, Rango, The Secret of NIMH | Watership Down, All Dogs Go to Heaven, Fritz the Cat
-
-Name a famous video game villain.
-Bowser, Ganondorf, Dr. Eggman=Dr. Robotnik | Sephiroth, GLaDOS | Joker, M. Bison, Shao Kahn, Ridley | Albert Wesker, Handsome Jack, Vaas Montenegro | Kefka Palazzo, Liquid Snake, Arthas Menethil | SHODAN, Luca Blight, Lavos
-
-Name a TV show with a one-word title that aired for at least five seasons.
-Friends, Seinfeld, Lost | Supernatural, Dexter | Cheers, Frasier, Arrow, House | Shameless, Vikings, Fargo | Smallville, Psych, Monk | Farscape, Babylon 5, Columbo
-
-
-[Geography & Landmarks]
-Name an island nation.
-Japan, United Kingdom, Australia | Iceland, Cuba | Madagascar, New Zealand, Ireland, Jamaica | Sri Lanka, Singapore, Fiji | Malta, Bahrain, Seychelles | Tuvalu, Nauru, Palau
-
-Name a mountain range outside of North America and Asia.
-Andes, Alps, Ural Mountains | Atlas Mountains, Pyrenees | Dolomites, Carpathian Mountains, Scottish Highlands, Southern Alps | Pennines, Drakensberg, Apennines | Caucasus Mountains, Scandinavian Mountains, Grampians | Rwenzori Mountains, Simien Mountains, Transantarctic Mountains
-
-[Science & Human Body]
-Name a bone in the human body.
-Skull, Femur, Rib | Spine, Clavicle=Collarbone | Patella=Kneecap, Sternum, Tibia, Fibula | Humerus, Radius, Ulna, Pelvis | Scapula, Mandible, Coccyx | Stapes, Hyoid, Scaphoid
-
-Name a type of cloud.
-Cumulus, Cirrus, Stratus | Cumulonimbus, Nimbus | Nimbostratus, Altocumulus, Altostratus, Stratocumulus | Cirrocumulus, Cirrostratus, Mammatus | Lenticular, Noctilucent, Pileus | Kelvin-Helmholtz, Asperitas, Pyrocumulus
-
-Name a constellation visible in the night sky.
-Orion, Ursa Major=Big Dipper, Cassiopeia | Scorpius, Leo | Taurus, Gemini, Andromeda, Pegasus | Cygnus, Lyra, Draco, Centaurus | Perseus, Aquila, Canis Major | Bootes, Ophiuchus, Vela
-
-Name a noble gas or other gas that makes up Earth's atmosphere.
-Oxygen, Nitrogen, Carbon dioxide | Helium, Argon | Neon, Krypton, Xenon, Methane | Ozone, Water vapor, Hydrogen | Radon, Nitrous oxide, Sulfur hexafluoride | Oganesson, Carbon monoxide, Ammonia
-
-Name a venomous snake.
-King cobra, Rattlesnake, Black mamba | Copperhead, Cottonmouth=Water moccasin | Puff adder, Coral snake, Viper, Bushmaster | Taipan, Fer-de-lance, Boomslang | Gaboon viper, Saw-scaled viper, Sea snake | Inland taipan, Russell's viper, Tiger snake
-
-[History & Mythology]
-Name a Greek god or goddess from the Twelve Olympians.
-Zeus, Poseidon, Athena | Apollo, Hades | Hera, Ares, Aphrodite, Hermes | Artemis, Hephaestus, Demeter | Dionysus, Hestia, Persephone | Hebe, Iris, Nike
 
 Name an ancient civilization.
 Ancient Egypt, Roman Empire, Ancient Greece | Maya, Inca | Aztec, Mesopotamia, Babylon, Sumer | Indus Valley Civilization, Persia, Phoenicia | Hittites, Minoans, Mycenaeans | Olmec, Aksum, Nabataeans
@@ -270,19 +134,25 @@ Titanic, Mayflower, Noah's Ark | Santa Maria, USS Constitution | HMS Victory, Lu
 Name a medieval weapon or piece of armor.
 Sword, Bow and arrow, Shield | Crossbow, Spear | Mace, Halberd, Trebuchet, Catapult | Lance, Morning star, Flail, Dagger | Warhammer, Pike, Longbow | Bardiche, Glaive, Misericorde
 
-Name a currency currently in use around the world.
-United States dollar, Euro, Japanese yen | British pound, Canadian dollar | Swiss franc, Indian rupee, Australian dollar, Mexican peso | South Korean won, Brazilian real, Swedish krona | Thai baht, Polish zloty, Israeli shekel | Hungarian forint, Bangladeshi taka, Botswanan pula
+[Science & Math]
+Name a type of rock.
+Granite, Basalt, Limestone | Marble, Sandstone | Slate, Obsidian, Pumice, Shale | Gabbro, Rhyolite, Breccia | Anorthosite, Eclogite, Phyllite | Larvikite, Unakite, Shonkinite
 
-[Everyday Things & Wordplay]
+Name a muscle in the human body.
+Biceps brachii=Biceps, Triceps brachii=Triceps, Deltoid | Pectoralis major, Gluteus maximus | Rectus abdominis, Trapezius, Latissimus dorsi, Gastrocnemius | Soleus, Sartorius, Masseter | Piriformis, Coracobrachialis, Subscapularis | Stapedius, Tensor tympani, Opponens digiti minimi
+
+Name a bone in the human body.
+Skull, Femur, Rib | Spine, Clavicle=Collarbone | Patella=Kneecap, Sternum, Tibia, Fibula | Humerus, Radius, Ulna, Pelvis | Scapula, Mandible, Coccyx | Stapes, Hyoid, Scaphoid
+
+[Sports & Games]
+Name a chess term.
+Checkmate, Check | Board | Castling, Stalemate, Gambit | En passant, Fork, Pin, Promotion, Opening | Skewer, Zugzwang, Fianchetto, Blunder | Zwischenzug, Desperado, Windmill, Luft
+
+Name a board game.
+Chess, Monopoly, Scrabble | Checkers, Backgammon | Go, Clue=Cluedo, Risk, Battleship | Mancala, Catan, Carcassonne | Hive, Azul, Tak | Tablut, Yoté, Bagh-Chal
+
+Name a famous video game villain.
+Bowser, Ganondorf, Dr. Eggman=Dr. Robotnik | Sephiroth, GLaDOS | Joker, M. Bison, Shao Kahn, Ridley | Albert Wesker, Handsome Jack, Vaas Montenegro | Kefka Palazzo, Liquid Snake, Arthas Menethil | SHODAN, Luca Blight, Lavos
+
 Name a card game played with a standard 52-card deck.
 Poker, Blackjack, Go Fish | Solitaire, Uno | War, Crazy Eights, Hearts, Spades | Rummy, Bridge, Gin Rummy | Euchre, Cribbage, Old Maid | Canasta, Pinochle, Baccarat
-
-Name a piece of clothing worn on the head or neck.
-Hat, Scarf, Tie | Beanie, Baseball cap | Fedora, Turban, Bandana, Beret | Bow tie, Balaclava, Sombrero | Ascot, Ushanka, Fez | Kufiya, Cravat, Fascinator
-
-Name a natural disaster or severe weather event.
-Earthquake, Hurricane, Tornado | Tsunami, Flood | Wildfire, Blizzard, Volcanic eruption, Drought | Avalanche, Landslide, Hailstorm | Heatwave, Cyclone, Typhoon | Derecho, Lahar, Seiche
-
-Name a compound word that starts with the word "sun" or "moon".
-Sunflower, Sunshine, Moonlight | Sunglasses, Sunscreen | Sunburn, Sunset, Sunrise, Moonwalk | Sunbeam, Moonbeam, Sunroof | Sundial, Moonstone, Sunfish | Sunspot, Moonshine, Moonscape
-
