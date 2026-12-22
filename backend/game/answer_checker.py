@@ -1,4 +1,4 @@
-"""Check an unrecognized game answer using Google Gemini 4 Hydrogen."""
+"""Check an unrecognized game answer using Google Gemini 3.5 Flash-Lite."""
 
 from __future__ import annotations
 
@@ -8,7 +8,7 @@ from typing import Any
 from aiohttp import ClientError, ClientSession, ClientTimeout
 
 GEMINI_API_URL = "https://generativelanguage.googleapis.com/v1beta/models/"
-GEMINI_MODEL = "gemini-4-hydrogen"
+GEMINI_MODEL = "gemini-3.5-flash-lite"
 
 ANSWER_TIERS = {
     "plankton",
