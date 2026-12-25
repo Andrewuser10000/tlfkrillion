@@ -169,3 +169,304 @@ Chicago Bulls, Detroit Lions, Miami Dolphins | Chicago Cubs | Philadelphia Eagle
 > Name an official Olympic alpine skiing event or discipline.
 Name an Olympic sport (Summer or Winter).
 Swimming, Gymnastics, Skiing, Figure skating | Tug of war | Athletics, Ice hockey, Basketball, Curling, Diving | Fencing, Archery, Bobsled, Judo, Snowboarding | Modern pentathlon, Skeleton, Luge, Trampoline, Biathlon | Ski mountaineering, Jeu de paume, Roque
+
+[Minecraft]
+Name a hostile mob in Minecraft.
+Zombie, Creeper, Skeleton | Iron Golem | Spider, Enderman, Witch, Blaze, Ghast | Drowned, Husk, Phantom, Pillager, Warden | Breeze, Bogged, Stray, Ravager, Vex | Endermite, Zoglin, Creaking
+
+Name a passive mob in Minecraft.
+Cow, Pig, Sheep, Chicken | Snow Golem | Horse, Villager, Rabbit, Squid | Cod, Parrot, Turtle, Frog, Axolotl | Mooshroom, Strider, Allay, Camel, Sniffer | Tadpole, Wandering Trader, Armadillo
+
+Name a neutral mob in Minecraft.
+Wolf, Enderman, Bee | Charged Creeper | Iron Golem, Zombified Piglin, Spider | Polar Bear, Panda, Llama, Dolphin | Goat, Pufferfish, Cave Spider | Trader Llama
+
+Name a mob found in the Nether in Minecraft.
+Ghast, Blaze, Piglin | Chicken | Magma Cube, Zombified Piglin, Wither Skeleton, Strider | Hoglin, Enderman, Skeleton | Piglin Brute | Zoglin
+
+Name a mob you can tame in Minecraft.
+Wolf, Cat, Horse | Fox | Parrot, Donkey, Mule | Llama, Camel, Nautilus | Skeleton Horse, Trader Llama | Zombie Horse, Zombie Nautilus
+
+Name a mob you can ride in Minecraft.
+Horse, Pig, Strider | Trader Llama | Donkey, Camel, Mule | Happy Ghast, Skeleton Horse, Llama | Nautilus, Zombie Horse | Camel Husk
+
+Name a mob that lives in water in Minecraft.
+Squid, Cod, Salmon | Frog | Dolphin, Drowned, Guardian, Turtle, Axolotl | Pufferfish, Tropical Fish, Glow Squid | Elder Guardian, Tadpole, Nautilus | Zombie Nautilus
+
+Name a mob that can fly in Minecraft.
+Ghast, Phantom, Bat, Bee | Chicken | Ender Dragon, Parrot, Blaze, Wither | Allay, Vex | Happy Ghast, Breeze | Ghastling
+
+Name a boss or mini-boss in Minecraft.
+Ender Dragon, Wither | Iron Golem | Warden, Elder Guardian | Ravager, Evoker | Piglin Brute | Creaking
+
+Name an undead mob in Minecraft.
+Zombie, Skeleton | Creaking | Drowned, Husk, Phantom, Wither | Stray, Wither Skeleton, Zombie Villager | Zoglin, Zombified Piglin, Bogged | Skeleton Horse, Zombie Horse, Parched
+
+Name a mob that drops something useful when killed in Minecraft.
+Cow, Chicken, Pig, Creeper | Player | Skeleton, Spider, Sheep, Enderman | Blaze, Slime, Squid, Ghast | Shulker, Breeze, Guardian | Wither Skeleton, Armadillo, Glow Squid
+
+Name a way to take damage in Minecraft.
+Fall, Lava, Fire, Mobs | Bed in the Nether=Bed | Drowning, Cactus, Explosion, Starvation | Suffocation, Lightning, Void, Magma Block | Sweet berry bush, Freezing, Anvil, Stalagmite | Cramming, Flying into a wall
+
+Name something that stops fall damage in Minecraft.
+Water, Elytra, Hay Bale | Creative mode | Slime Block, Feather Falling, Boat | Ladder, Vines, Cobweb, Slow Falling | Scaffolding, Powder Snow | Twisting vines, Wind Charge, Honey Block
+
+Name a crop you can farm in Minecraft.
+Wheat, Carrot, Potato | Grass | Sugar Cane, Melon, Pumpkin, Beetroot | Nether Wart, Cocoa Beans, Bamboo | Sweet Berries, Kelp, Glow Berries | Torchflower, Pitcher Plant
+
+Name a food you can eat in Minecraft.
+Bread, Steak, Apple, Porkchop | Cake | Golden Apple, Carrot, Cooked Chicken, Melon Slice | Cookie, Pumpkin Pie, Baked Potato | Rabbit Stew, Suspicious Stew, Dried Kelp | Chorus Fruit, Poisonous Potato, Pufferfish
+
+Name something you can cook in a furnace to eat in Minecraft.
+Beef, Porkchop, Chicken | Iron Ore | Potato, Cod, Salmon | Rabbit | Kelp | Mutton
+
+Name something that can be used as furnace fuel in Minecraft.
+Coal, Charcoal, Wood | Boat | Lava Bucket, Planks, Stick | Blaze Rod, Block of Coal, Sapling | Bamboo, Dried Kelp Block, Scaffolding | Wool, Bowl, Carpet
+
+Name something you can smelt (not food) in Minecraft.
+Iron, Gold, Sand | Sponge=Wet Sponge | Copper, Cobblestone, Clay, Logs | Netherrack, Ancient Debris, Cactus | Stone, Quartz Block, Sea Pickle | Chorus Fruit, Resin Clump
+
+Name an ore in Minecraft.
+Diamond, Iron, Coal, Gold | Ancient Debris | Emerald, Redstone, Lapis Lazuli, Copper | Nether Quartz, Nether Gold | Deepslate Emerald | Gilded Blackstone
+
+Name a type of wood in Minecraft.
+Oak, Birch, Spruce | Bamboo | Jungle, Acacia, Dark Oak | Cherry, Mangrove, Crimson | Warped, Pale Oak | Azalea
+
+Name a type of stone block in Minecraft.
+Stone, Cobblestone, Deepslate | Smooth Stone | Granite, Diorite, Andesite, Blackstone | Sandstone, Tuff, Calcite | Basalt, Dripstone, End Stone | Cinnabar, Sulfur
+
+Name a block that emits light in Minecraft.
+Torch, Glowstone, Lava | Redstone Torch | Lantern, Sea Lantern, Jack o'Lantern, Campfire | Shroomlight, Redstone Lamp, Beacon | End Rod, Froglight, Candle | Glow Lichen, Sculk Catalyst, Respawn Anchor
+
+Name a block affected by gravity in Minecraft.
+Sand, Gravel | Dragon Egg | Anvil, Concrete Powder, Red Sand | Scaffolding | Pointed Dripstone, Suspicious Sand | Suspicious Gravel, Snow
+
+Name a transparent block in Minecraft.
+Glass, Ice | Air | Glass Pane, Leaves, Stained Glass | Slime Block, Honey Block, Tinted Glass | Iron Bars, Barrier | Copper Grate, Spawner
+
+Name a block that can catch fire in Minecraft.
+Wood Planks, Logs, Leaves, Wool | Netherrack | TNT, Bookshelf, Carpet, Hay Bale | Vines, Tall Grass, Bamboo, Scaffolding | Lectern, Composter, Beehive, Target | Block of Coal, Dried Kelp Block, Azalea
+
+Name a block you can sit inside or walk through in Minecraft.
+Water, Cobweb, Tall Grass | Nether Portal | Ladder, Vines, Torch, Sign | Powder Snow, Sugar Cane, Banner | Structure Void, Light Block | Frogspawn
+
+Name a block with a screen or menu when you click it in Minecraft.
+Crafting Table, Furnace, Chest | Command Block | Anvil, Enchanting Table, Barrel, Brewing Stand | Smithing Table, Loom, Stonecutter, Hopper | Grindstone, Cartography Table, Crafter | Beacon, Lectern, Dispenser
+
+Name a villager job block in Minecraft.
+Lectern, Composter, Smithing Table | Crafting Table | Blast Furnace, Brewing Stand, Smoker, Loom | Cartography Table, Fletching Table, Grindstone | Barrel, Stonecutter | Cauldron
+
+Name a villager profession in Minecraft.
+Librarian, Farmer, Blacksmith=Toolsmith | Nitwit | Cleric, Armorer, Fisherman, Butcher | Fletcher, Cartographer, Shepherd | Weaponsmith, Mason, Leatherworker | Unemployed
+
+Name something you can trade with a villager for in Minecraft.
+Emerald, Enchanted Book, Bread | Nothing | Ender Pearl, Diamond Sword, Glass, Arrow | Bell, Map, Saddle, Name Tag | Glowstone, Painting, Lantern | Bottle o' Enchanting, Suspicious Stew, Banner Pattern
+
+Name a material you can make tools from in Minecraft.
+Wood, Stone, Iron, Diamond | Flint and Steel | Gold, Netherite | Copper | Blackstone, Cobbled Deepslate | Bamboo
+
+Name a tool in Minecraft.
+Pickaxe, Axe, Shovel | Sword | Hoe, Shears, Fishing Rod, Flint and Steel | Brush, Spyglass, Compass | Carrot on a Stick, Lead, Clock | Warped Fungus on a Stick, Recovery Compass
+
+Name a weapon in Minecraft.
+Sword, Bow, Axe | TNT | Crossbow, Trident, Mace | Spear, Snowball | Splash Potion of Harming, End Crystal | Egg, Wind Charge
+
+Name a piece of armour or wearable item in Minecraft.
+Helmet, Chestplate, Leggings, Boots | Horse Armour | Elytra, Turtle Shell | Carved Pumpkin | Wolf Armour, Mob Head | Player Head, Nautilus Armour
+
+Name a sword enchantment in Minecraft.
+Sharpness, Fire Aspect, Looting | Mending | Knockback, Unbreaking, Smite | Sweeping Edge | Curse of Vanishing | Bane of Arthropods
+
+Name an armour enchantment in Minecraft.
+Protection, Feather Falling, Thorns | Unbreaking | Respiration, Aqua Affinity, Depth Strider, Mending | Frost Walker, Soul Speed, Swift Sneak | Fire Protection, Blast Protection, Projectile Protection | Curse of Binding
+
+Name an enchantment for bows, crossbows or tridents in Minecraft.
+Infinity, Power, Flame | Unbreaking | Loyalty, Riptide, Punch, Channeling | Multishot, Piercing, Quick Charge | Impaling | Curse of Vanishing
+
+Name a potion effect in Minecraft.
+Strength, Speed, Healing, Invisibility | Glowing | Night Vision, Fire Resistance, Poison, Leaping | Water Breathing, Slow Falling, Weakness | Turtle Master, Wind Charged, Weaving | Oozing, Infested
+
+Name a brewing ingredient in Minecraft.
+Nether Wart, Blaze Powder, Gunpowder | Water Bottle | Sugar, Glowstone Dust, Redstone, Ghast Tear | Golden Carrot, Magma Cream, Dragon's Breath, Spider Eye | Rabbit's Foot, Phantom Membrane, Pufferfish, Turtle Shell | Breeze Rod, Cobweb, Stone
+
+Name a status effect you don't want in Minecraft.
+Poison, Hunger, Slowness | Bad Omen | Wither, Blindness, Nausea, Weakness | Mining Fatigue, Darkness, Levitation | Infested, Oozing, Weaving | Unluck, Instant Damage
+
+Name an overworld biome in Minecraft.
+Plains, Desert, Forest, Jungle | Nether Wastes | Taiga, Swamp, Savanna, Badlands, Ocean | Mushroom Fields, Cherry Grove, Deep Dark | Lush Caves, Ice Spikes, Pale Garden | Windswept Gravelly Hills, Stony Shore
+
+Name a Nether or End biome in Minecraft.
+Nether Wastes, The End | Plains | Crimson Forest, Warped Forest, Soul Sand Valley | Basalt Deltas, End Highlands | End Midlands, Small End Islands | End Barrens
+
+Name a generated structure in Minecraft.
+Village, Stronghold, Mineshaft | Tree | Desert Pyramid, Nether Fortress, Ocean Monument, End City | Bastion Remnant, Ancient City, Woodland Mansion, Shipwreck | Igloo, Swamp Hut, Trial Chambers, Ruined Portal | Trail Ruins, Nether Fossil, Desert Well
+
+Name somewhere you can find loot chests in Minecraft.
+Village, Dungeon, Shipwreck | Your own base | Stronghold, Mineshaft, Desert Pyramid, End City | Bastion, Ancient City, Buried Treasure, Jungle Temple | Igloo, Ocean Ruins, Ruined Portal, Pillager Outpost | Trail Ruins
+
+Name something you find in a village in Minecraft.
+Villager, Bed, Farm | Zombie | Bell, Iron Golem, Cat, Hay Bale | Well, Church, Blacksmith chest, Lamp post | Composter, Meeting point, Animal pens | Zombie Villager
+
+Name something you find in the End in Minecraft.
+Ender Dragon, Enderman, End Stone | Ender Chest | End City, Shulker, Elytra, Chorus Plant | Obsidian Pillar, End Crystal, End Ship | Purpur Block, End Gateway, Dragon Head | Endermite
+
+Name something found deep underground in Minecraft.
+Diamond, Lava, Bedrock | Minecart | Deepslate, Redstone, Warden, Ancient City | Amethyst Geode, Lush Caves, Sculk | Tuff, Dripstone, Monster Room | Trial Chambers
+
+Name a redstone component in Minecraft.
+Redstone Dust, Lever, Button | Slime Block | Repeater, Piston, Redstone Torch, Comparator | Observer, Dispenser, Dropper, Hopper | Target, Daylight Detector, Tripwire Hook | Sculk Sensor, Copper Bulb, Lightning Rod
+
+Name a way to power redstone in Minecraft.
+Lever, Button, Pressure Plate | Redstone Ore | Redstone Block, Redstone Torch, Daylight Detector | Observer, Tripwire Hook, Target | Trapped Chest, Lectern, Detector Rail | Sculk Sensor, Jukebox
+
+Name a type of rail or minecart in Minecraft.
+Rail, Minecart, Powered Rail | Boat | Detector Rail, Activator Rail | Chest Minecart, TNT Minecart, Hopper Minecart | Furnace Minecart | Spawner Minecart, Command Block Minecart
+
+Name a way to travel in Minecraft.
+Walking, Boat, Horse | Dying | Elytra, Minecart, Nether Portal, Pig | Ender Pearl, Strider, Camel, Swimming | Happy Ghast, Nautilus, Bubble Column | Riptide Trident, Chorus Fruit
+
+Name a way to store items in Minecraft.
+Chest, Barrel, Inventory | Item Frame | Ender Chest, Shulker Box, Bundle | Hopper, Dispenser, Donkey | Armor Stand, Chest Boat, Minecart with Chest | Chiseled Bookshelf, Decorated Pot, Shelf
+
+Name a decorative item or block in Minecraft.
+Painting, Flower Pot, Carpet | Dirt | Item Frame, Banner, Armor Stand, Candle | Decorated Pot, Lantern, Chain | Mob Head, Glow Item Frame, End Rod | Copper Golem Statue, Shelf
+
+Name a two-block-tall or taller plant in Minecraft.
+Sugar Cane, Bamboo, Cactus | Door | Sunflower, Tall Grass, Rose Bush, Peony | Lilac, Large Fern, Kelp | Chorus Plant, Pitcher Plant, Big Dripleaf | Twisting Vines, Weeping Vines
+
+Name a type of fish or sea item you can fish up in Minecraft.
+Cod, Salmon | Water | Pufferfish, Tropical Fish, Enchanted Book | Saddle, Name Tag, Nautilus Shell, Bow | Lily Pad, Leather Boots, Ink Sac | Tripwire Hook, Bamboo
+
+Name something you can put on a horse or other mount in Minecraft.
+Saddle, Horse Armour | Player | Chest, Carpet | Lead, Harness | Name Tag | Nautilus Armour
+
+Name an item that stacks only to 16 in Minecraft.
+Ender Pearl, Snowball, Egg | Bucket | Sign | Banner, Honey Bottle, Armor Stand | Written Book, Hanging Sign | Blue Egg, Brown Egg
+
+Name an item that doesn't stack in Minecraft.
+Sword, Bed, Potion | Lava Bucket | Boat, Water Bucket, Minecart, Pickaxe | Totem of Undying, Saddle, Cake, Elytra | Music Disc, Book and Quill, Shulker Box | Goat Horn, Bundle
+
+Name something you need a bucket for in Minecraft.
+Water, Lava, Milk | Rain | Powder Snow, Axolotl, Cod | Salmon, Tropical Fish, Pufferfish | Tadpole | Sulfur Cube
+
+Name an item made with iron in Minecraft.
+Iron Sword, Bucket, Shears | Iron Ingot | Anvil, Hopper, Shield, Minecart | Compass, Piston, Rail, Cauldron | Lantern, Tripwire Hook, Chain | Smithing Table, Crafter, Stonecutter
+
+Name an item made with gold in Minecraft.
+Golden Apple, Golden Sword | Gold Ore | Clock, Powered Rail, Golden Carrot | Golden Boots, Glistering Melon Slice | Light Weighted Pressure Plate, Netherite Ingot | Golden Dandelion, Golden Spear
+
+Name an item crafted using string in Minecraft.
+Bow, Fishing Rod, Wool | Cobweb | Lead, Loom, Crossbow | Scaffolding, Candle, Bundle | Tripwire | Dispenser
+
+Name an item crafted using paper or books in Minecraft.
+Map, Bookshelf, Book | Sugar Cane | Enchanting Table, Firework Rocket, Lectern | Cartography Table, Book and Quill | Banner Pattern | Written Book
+
+Name something made with redstone in Minecraft.
+Piston, Compass, Clock | Redstone Dust | Repeater, Dispenser, Powered Rail, Redstone Lamp | Observer, Dropper, Note Block, Target | Crafter, Redstone Torch, Activator Rail | Calibrated Sculk Sensor
+
+Name a dye colour in Minecraft.
+Red, Blue, Green, Black, White | Rainbow | Yellow, Pink, Purple, Orange | Lime, Cyan, Magenta, Brown | Light Blue, Gray | Light Gray
+
+Name a source of dye in Minecraft.
+Flowers, Ink Sac, Bone Meal | Wandering Trader | Lapis Lazuli, Cactus, Cocoa Beans, Dandelion, Poppy | Beetroot, Glow Ink Sac, Sea Pickle | Wither Rose, Torchflower, Lily of the Valley | Pitcher Plant, Pink Petals, Open Eyeblossom
+
+Name a flower in Minecraft.
+Dandelion, Poppy, Rose Bush | Cauliflower | Sunflower, Blue Orchid, Allium, Tulip | Cornflower, Wither Rose, Lilac, Peony, Azure Bluet | Torchflower, Pitcher Plant, Oxeye Daisy, Spore Blossom | Cactus Flower, Eyeblossom, Wildflowers
+
+Name a way to get experience points in Minecraft.
+Mining, Killing mobs, Smelting | Cheats=Commands | Fishing, Breeding, Trading | Bottle o' Enchanting, Grindstone, Advancements | Killing the Ender Dragon | Sculk
+
+Name something you can do with a bone or bone meal in Minecraft.
+Tame a wolf, Grow crops | Break it | Craft white dye, Grow trees | Feed a dog, Craft bone blocks | Grow moss, Grow kelp, Make flowers | Grow glow lichen, Spread rooted dirt
+
+Name something that explodes in Minecraft.
+Creeper, TNT | Wind Charge | End Crystal, Bed, Ghast fireball | Wither skull, Respawn Anchor, TNT Minecart | Firework Rocket | Charged Creeper
+
+Name a way to protect yourself from mobs in Minecraft.
+Armor, Torches, Walls | Peaceful mode | Shield, Fences, Doors, Iron Golem | Cats, Beds, Carved Pumpkin | Wolf, Snow Golem, Moat | Turtle Master Potion
+
+Name something that scares away or repels a mob in Minecraft.
+Cat, Torch | Water | Wolf, Sunlight, Soul Fire | Warped Fungus, Armadillo | Soul Torch, Respawn Anchor, Nether Portal | Soul Lantern
+
+Name something you can feed an animal in Minecraft.
+Wheat, Carrot, Seeds | Poisonous Potato | Bone, Fish, Apple, Potato | Bamboo, Grass, Sweet Berries, Seagrass | Slime Ball, Cactus, Warped Fungus, Golden Carrot | Torchflower Seeds, Spider Eye, Hay Bale
+
+Name a music disc in Minecraft.
+Cat, 13, Pigstep | Note Block | Stal, Otherside, Mellohi, Chirp | Blocks, Far, Mall, Strad, Wait | Ward, 11, Relic, 5, Creator | Precipice, Tears, Lava Chicken
+
+Name a game mode or difficulty in Minecraft.
+Survival, Creative, Hard | Multiplayer | Peaceful, Easy, Normal, Hardcore | Adventure | Spectator | Demo Mode
+
+Name a key or setting on the controls menu in Minecraft.
+Jump, Sneak, Sprint | Escape | Inventory, Drop, Attack, Use | Chat, Swap Hands, Perspective | Pick Block, Player List, Screenshot | Spectator Outlines, Advancements
+
+Name a command in Minecraft.
+/give, /tp, /gamemode | /help | /kill, /time, /weather, /summon | /setblock, /fill, /locate, /enchant | /effect, /clone, /gamerule, /seed | /schedule, /execute, /forceload
+
+Name a Minecraft update name.
+Caves & Cliffs, Nether Update | Java Edition=Java | Update Aquatic, The Wild Update, Village & Pillage | Trails & Tales, Tricky Trials, Combat Update | Buzzy Bees, Frostburn Update, Exploration Update | The Garden Awakens, Spring to Life, Chase the Skies, The Copper Age
+
+Name a mob vote candidate in Minecraft.
+Allay, Sniffer | Phantom | Glow Squid, Armadillo | Copper Golem, Iceologer, Moobloom, Crab, Penguin | Glare, Rascal, Tuff Golem | Great Hunger, Monster of the Ocean Depths, Barnacle
+
+Name a Minecraft spin-off or related title.
+Minecraft Dungeons, Minecraft Story Mode | A Minecraft Movie | Minecraft Legends | Minecraft Earth, Education Edition | Pocket Edition, Story Mode Season Two | Minecraft China Edition
+
+Name a famous Minecraft YouTuber or streamer.
+Dream, DanTDM, Technoblade | Herobrine | Stampy, CaptainSparklez, Grian, TommyInnit | Mumbo Jumbo, SkyDoesMinecraft, PrestonPlayz | GoodTimesWithScar, Skeppy, Ph1LzA | Etho, Docm77, Paulsoaresjr
+
+Name a Minecraft server or multiplayer minigame.
+BedWars, SkyWars | Survival | Hunger Games, Spleef, Parkour, SkyBlock | Build Battle, Murder Mystery, Hide and Seek | TNT Run, The Bridge, Prison | Walls, Capture the Flag, Turf Wars
+
+Name a popular way players challenge themselves in Minecraft.
+Hardcore, Speedrun | Creative mode | SkyBlock, One Block, Manhunt | Nuzlocke, No armour run, Superflat survival | All advancements, Deathless run | Island survival, Far Lands walk
+
+Name something a new player does on day one in Minecraft.
+Punch a tree, Build a house | Die | Craft a table, Make tools, Mine coal | Make a bed, Kill sheep, Find food | Dig a hole, Make torches | Make a boat
+
+Name something that happens when night falls in Minecraft.
+Mobs spawn, Sun sets | Morning comes | You can sleep, Stars appear, Zombies appear | Phantoms can spawn, Spiders turn hostile | Villagers go to bed, Foxes wake up | Eyeblossoms open, Creaking wakes
+
+Name something associated with Halloween or spooky builds in Minecraft.
+Pumpkin, Jack o'Lantern, Cobweb | Cake | Skeleton Skull, Zombie, Witch | Soul Lantern, Bat, Wither Skull | Candle, Pale Oak, Crying Obsidian | Creaking Heart
+
+Name a block or item with "Ender" or "End" in its name in Minecraft.
+Ender Pearl, End Stone, Eye of Ender | Bartender | Ender Chest, End Rod, End Portal Frame | End Crystal, End Stone Bricks | End Gateway | Enderman Spawn Egg
+
+Name a block or item with "Nether" in its name in Minecraft.
+Netherrack, Netherite, Nether Star | Nether roof | Nether Wart, Nether Bricks, Nether Portal | Nether Quartz, Nether Sprouts | Nether Gold Ore, Red Nether Bricks | Chiseled Nether Bricks, Nether Wart Block
+
+Name a mob whose name is two words in Minecraft.
+Iron Golem, Ender Dragon, Wither Skeleton | Charged Creeper | Cave Spider, Snow Golem, Zombie Villager, Magma Cube | Glow Squid, Polar Bear, Elder Guardian | Wandering Trader, Tropical Fish, Piglin Brute | Camel Husk, Sulfur Cube
+
+Name something green in Minecraft.
+Creeper, Grass, Emerald | Envy | Slime, Cactus, Leaves, Turtle | Lime Dye, Moss Block, Sugar Cane | Sea Pickle, Zombie, Frog | Oxidized Copper
+
+Name a mob that spawns in groups in Minecraft.
+Pig, Cow, Sheep, Wolf | Creeper | Zombie, Salmon, Cod, Chicken | Piglin, Pillager, Dolphin, Llama | Tropical Fish, Zombified Piglin, Goat | Glow Squid, Camel Husk
+
+Name a mob that changes into another mob in Minecraft.
+Villager, Creeper, Zombie | Player | Pig, Zombie Villager, Tadpole | Husk, Mooshroom, Skeleton, Piglin | Hoglin, Snifflet, Ghastling | Dried Ghast
+
+Name a baby animal or mob you can see in Minecraft.
+Baby Zombie, Calf, Piglet | Egg | Baby Villager, Lamb, Chick, Tadpole | Baby Turtle, Snifflet, Kitten, Puppy | Ghastling, Baby Piglin, Baby Axolotl | Baby Nautilus, Baby Armadillo
+
+Name something a creeper's explosion can't easily destroy in Minecraft.
+Obsidian, Water, Bedrock | Air | Crying Obsidian, Anvil, Enchanting Table | Ender Chest, Ancient Debris, Netherite Block | Respawn Anchor, Reinforced Deepslate | Heavy Core
+
+Name something that can set you on fire in Minecraft.
+Lava, Fire, Flint and Steel | The sun | Campfire, Magma Cube, Blaze, Lightning | Fire Charge, Fire Aspect, Flame bow | Soul Campfire, Burning Zombie | Ghast fireball
+
+Name something you can wear for a special effect in Minecraft.
+Elytra, Carved Pumpkin, Turtle Shell | A smile | Golden Boots, Leather Boots, Netherite Armour | Mob Head, Frost Walker Boots | Soul Speed Boots, Harness | Piglin Head
+
+Name something you can throw in Minecraft.
+Snowball, Egg, Ender Pearl | A tantrum | Trident, Splash Potion, Eye of Ender | Wind Charge, Bottle o' Enchanting | Lingering Potion, Spear | Blue Egg
+
+Name something that makes a sound when you use it in Minecraft.
+Note Block, Bell, Jukebox | Silence | Door, Goat Horn, Anvil | Chest, Grindstone, Amethyst | Decorated Pot, Chiseled Bookshelf | Creaking Heart
+
+Name a famous character or legend from Minecraft.
+Steve, Alex, Herobrine | Notch | Ender Dragon, Creeper, Wandering Trader | Jeb, Dinnerbone, Technoblade | Entity 303, Null | Far Lands, Giant
+
+Name a feature only found in one of Java or Bedrock Edition in Minecraft.
+Combat cooldown, Split screen | Herobrine | Marketplace, Full off-hand use | Debug screen, Quasi-connectivity | Movable tile entities, Sweep attack | Paper doll
