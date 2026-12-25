@@ -89,3 +89,237 @@ Helmet, Gloves, Pads | Sunscreen | Shin guards, Mouthguard, Knee pads, Goggles |
 
 Name a famous track athlete or sprinter.
 Usain Bolt, Jesse Owens, Carl Lewis | Florence Griffith-Joyner, Noah Lyles | Michael Johnson, Allyson Felix, Mo Farah, Eliud Kipchoge | Haile Gebrselassie, Wilma Rudolph, Justin Gatlin, Sha'Carri Richardson | Roger Bannister, Paavo Nurmi, Emil Zatopek | Asafa Powell, Yohan Blake, Wayde van Niekerk
+
+[Animals & Nature]
+Name an animal found in a rainforest.
+Monkey, Parrot, Snake, Frog | Umbrella bird | Jaguar, Sloth, Toucan, Gorilla | Orangutan, Tapir, Anaconda, Macaw | Okapi, Kinkajou, Cassowary, Harpy eagle | Glasswing butterfly, Saola, Hoatzin
+
+Name a word for a group of animals.
+Herd, Pack, Flock | Crowd | Pride, School, Swarm, Litter | Colony, Pod, Gaggle, Murder | Parliament, Troop, Mob, Caravan | Crash, Bloat, Wisdom, Ostentation
+
+Name a baby animal name.
+Puppy, Kitten, Calf | Baby | Cub, Chick, Foal, Lamb, Piglet | Fawn, Joey, Duckling, Tadpole, Gosling | Cygnet, Kit, Leveret, Elver | Puggle, Squab, Porcupette
+
+Name an animal with spots.
+Leopard, Cheetah, Dalmatian | Domino | Giraffe, Jaguar, Ladybug, Cow, Hyena | Deer, Snow leopard, Ocelot, Frog | Appaloosa, Serval, Genet, Whale shark | Quoll, Axis deer, Oncilla
+
+Name a pet that isn't a cat or dog.
+Fish, Hamster, Rabbit | Pet rock | Guinea pig, Parrot, Turtle, Snake | Ferret, Lizard, Mouse, Rat, Horse | Chinchilla, Gecko, Hedgehog, Tarantula | Axolotl, Sugar glider, Degu
+
+Name an animal that lives underground.
+Mole, Worm, Rabbit | Vampire | Ant, Badger, Fox, Gopher | Meerkat, Prairie dog, Groundhog, Wombat | Naked mole-rat, Aardvark, Trapdoor spider | Olm, Purple frog, Pink fairy armadillo
+
+[Arts & Entertainment]
+Name a superhero movie.
+The Avengers, Spider-Man, The Dark Knight | Megamind | Black Panther, Iron Man, Deadpool, Superman | Wonder Woman, Logan, Thor, The Incredibles | Unbreakable, Hellboy, Blade, Chronicle | Darkman, The Rocketeer, Condorman
+
+Name a movie that has at least one sequel.
+Toy Story, Shrek, Frozen | The NeverEnding Story | Jaws, Rocky, Alien, Cars | Gremlins, Speed, Zoolander, Top Gun | Tremors, Babe, Mannequin, Tron | Donnie Darko, Teen Wolf
+
+Name a boy band or girl group.
+One Direction, BTS, Spice Girls | The Beatles | Backstreet Boys, NSYNC, Destiny's Child, Little Mix | Take That, Blackpink, TLC, Jonas Brothers | New Edition, Sugababes, The Supremes, All Saints | The Shaggs, Bros, 5ive
+
+Name a Christmas song.
+Jingle Bells, All I Want for Christmas Is You, Silent Night | Die Hard | Last Christmas, Rudolph the Red-Nosed Reindeer, White Christmas | Deck the Halls, Feliz Navidad, Jingle Bell Rock, O Holy Night | Fairytale of New York, Wonderful Christmastime, Step into Christmas | In the Bleak Midwinter, The Coventry Carol, Gaudete
+
+Name a famous pirate (real or fictional).
+Jack Sparrow, Blackbeard, Captain Hook | Movie downloader | Long John Silver, Captain Kidd, Barbossa | Anne Bonny, Calico Jack, Mary Read, Davy Jones | Henry Morgan, Black Bart, Zheng Yi Sao | Grace O'Malley, Stede Bonnet, Sayyida al Hurra
+
+Name a movie with a wedding in it.
+The Hangover, Mamma Mia!, Bridesmaids | The Godfather | Shrek, Wedding Crashers, Four Weddings and a Funeral | The Wedding Singer, 27 Dresses, Crazy Rich Asians, Corpse Bride | Muriel's Wedding, Monsoon Wedding, The Philadelphia Story | A Wedding, Rachel Getting Married, Melancholia
+
+Name a famous puppet.
+Kermit, Elmo, Pinocchio | Sock puppet | Miss Piggy, Big Bird, Cookie Monster, Punch | Lamb Chop, Basil Brush, Judy, Howdy Doody | Sooty, Triumph the Insult Comic Dog, Topo Gigio | Lord Charles, Muffin the Mule
+
+Name a comic strip or comic book.
+Peanuts, Garfield, Superman | The Funnies | Calvin and Hobbes, Spider-Man, Batman, X-Men | Dilbert, The Far Side, Tintin, Asterix | Watchmen, Maus, Bloom County, The Beano | Pogo, Little Nemo, Krazy Kat
+
+[Books & Language]
+Name a word made of two smaller words.
+Sunflower, Football, Butterfly | Compound | Toothbrush, Rainbow, Cupcake, Bedroom | Jellyfish, Honeymoon, Moonlight, Pancake | Deadline, Nightmare, Hogwash, Cobweb | Gossamer, Nincompoop
+
+Name an occasion you'd send a card for.
+Birthday, Christmas, Wedding | Tuesday | Valentine's Day, Mother's Day, Graduation, Sympathy | Get well soon, New baby, Retirement, Easter | New home, Thank you, Eid, Diwali | Passed driving test, Pet bereavement, Name day
+
+Name a word that rhymes with "cat".
+Hat, Bat, Mat | Cat | Rat, Sat, Fat, Flat, Pat | That, Chat, Splat, Gnat, Brat | Acrobat, Diplomat, Habitat, Thermostat | Ziggurat, Caveat, Concordat
+
+Name a word with double letters.
+Apple, Letter, Balloon | Double | Coffee, Book, Summer, Rabbit | Committee, Success, Address, Mirror | Bookkeeper, Mississippi, Vacuum, Skiing | Aardvark, Withhold, Bookkeeping
+
+Name a saying that mentions a body part.
+Break a leg, Cold feet | Head and Shoulders | Cost an arm and a leg, Apple of my eye | Pull my leg, Give a hand, Keep your chin up, All ears | Cold shoulder, By the skin of your teeth, Tongue in cheek | Elbow grease, Vent your spleen, By a hair's breadth
+
+Name a newspaper or magazine.
+The New York Times, Vogue, Time | Daily Prophet | National Geographic, The Guardian, People, Playboy | The Sun, Forbes, The Washington Post, The Economist | Le Monde, The New Yorker, Private Eye, Wired | The Oldie, Granta, Asahi Shimbun
+
+Name a word that's both a fruit or vegetable and something else.
+Apple, Date, Orange | Couch potato | Kiwi, Plum, Peach, Lime | Squash, Mango, Turnip, Cabbage | Gooseberry, Raspberry, Lemon, Nut | Medlar, Rocket, Marrow
+
+[Everyday Life]
+Name something you'd find in a garage.
+Car, Tools, Bike | Garage band | Lawnmower, Ladder, Boxes, Paint | Hose, Rake, Shovel, Workbench | Jack, Jumper cables, Pressure washer, Sawhorse | Creeper, Grease gun
+
+Name something that makes a ticking sound.
+Clock, Watch, Bomb | Tick | Timer, Metronome, Turn signal | Geiger counter, Bicycle wheel, Cooling engine | Parking meter, Taximeter, Gas stove igniter | Deathwatch beetle, Ratchet
+
+Name something you'd see at a wedding.
+Bride, Cake, Ring | Divorce lawyer | Dress, Flowers, Groom, Bouquet | Confetti, Best man, Veil, Toast | Boutonniere, Ring bearer, Seating chart, Garter | Chuppah, Mehndi, Sixpence
+
+Name something with a switch.
+Light, Lamp, Fan | Nintendo Switch | Flashlight, TV, Kettle, Computer | Drill, Blender, Hair dryer, Radio | Extension cord, Fuse box, Circuit breaker | Railway points, Guitar pickup
+
+Name something you can inflate.
+Balloon, Tire, Ball | Ego | Air mattress, Pool float, Raft, Bouncy castle | Life jacket, Airbag, Lungs, Paddleboard | Blood pressure cuff, Pufferfish, Travel pillow | Zeppelin, Bladder
+
+Name something with a screen.
+Phone, TV, Computer | Window screen | Tablet, Smartwatch, ATM, Game console | Microwave, Car dashboard, Camera, Treadmill | Thermostat, E-reader, Printer, Smart fridge | Oscilloscope, Parking meter
+
+Name something you'd find in a junk drawer.
+Batteries, Pens, Keys | Junk | Tape, Scissors, Rubber bands, Takeout menus | Matches, Old chargers, Coins, Paper clips | Twist ties, Birthday candles, Allen key, Thumbtacks | Mystery fuse, Bread clip, Sim tool
+
+Name a reason to throw a party.
+Birthday, Wedding, New Year | Tuesday | Graduation, Christmas, Halloween, Anniversary | Housewarming, Promotion, Retirement, Engagement | Baby shower, Farewell, Divorce, Super Bowl | Half birthday, Burns Night, Pi Day
+
+Name something that comes in pairs.
+Shoes, Socks, Gloves | Pear | Earrings, Chopsticks, Eyes, Twins | Skis, Dice, Scissors, Pants | Bookends, Cufflinks, Oars, Crutches | Andirons, Castanets, Bellows
+
+Name something you can recycle.
+Paper, Plastic bottle, Cardboard | Jokes | Glass jar, Can, Newspaper, Batteries | Clothes, Phone, Electronics, Aluminum foil | Cooking oil, Tires, Ink cartridge, Christmas tree | Wine corks, Mattress, Crayons
+
+Name a piece of furniture.
+Chair, Table, Sofa, Bed | Lamp | Desk, Dresser, Bookshelf, Wardrobe | Stool, Ottoman, Bench, Nightstand | Futon, Armoire, Sideboard, Recliner | Chiffonier, Credenza, Davenport
+
+Name something that beeps.
+Microwave, Alarm clock, Smoke detector | Road Runner | Truck reversing, Car horn, Phone, Oven | Heart monitor, Checkout scanner, Fridge, Washing machine | Metal detector, Pager, Geiger counter, Elevator | Avalanche transceiver, Carbon monoxide alarm
+
+Name something with numbers on it.
+Clock, Phone, Calculator | Number | Money, Ruler, License plate, Dice | Calendar, Thermometer, Jersey, Keyboard | Roulette wheel, Speedometer, Mailbox, Bingo card | Slide rule, Abacus
+
+Name a hobby.
+Reading, Gaming, Gardening | Sleeping | Painting, Cooking, Knitting, Fishing, Photography | Birdwatching, Pottery, Chess, Hiking, Baking | Geocaching, Stamp collecting, Origami, Beekeeping | Trainspotting, Bonsai, Extreme ironing
+
+Name something you wear when it's cold.
+Coat, Scarf, Gloves, Hat | A frown | Sweater, Boots, Mittens, Socks | Hoodie, Thermals, Earmuffs, Fleece | Balaclava, Parka, Leg warmers, Snood | Gaiters, Mukluks, Ushanka
+
+Name something that smells good.
+Flowers, Perfume, Coffee | Dirty socks, to a dog=Dirty socks | Fresh bread, Candles, Soap, Cookies | Freshly cut grass, Vanilla, Lavender, Rain | Cedar, New car, Old books, Sandalwood | Petrichor, Frankincense
+
+[Food & Drink]
+Name a food that's often fried.
+Chicken, Fries, Fish | Ice cream | Egg, Donut, Bacon, Onion rings | Calamari, Tempura, Mozzarella sticks, Plantain | Pickles, Churros, Falafel, Okra | Butter, Tarantula
+
+Name a food that's better the next day.
+Pizza, Curry, Chili | Wine | Lasagna, Stew, Soup | Fried rice, Meatloaf, Bolognese, Potato salad | Tiramisu, Kimchi, Gumbo | Bigos, Cholent
+
+Name a sweet treat you'd find at a fair.
+Cotton candy=Candy floss, Funnel cake | Corn dog | Toffee apple, Churros, Ice cream, Fudge | Caramel corn, Snow cone, Lollipop, Waffle | Fried Oreo, Kettle corn, Elephant ear | Dragon's beard candy, Honeycomb
+
+Name something you'd put in a salad.
+Lettuce, Tomato, Cucumber | Fork | Carrot, Onion, Croutons, Cheese, Dressing | Spinach, Avocado, Olives, Egg, Peppers | Radish, Quinoa, Walnuts, Beetroot, Fennel | Nasturtium, Purslane, Frisée
+
+Name a food with a hole in it.
+Donut, Bagel, Swiss cheese | Hole-in-one cake | Pretzel, Cheerios, Onion ring, Pineapple ring | Bundt cake, Calamari ring, Penne, Polo mint | Cannoli, Ciambella, Medu vada | Jalebi, Kaak
+
+Name a drink served hot.
+Coffee, Tea, Hot chocolate | Soup | Latte, Cappuccino, Cider, Espresso | Mulled wine, Hot toddy, Chai, Mocha | Sake, Eggnog, Horlicks, Atole | Wassail, Sahlab, Glögg
+
+Name a street food.
+Hot dog, Taco, Pretzel | Gum | Kebab, Churros, Crepe, Falafel | Samosa, Satay, Arepa, Bao | Takoyaki, Pani puri, Elote, Poutine | Trapizzino, Chivito, Stinky tofu
+
+Name a red food.
+Strawberry, Tomato, Apple | Red velvet cake | Cherry, Watermelon, Raspberry, Chili pepper | Beetroot, Radish, Ketchup, Red onion | Pomegranate, Cranberry, Lobster, Rhubarb | Redcurrant, Sumac, Lingonberry
+
+Name something you can dip food into.
+Ketchup, Salsa, Ranch | Water | Mayonnaise, BBQ sauce, Guacamole, Hummus | Soy sauce, Mustard, Gravy, Cheese fondue | Tzatziki, Aioli, Sweet chili, Chocolate | Nuoc cham, Bagna cauda, Muhammara
+
+[Geography]
+Name a place with lots of sand.
+Desert, Beach, Sahara | Hourglass | Gobi, Sandbox, Dubai | Kalahari, Dunes, Golf bunker, Namib | Atacama, Rub' al Khali, Sandbar | Lençóis Maranhenses, Fraser Island=K'gari
+
+Name a country people go to for a sunny holiday.
+Spain, Greece, Mexico | Antarctica | Italy, Turkey, Thailand, Portugal | Jamaica, Maldives, Egypt, Croatia | Mauritius, Cyprus, Fiji, Barbados | Cape Verde, Comoros
+
+Name a country whose name is also an English word.
+Turkey, China, Chad | Us | Jersey, Guinea, Japan | Jordan, Georgia, Chile |  | Oman
+
+Name a famous statue.
+Statue of Liberty, David, Christ the Redeemer | Statue of limitations | The Thinker, Venus de Milo, Little Mermaid | Lincoln Memorial, Moai, Manneken Pis, Great Sphinx | Angel of the North, Motherland Calls, Statue of Unity | Charging Bull, Winged Victory, Spring Temple Buddha
+
+Name a famous street.
+Broadway, Wall Street, Abbey Road | Sesame Street | Route 66, Downing Street, Champs-Élysées, Bourbon Street | Baker Street, Las Vegas Strip, Rodeo Drive, Oxford Street | La Rambla, Lombard Street, Royal Mile | Laugavegur, Nanjing Road, Caminito
+
+Name a type of landform.
+Mountain, Hill, Valley | Land | Island, Volcano, Canyon, Plateau, Cliff | Peninsula, Delta, Glacier, Dune | Fjord, Mesa, Isthmus, Atoll | Tombolo, Inselberg, Drumlin
+
+Name a tourist attraction in Europe.
+Eiffel Tower, Colosseum, Big Ben | Gift shop | Leaning Tower of Pisa, Louvre, Sagrada Familia | Acropolis, Stonehenge, Trevi Fountain, Anne Frank House | Blue Lagoon, Plitvice Lakes, Mont Saint-Michel | Meteora, Atomium, Wieliczka Salt Mine
+
+Name a city famous for a festival or carnival.
+Rio de Janeiro, New Orleans, Munich | Glastonbury | Venice, Edinburgh, Cannes, Austin | Pamplona, Indio, Park City, Sapporo | Siena, Buñol, Oruro, Bayreuth | Jaipur, Binche, Ivrea
+
+[History & Mythology]
+Name a magical object from a myth or legend.
+Magic lamp, Excalibur, Holy Grail | Horseshoe | Mjolnir, Pandora's box, Golden Fleece, Flying carpet | Philosopher's stone, Midas touch, Cornucopia, Trident | Aegis, Gleipnir, Draupnir, Cap of invisibility | Ruyi Jingu Bang, Sampo, Cintamani
+
+Name a way people sent messages before the internet.
+Letter, Telephone, Pigeon | Shouting | Telegram, Smoke signals, Fax, Morse code | Messenger, Pager, Message in a bottle, Drums | Semaphore, Heliograph, Town crier, Telex | Quipu, Pneumatic tube
+
+Name a famous outlaw.
+Robin Hood, Billy the Kid, Jesse James | Parking violator | Bonnie and Clyde, Al Capone, Butch Cassidy | Ned Kelly, Dick Turpin, Sundance Kid | Belle Starr, Pancho Villa, John Dillinger | Phoolan Devi, Salvatore Giuliano, Juraj Jánošík
+
+Name a famous wall.
+Great Wall of China, Berlin Wall | Fourth wall | Hadrian's Wall, Western Wall, The Wall from Game of Thrones=The Wall | Walls of Jericho, Antonine Wall, Vietnam Veterans Memorial | Walls of Troy, Walls of Constantinople, Lennon Wall | Great Zimbabwe, Sacsayhuamán, Offa's Dyke
+
+Name a toy that existed before video games.
+Doll, Ball, Yo-yo | Stick | Kite, Teddy bear, Marbles, Spinning top | Rocking horse, Jack-in-the-box, Hoop, Slinky | Jacks, Diabolo, Tin soldier, Kaleidoscope | Zoetrope, Knucklebones, Whirligig
+
+Name a god or goddess from any mythology.
+Zeus, Thor, Aphrodite | Elvis | Odin, Poseidon, Ra, Athena, Loki | Anubis, Shiva, Freya, Hades, Isis | Quetzalcoatl, Amaterasu, Ganesha, The Morrígan | Ninhursag, Perun, Tangaroa
+
+[Science & Math]
+Name something that grows.
+Plant, Child, Hair | Your debt | Tree, Nails, Mushroom, Baby | Crystal, Population, Coral, Beard | Stalactite, Mould, Pearl, Antlers | Fairy ring, Tumour
+
+Name something that conducts electricity.
+Metal, Water, Copper | Orchestra conductor | Iron, Gold, Silver, Aluminum | Human body, Salt water, Graphite, Steel | Lightning rod, Mercury, Brass | Graphene, Plasma, Galinstan
+
+Name something that spins.
+Wheel, Top, Earth | Spin doctor | Fan, Washing machine, Ceiling fan, Ballerina | Turbine, Record, Drill, Merry-go-round | Gyroscope, Centrifuge, Spinning wheel, Dreidel | Pulsar, Whirligig beetle
+
+Name something that bounces.
+Ball, Kangaroo, Trampoline | Bad check=Cheque | Basketball, Spring, Bouncy castle | Tire, Pogo stick, Echo, Rabbit | Superball, Email, Hailstone | Flubber, Skipping stone
+
+Name something that rusts.
+Iron, Nail, Car | Your skills | Bike, Gate, Chain, Steel | Anchor, Fence, Shipwreck, Tools | Cast iron pan, Railway track, Staples | Meteorite, Iron pillar
+
+Name something you'd find in a science lab.
+Beaker, Microscope, Test tube | Scientist | Bunsen burner, Goggles, Flask, Lab coat | Petri dish, Pipette, Funnel, Scale | Centrifuge, Burette, Fume hood, Tongs | Desiccator, Crucible, Autosampler
+
+Name a liquid (other than water).
+Milk, Juice, Oil | Glass | Blood, Coffee, Gasoline, Soda | Mercury, Honey, Alcohol, Vinegar | Acetone, Glycerin, Lava, Bleach | Bromine, Mineral spirits
+
+[Sports & Games]
+Name a word you might shout during a game.
+Goal, Foul, Yes | Shh | Checkmate, Bingo, Uno, Fore | Howzat, Offside, Defense, Strike | Jenga, Snap, Yahtzee, Timber | Kabaddi, Gin
+
+Name a party game.
+Charades, Twister, Musical chairs | Video game | Pictionary, Truth or Dare, Beer pong | Mafia, Pass the parcel, Heads Up, Limbo | Two truths and a lie, Fishbowl, Wink murder | Sardines, Mornington Crescent
+
+Name a sport played on ice.
+Ice hockey, Figure skating | Iced tea | Curling, Speed skating, Ice dancing | Bobsled, Luge, Skeleton, Broomball | Bandy, Ringette, Ice cross | Ice stock sport, Crokicurl
+
+Name a sport that uses a net.
+Tennis, Volleyball, Badminton | Fishing | Basketball, Soccer, Table tennis, Ice hockey | Netball, Water polo, Lacrosse, Handball | Pickleball, Sepak takraw, Padel | Fistball, Bossaball
+
+Name a famous tennis player.
+Serena Williams, Roger Federer, Rafael Nadal | Tennys Sandgren | Novak Djokovic, Venus Williams, Andy Murray, Coco Gauff | Carlos Alcaraz, Jannik Sinner, Naomi Osaka, John McEnroe | Billie Jean King, Björn Borg, Steffi Graf, Iga Świątek | Rod Laver, Suzanne Lenglen, Ilie Năstase
+
+Name an exercise you can do without equipment.
+Push-up, Squat, Running | Blinking | Sit-up, Plank, Lunge, Jumping jack | Burpee, Crunch, Walking, Yoga | Mountain climber, Glute bridge, Wall sit | Bear crawl, Pistol squat, Superman hold
+
+Name a video game with a one-word title.
+Minecraft, Tetris, Fortnite | Pong | Doom, Roblox, Overwatch, Valorant | Portal, Skyrim, Terraria, Cuphead, Undertale | Hades, Celeste, Limbo, Bioshock | Qix, Braid, Loom
+
+Name a famous soccer player.
+Lionel Messi, Cristiano Ronaldo, Pelé | Ted Lasso | Neymar, Kylian Mbappé, Maradona, David Beckham | Erling Haaland, Zidane, Ronaldinho, Mohamed Salah | Johan Cruyff, Marta, George Best, Alex Morgan | Lev Yashin, Garrincha, Eiður Guðjohnsen
