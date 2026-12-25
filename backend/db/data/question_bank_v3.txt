@@ -203,7 +203,7 @@ Name something you wear when it's cold.
 Coat, Scarf, Gloves, Hat | A frown | Sweater, Boots, Mittens, Socks | Hoodie, Thermals, Earmuffs, Fleece | Balaclava, Parka, Leg warmers, Snood | Gaiters, Mukluks, Ushanka
 
 Name something that smells good.
-Flowers, Perfume, Coffee | Dirty socks, to a dog=Dirty socks | Fresh bread, Candles, Soap, Cookies | Freshly cut grass, Vanilla, Lavender, Rain | Cedar, New car, Old books, Sandalwood | Petrichor, Frankincense
+Flowers, Perfume, Coffee | Dirty socks | Fresh bread, Candles, Soap, Cookies | Freshly cut grass, Vanilla, Lavender, Rain | Cedar, New car, Old books, Sandalwood | Petrichor, Frankincense
 
 [Food & Drink]
 Name a food that's often fried.
