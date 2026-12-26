@@ -323,3 +323,312 @@ Minecraft, Tetris, Fortnite | Pong | Doom, Roblox, Overwatch, Valorant | Portal,
 
 Name a famous soccer player.
 Lionel Messi, Cristiano Ronaldo, Pelé | Ted Lasso | Neymar, Kylian Mbappé, Maradona, David Beckham | Erling Haaland, Zidane, Ronaldinho, Mohamed Salah | Johan Cruyff, Marta, George Best, Alex Morgan | Lev Yashin, Garrincha, Eiður Guðjohnsen
+
+[Everyday Life]
+Name a toothpaste brand.
+Colgate, Crest, Sensodyne | Oral-B | Aquafresh, Arm and Hammer, Close-Up | Tom's of Maine, Pepsodent, Marvis, Signal | Elmex, Parodontax, Zendium, Darlie | Euthymol, Vademecum
+
+Name a streaming service.
+Netflix, Disney+, Prime Video | Blockbuster | Hulu, Max, YouTube, Apple TV+, Spotify | Peacock, Paramount+, Crunchyroll, Twitch | Mubi, Tubi, Britbox, Shudder | Kanopy, Viaplay
+
+Name something made of rubber.
+Tire, Eraser, Rubber band | Rubber chicken | Gloves, Boots, Ball, Balloon | Hose, Seal, Flip-flops, Wetsuit | Gasket, Stamp, Bungee cord, Plunger | Grommet, Galosh
+
+Name something made of glass.
+Window, Bottle, Mirror | Fibreglass | Light bulb, Jar, Glasses, Vase | Marble, Aquarium, Greenhouse, Screen | Test tube, Paperweight, Chandelier | Fulgurite, Demijohn
+
+Name something made of leather.
+Belt, Shoes, Jacket | Leatherback turtle | Wallet, Bag, Sofa, Gloves | Saddle, Whip, Football, Watch strap | Holster, Apron, Journal cover | Bellows, Strop
+
+Name something you'd find at a pharmacy.
+Medicine, Bandages, Pills | Farmer | Toothpaste, Vitamins, Cough syrup, Pharmacist | Thermometer, Reading glasses, Condoms, Sunscreen | Pill organiser, Crutches, Antacid | Corn plasters, Styptic pencil
+
+Name something you'd buy at a hardware store.
+Hammer, Nails, Paint | Software | Screws, Drill, Ladder, Light bulbs | Sandpaper, Rope, Padlock, Glue | Caulk, Washers, Wire, Hinges | Grout float, Cotter pins
+
+Name something you'd buy at a petrol station.
+Petrol=Gas, Snacks, Drinks | A station | Coffee, Cigarettes, Lottery ticket, Gum | Motor oil, Firewood, Ice, Screenwash | Air freshener, Jerry can, Newspaper | Fuse, Bait
+
+Name something you'd see at a playground.
+Swing, Slide, Seesaw | Playgroup | Monkey bars, Sandbox, Children, Bench | Roundabout, Climbing frame, Zip line | Spring rider, Tyre swing, Water fountain | Witch's hat, Maypole
+
+Name something you'd see in a library.
+Books, Shelves, Librarian | Silence | Computers, Desks, Magazines, Printer | Returns box, DVDs, Globe, Reading nook | Kick stool, Microfiche reader, Book cart | Card catalogue, Date stamp
+
+Name something with teeth that can't bite.
+Comb, Saw, Zipper | False teeth | Gear, Rake, Fork | Key, Bread knife, Chainsaw, Hair clip | Cog, Trap, Harrow | Heckle, Carder
+
+Name something with a neck that isn't an animal.
+Bottle, Guitar, Shirt | Human | Violin, Vase, Lamp | Banjo, Sweater, Hourglass | Retort flask, Femur, Gourd | Necking
+
+Name something with a face that isn't alive.
+Clock, Coin, Doll | Poker face | Watch, Mask, Statue, Emoji | Cliff, Dice, Playing card, Pumpkin lantern | Crystal, Totem pole, Toby jug | Gurning post, Green man carving
+
+Name something that can run out.
+Money, Battery, Time | A runner=Runner | Patience, Petrol, Milk, Toilet paper | Ink, Data, Phone credit, Luck | Printer toner, Propane, Stamps | Sand in an hourglass, Helium
+
+Name something you can tie.
+Shoelaces, Tie, Rope | The score=Score | Ribbon, Hair, Scarf, Apron | Balloon, Bow tie, Boat, Bin bag | Sarong, Tourniquet, Fishing fly | Obi, Cravat
+
+Name something you can stack.
+Books, Chairs, Plates | Odds | Boxes, Coins, Cups, Pancakes | Firewood, Blocks, Chips, Tyres | Hay bales, Pallets, Washer and dryer | Cairn stones, Matryoshka boxes
+
+Name something people water.
+Plants, Lawn, Garden | Eyes | Flowers, Crops, Horses | Christmas tree, Golf course, Seedlings | Bonsai, Putting green | Cricket pitch, Terrarium
+
+Name a reason to call a plumber.
+Leak, Blocked toilet, Burst pipe | Mario | Clogged drain, No hot water, Dripping tap | Boiler fault, Installing a dishwasher | Low water pressure, Sewer smell, Frozen pipe | Water hammer, Tree roots in drain
+
+Name something people often complain about.
+Weather, Traffic, Work | Complaints | Prices, Taxes, Slow internet, Neighbours | Politicians, Queues, Noise, Parking | Self-checkouts, Potholes, Hidden fees | Wet socks, Loud chewing
+
+Name a job that involves animals.
+Vet, Zookeeper, Farmer | Butcher | Dog walker, Groomer, Jockey, Breeder | Wildlife ranger, Marine biologist, Shepherd | Farrier, Beekeeper, Falconer, Pest control | Herpetologist, Snake milker
+
+Name a job that uses a lot of maths.
+Accountant, Teacher, Engineer | Mathlete | Banker, Scientist, Programmer, Architect | Actuary, Statistician, Economist, Pilot | Surveyor, Cryptographer, Quantity surveyor | Bookmaker, Horologist
+
+Name something you'd find in a sewing kit.
+Needle, Thread, Scissors | Sewing machine | Pins, Buttons, Thimble, Tape measure | Safety pins, Zipper, Pin cushion | Seam ripper, Needle threader, Tailor's chalk | Bodkin, Beeswax block
+
+Name something that goes around your neck.
+Necklace, Scarf, Tie | Albatross | Collar, Lanyard, Headphones, Choker | Bow tie, Medal, Stethoscope | Neck pillow, Bib, Lei | Torc, Jabot
+
+Name something with a spring inside.
+Pen, Mattress, Trampoline | Springtime | Watch, Stapler, Sofa, Clothes peg | Mousetrap, Pogo stick, Car suspension, Toaster | Door latch, Retractable tape, Jack-in-the-box | Secateurs, Garage door
+
+Name a social media or messaging app.
+Instagram, Facebook, TikTok | Myspace | Snapchat, WhatsApp, X=Twitter, Reddit | Discord, Telegram, Pinterest, LinkedIn, Threads | WeChat, Signal, Bluesky, BeReal | Mastodon, Viber
+
+Name a clothing brand.
+Nike, Adidas, Gucci | Birthday suit | Zara, H&M, Levi's, Uniqlo | Patagonia, Ralph Lauren, Supreme, Gap | Carhartt, Barbour, Superdry, Fila | Pendleton, Sunspel
+
+Name a phone or computer brand.
+Apple, Samsung, Dell | BlackBerry | HP, Lenovo, Google, Sony | Asus, Acer, Huawei, Motorola, Nokia | OnePlus, Xiaomi, Razer, Alienware | Fairphone, Framework
+
+[Geography]
+Name a country where you could see penguins in the wild.
+South Africa, Australia, New Zealand | Antarctica | Argentina, Chile | Ecuador, Peru | Namibia, Falkland Islands | Uruguay, Brazil
+
+Name a country famous for tea.
+China, India, United Kingdom | Boston Harbor=United States | Japan, Sri Lanka, Kenya, Turkey | Morocco, Taiwan, Russia, Iran | Vietnam, Argentina, Malawi | Rwanda, Azerbaijan
+
+Name a country where French is widely spoken.
+France, Canada, Belgium | French Guiana | Switzerland, Haiti, Senegal, Morocco | Ivory Coast, Cameroon, Luxembourg, Monaco, Madagascar | Vanuatu, Seychelles, Djibouti, Gabon | Comoros, Mauritius
+
+Name a country whose flag has a cross on it.
+Switzerland, United Kingdom, Sweden | Red Cross | Denmark, Norway, Finland, Iceland, Greece | Australia, New Zealand, Georgia | Tonga, Dominica, Dominican Republic | Tuvalu, Fiji, Burundi
+
+Name a European city with a famous old town.
+Prague, Rome, Edinburgh | Old Town | Kraków, Dubrovnik, Bruges, Tallinn | Toledo, Salzburg, Riga, Vilnius | Sibiu, Berat, Bern, Girona | Český Krumlov, Matera
+
+Name a country in South America.
+Brazil, Argentina, Colombia | Panama | Peru, Chile, Venezuela, Ecuador | Bolivia, Uruguay, Paraguay | Guyana | Suriname
+
+Name a Canadian province or territory.
+Ontario, Quebec, British Columbia | Toronto | Alberta, Manitoba, Nova Scotia | Saskatchewan, Yukon, Newfoundland and Labrador, New Brunswick | Prince Edward Island, Nunavut | Northwest Territories
+
+Name an Australian state or territory.
+New South Wales, Queensland, Victoria | Sydney | Western Australia, Tasmania | South Australia, Northern Territory | Australian Capital Territory=ACT | Jervis Bay Territory, Christmas Island
+
+Name a city in Japan.
+Tokyo, Kyoto, Osaka | Japan | Hiroshima, Nagasaki, Sapporo, Nagoya | Yokohama, Fukuoka, Kobe, Nara | Sendai, Kanazawa, Nikko | Beppu, Matsumoto
+
+Name a city in the United Kingdom other than London.
+Manchester, Liverpool, Birmingham | New York | Edinburgh, Glasgow, Leeds, Bristol, Cardiff | Belfast, Oxford, Cambridge, York, Sheffield | Norwich, Dundee, Exeter, Bangor | Wells, St Davids
+
+Name a city with a famous harbour or port.
+Sydney, Hong Kong, Boston | Harbin | Rotterdam, Shanghai, Singapore, Marseille | Rio de Janeiro, Cape Town, Genoa, Hamburg | Valletta, Halifax, Piraeus | Akureyri, Cartagena
+
+Name a country with more than 100 million people.
+China, India, United States | Africa | Indonesia, Pakistan, Brazil, Nigeria, Russia, Japan | Bangladesh, Mexico, Philippines | Ethiopia, Egypt | Democratic Republic of the Congo, Vietnam
+
+Name a US state that starts with M.
+Michigan, Montana, Maine | Mexico | Massachusetts, Minnesota, Missouri | Mississippi | Maryland | Northern Mariana Islands
+
+Name a country known for technology or gadgets.
+Japan, United States, China | Silicon Valley | South Korea, Germany, Taiwan | Finland, Sweden, India, Israel | Estonia, Singapore, Netherlands | Armenia, Rwanda
+
+Name a country that drives on the left.
+United Kingdom, Australia, Japan | Antarctica | India, New Zealand, South Africa, Ireland | Thailand, Kenya, Jamaica, Malta, Cyprus | Indonesia, Pakistan, Guyana, Suriname | Bhutan, Samoa
+
+Name a country on the Pacific Ocean.
+United States, Japan, China | Pacific Palisades=Palisades | Australia, Chile, Mexico, Canada, Peru | Colombia, Ecuador, Philippines, New Zealand | Fiji, Samoa, Nicaragua, Vanuatu | Nauru, Kiribati
+
+[Arts & Entertainment]
+Name a movie with a dog in it.
+Marley and Me, Beethoven, 101 Dalmatians | Reservoir Dogs | John Wick, Hachi, Lassie, Bolt | Turner and Hooch, Air Bud, Up, Isle of Dogs | Old Yeller, White Fang, Best in Show | Umberto D., White God
+
+Name a movie that takes place underwater or at sea.
+Titanic, Jaws, Finding Nemo | SpongeBob Movie | The Little Mermaid, Aquaman, Moana | The Abyss, Master and Commander, Das Boot | The Perfect Storm, Deep Blue Sea, Underwater | Sphere, Leviathan
+
+Name a heist movie.
+Ocean's Eleven, The Italian Job | Home Alone | Heat, Inception, Now You See Me, Baby Driver | Inside Man, The Town, Logan Lucky | Rififi, Sexy Beast, The Killing | Topkapi, The League of Gentlemen
+
+Name a zombie movie or show.
+The Walking Dead, World War Z | Corpse Bride | Shaun of the Dead, Zombieland, 28 Days Later | Train to Busan, The Last of Us, Resident Evil | Braindead, REC, Warm Bodies | One Cut of the Dead, Pontypool
+
+Name a Christmas movie.
+Home Alone, Elf, The Grinch | Die Hard | Love Actually, The Polar Express, Klaus | It's a Wonderful Life, The Holiday, Krampus | The Muppet Christmas Carol, Tokyo Godfathers | Rare Exports, Comfort and Joy
+
+Name a TV show with a number in its title.
+9-1-1, 24, 90 Day Fiancé | One Piece | 30 Rock, Brooklyn Nine-Nine | The 100, 1883, 13 Reasons Why, Beverly Hills 90210 | Babylon 5, Six Feet Under, 3rd Rock from the Sun | Blake's 7
+
+Name a TV show set in an office or workplace.
+The Office, Parks and Recreation | The Office Party | Severance, Mad Men, Superstore, Suits | The IT Crowd, Silicon Valley, Industry | W1A, Better Off Ted, Corporate | The Hour, Twenty Twelve
+
+Name a song with a colour in its title.
+Purple Rain, Yellow, Black or White | Pink Floyd | Blue Suede Shoes, Red, Paint It Black, Golden | Yellow Submarine, Brown Eyed Girl, Green Light | A Whiter Shade of Pale, Mr. Blue Sky | 1952 Vincent Black Lightning
+
+Name a famous rock band.
+The Beatles, Queen, The Rolling Stones | The Rock | Nirvana, AC/DC, Led Zeppelin, Metallica | Pink Floyd, Foo Fighters, U2, The Who | Rush, The Kinks, Pixies, Deep Purple | Can, Slint
+
+Name a movie with a school in it.
+Mean Girls, Matilda, Grease | School of Fish | Harry Potter, High School Musical, School of Rock | The Breakfast Club, Clueless, Dead Poets Society | Rushmore, Election, The History Boys | If...., Zero de conduite
+
+Name a movie or show with a dragon.
+How to Train Your Dragon, Game of Thrones | Dragon Ball | Shrek, Mulan, The Hobbit, House of the Dragon | Eragon, Spirited Away, Raya and the Last Dragon | Dragonheart, Pete's Dragon, Reign of Fire | Dragonslayer, The Flight of Dragons
+
+Name an actor who has played a superhero.
+Robert Downey Jr., Chris Evans, Henry Cavill | Adam West | Hugh Jackman, Ryan Reynolds, Gal Gadot, Christian Bale | Michael Keaton, Zendaya, Chadwick Boseman | George Reeves, Nicolas Cage, Halle Berry | Reb Brown, David Hasselhoff
+
+Name a character with a famous catchphrase.
+Homer Simpson, The Terminator | Silent Bob | Darth Vader, Joey Tribbiani, Bugs Bunny | Forrest Gump, Fonzie, Sheldon Cooper | Horatio Caine, Steve Urkel, Kojak | Arnold Jackson, Vicky Pollard
+
+Name a movie set on a train or plane.
+The Polar Express, Snowpiercer | Trainspotting | Bullet Train, Airplane!, Murder on the Orient Express | Flight, Non-Stop, Unstoppable, Source Code | Con Air, Train to Busan, The Darjeeling Limited | The Lady Vanishes, Runaway Train
+
+[Food & Drink]
+Name a food made with apples.
+Apple pie, Apple juice, Applesauce | Tarte Tatin | Cider, Crumble, Strudel, Toffee apple | Apple butter, Waldorf salad, Turnover, Chutney | Charlotte, Calvados, Apple dumpling | Charoset, Himmel und Erde
+
+Name a soft drink.
+Coke, Pepsi, Sprite | Hard drink | Fanta, Dr Pepper, 7Up, Mountain Dew | Root beer, Ginger ale, Irn-Bru, Schweppes | Vimto, Inca Kola, Ramune, Fentimans | Cockta, Appelsín
+
+Name a food that's usually served cold.
+Ice cream, Salad, Sandwich | Cold turkey | Sushi, Yogurt, Coleslaw, Cheese | Gazpacho, Ceviche, Potato salad, Cheesecake | Vichyssoise, Cold soba, Panna cotta | Okroshka, Naengmyeon
+
+Name a fast food chain.
+McDonald's, KFC, Burger King | Food chain | Subway, Wendy's, Taco Bell, Domino's | Five Guys, Chick-fil-A, Popeyes, Dunkin' | Whataburger, Jollibee, Nando's, Sonic | Hesburger, Mos Burger
+
+Name a food that's spicy.
+Chilli, Curry, Salsa | Spice Girls | Wasabi, Jalapeño, Hot sauce, Kimchi | Jerk chicken, Vindaloo, Buffalo wings, Harissa | Mapo tofu, Phaal, Som tam | Ema datshi, Mitmita
+
+Name a food that's wrapped in something.
+Burrito, Sushi, Candy | Gift basket | Dumpling, Spring roll, Wrap, Sausage roll | Tamale, Dolma, Pigs in blankets | Lumpia, Zongzi, Samosa | Paan, Hallaca
+
+Name a food made mostly from milk.
+Cheese, Yogurt, Butter | Milkshake | Cream, Ice cream, Custard | Kefir, Ghee, Paneer, Condensed milk | Skyr, Quark, Dulce de leche | Kaymak, Brunost
+
+Name a food you'd take on a picnic.
+Sandwich, Fruit, Crisps | Basket | Cheese, Sausage rolls, Strawberries, Cake | Scotch egg, Pork pie, Potato salad, Hummus | Quiche, Coronation chicken, Scones | Pan bagnat, Potted shrimp
+
+Name a fruit or vegetable with a big seed or pit.
+Avocado, Peach, Mango | Seedless grape | Cherry, Plum, Apricot | Date, Olive, Lychee, Nectarine | Loquat, Longan, Sapote | Canistel, Jocote
+
+Name something you drink first thing in the morning.
+Coffee, Water, Tea | Morning breath | Orange juice, Milk, Smoothie | Protein shake, Lemon water, Hot chocolate | Kombucha, Matcha, Mate | Celery juice, Salep
+
+Name a food that's often served on a plate with gravy.
+Mashed potatoes, Turkey, Roast beef | Train | Yorkshire pudding, Sausages, Chicken, Stuffing | Biscuits, Meatloaf, Pie, Chips | Poutine, Dumplings, Faggots | Knoedel, Sadza
+
+Name a food that's usually eaten on a special occasion.
+Birthday cake, Turkey | Humble pie | Pumpkin pie, Easter egg, Wedding cake | Mooncake, Latkes, Hot cross buns, Panettone | King cake, Tangyuan, Haggis | Soul cake, Osechi
+
+[Sports & Games]
+Name a sport that involves jumping.
+High jump, Long jump, Basketball | Jumping to conclusions | Pole vault, Volleyball, Ski jumping, Trampoline | Hurdles, Triple jump, Parkour, Skydiving | Steeplechase, Freestyle skiing, Jump rope | BASE jumping, Canal jumping
+
+Name a sport where you can't use your hands on the ball.
+Soccer, Futnet | Chess | Futsal, Table football=Foosball | Sepak takraw, Croquet, Golf | Footvolley, Hockey, Footgolf | Chinlone, Cuju
+
+Name a sports or athletic brand.
+Nike, Adidas, Puma | Sports Direct | Reebok, Under Armour, New Balance, Asics | Wilson, Speedo, Umbro, Mizuno, Fila | Kappa, Yonex, Salomon, Castore | Errea, Kookaburra
+
+Name a famous football club.
+Real Madrid, Manchester United, Barcelona | Fight Club | Liverpool, Bayern Munich, Arsenal, Chelsea, Juventus | Paris Saint-Germain, Manchester City, Inter Milan, Ajax | Celtic, Boca Juniors, Porto, Benfica | Sheffield FC, St. Pauli
+
+Name a Pokémon.
+Pikachu, Charizard, Bulbasaur | Ash=Ash Ketchum | Squirtle, Charmander, Jigglypuff, Mewtwo | Snorlax, Eevee, Gengar, Lucario | Magikarp, Wooper, Ditto, Gardevoir | Stunfisk, Dunsparce
+
+Name a martial art.
+Karate, Judo, Kung fu | Arts and crafts | Taekwondo, Jiu-jitsu, Muay Thai, Boxing | Aikido, Krav Maga, Capoeira, Kendo | Wing Chun, Sambo, Silat, Hapkido | Glíma, Bokator
+
+Name a sport where points are called something other than "points".
+Soccer, Cricket, Baseball | Tennis love=Love | Ice hockey, Rugby, American football | Darts, Golf, Water polo, Netball | Gaelic football, Hurling, Korfball | Kabaddi raids, Sumo
+
+Name a sporting event that people around the world watch.
+Olympics, World Cup, Super Bowl | Sporting goods sale=Sale | Wimbledon, Champions League, Tour de France | Cricket World Cup, Rugby World Cup, Masters | Ashes, Ryder Cup, Kentucky Derby, Monaco Grand Prix | Vendée Globe, Palio di Siena
+
+Name something you'd find on a golf course.
+Golf ball, Flag, Hole | Gulf | Clubs, Sand bunker, Cart, Grass | Tee, Caddie, Pond, Clubhouse | Ball washer, Divot, Rangefinder | Stimpmeter, Gorse
+
+Name a video game hero.
+Mario, Sonic, Link | Player one | Kratos, Lara Croft, Master Chief | Ryu, Scorpion, Pac-Man, Kirby | Samus, Cloud, Geralt, Ezio | Gordon Freeman, Guybrush Threepwood
+
+Name a sport where falling off is a real risk.
+Horse riding, Surfing, Climbing | Fantasy football | Skateboarding, Cycling, Gymnastics | Bull riding, Snowboarding, Motocross | Slacklining, Wakeboarding, Unicycle hockey | Camel racing, Log rolling
+
+[Science & Math]
+Name a branch of science ending in -ology.
+Biology, Geology, Zoology | Astrology | Psychology, Ecology, Anthropology | Meteorology, Archaeology, Neurology, Sociology | Entomology, Mycology, Seismology, Virology | Myrmecology, Campanology
+
+Name a type of doctor or medical specialist.
+Dentist, Surgeon, Paediatrician | Doctor Who | Cardiologist, Dermatologist, Psychiatrist | Neurologist, Oncologist, Optometrist | Urologist, Anaesthetist, Podiatrist | Otolaryngologist, Phlebologist
+
+Name a symptom of a cold or flu.
+Cough, Sneezing, Fever | Man flu | Runny nose, Sore throat, Headache | Chills, Fatigue, Congestion, Body aches | Watery eyes, Loss of taste, Sweats | Post-nasal drip, Ear pressure
+
+Name a unit of time.
+Second, Minute, Hour, Day | Jiffy | Week, Month, Year | Decade, Century, Millennium, Fortnight | Millisecond, Nanosecond, Eon | Shake, Sidereal day
+
+Name something that's measured in degrees.
+Temperature, Angles | University=Education | Latitude, Longitude, Oven heat | Burns, Alcohol proof, Compass bearing | Roof pitch, Coffee roast, Phase | Baumé density, Viscosity index
+
+Name a way water moves or changes.
+Rain, Evaporation, Freezing | Waterworks | Melting, Boiling, Condensation, Flood | Tide, Current, Sublimation, Erosion | Percolation, Capillary action, Transpiration | Deposition, Seiche
+
+Name a tool or instrument used by astronomers.
+Telescope, Computer | Horoscope | Binoculars, Satellite, Camera | Radio telescope, Space probe, Observatory | Spectroscope, Astrolabe, Star chart | Orrery, Coronagraph
+
+[Animals & Nature]
+Name an animal with big ears.
+Elephant, Rabbit, Donkey | Dumbo | Fennec fox, Bat, Mouse, Dog | Koala, Hare, Kangaroo | Aardvark, Caracal, Serval | Jerboa, Bilby
+
+Name an animal that sleeps a lot.
+Sloth, Cat, Koala | Teenager | Bear, Dormouse, Lion | Python, Armadillo, Opossum | Brown bat, Pangolin | Tuatara, Edible dormouse
+
+Name an animal that's often pink.
+Flamingo, Pig | Pink Panther | Axolotl, Salmon, Shrimp | Flamingo tongue snail, Dolphin, Starfish | Galah, Roseate spoonbill, Blobfish | Pink katydid, Orchid mantis
+
+Name an animal that can jump really far or high.
+Kangaroo, Frog, Flea | Show jumper | Rabbit, Grasshopper, Cat | Puma, Dolphin, Impala | Klipspringer, Jumping spider, Red kangaroo | Froghopper, Galago
+
+Name an animal people ride or use to carry things.
+Horse, Donkey, Camel | Piggyback | Elephant, Mule, Ox | Llama, Reindeer, Dog | Yak, Water buffalo, Ostrich | Goat, Dromedary
+
+[Books & Language]
+Name a way to say hello.
+Hi, Hello, Hey | Aloha | Howdy, Bonjour, Hola, Yo | Ciao, Namaste, G'day, What's up | Salaam, Konnichiwa, Shalom | Wotcha, Góðan daginn
+
+Name a genre of book.
+Fantasy, Romance, Mystery | Book | Horror, Thriller, Biography, Science fiction | Poetry, Memoir, Crime, Self-help | Dystopian, Western, Satire | Epistolary, Cli-fi
+
+Name a word ending in "-tion".
+Action, Nation, Station | Tion | Motion, Question, Vacation | Fiction, Lotion, Potion, Caution | Ration, Bastion, Suggestion | Defenestration, Sternutation
+
+Name a long-running book series.
+Harry Potter, Goosebumps | The Bible | Discworld, Percy Jackson, Narnia, Jack Reacher | Alex Rider, A Series of Unfortunate Events, Redwall | Nancy Drew, The Baby-Sitters Club, Sharpe | Gor, Perry Rhodan
+
+Name an insult a child might use.
+Stupid, Dummy, Idiot | Insult | Meanie, Poopyhead, Loser | Smelly, Weirdo, Scaredy-cat | Nincompoop, Doofus, Dingbat | Cowardy custard, Ninnyhammer
+
+[History & Mythology]
+Name a hero from Greek mythology.
+Hercules, Achilles, Perseus | Hero of Alexandria | Odysseus, Theseus, Jason | Atalanta, Orpheus, Hector | Bellerophon, Ajax, Diomedes | Meleager, Cadmus
+
+Name a famous war.
+World War II, World War I, Vietnam War | Star Wars | American Civil War, Cold War | Korean War, Trojan War, Napoleonic Wars | Hundred Years' War, Crimean War, Boer War | Emu War, War of Jenkins' Ear
+
+Name something invented in ancient China.
+Paper, Gunpowder, Fireworks | Porcelain | Compass, Silk, Kite | Printing, Umbrella, Noodles | Wheelbarrow, Seismoscope, Paper money | Fishing reel, Traction trebuchet
