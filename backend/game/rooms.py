@@ -491,6 +491,7 @@ class GameRooms:
         if room is None or room["status"] != "playing" or room["round"] != round_number:
             return
         room["deadline"] = None
+        room["remaining_seconds"] = 0.0
         room["timer"] = None
         if room["mode"] == "endless":
             await self._finish(room, timed_out=True)
@@ -659,7 +660,11 @@ class GameRooms:
             snapshot["round_count"] = None if room["mode"] == "endless" else ROUND_COUNT
             snapshot["deadline"] = room["deadline"]
             snapshot["paused"] = room["paused"]
-            snapshot["remaining_seconds"] = room["remaining_seconds"]
+            snapshot["remaining_seconds"] = (
+                max(0.0, room["deadline"] - time.time())
+                if room["deadline"] is not None
+                else room["remaining_seconds"]
+            )
             snapshot["waiting_for_next"] = (
                 room["mode"] != "multiplayer"
                 and all(p["answered"] for p in room["players"].values())
