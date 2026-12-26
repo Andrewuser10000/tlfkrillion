@@ -103,15 +103,14 @@ export function HomePage({ onConnectionStatus }: { onConnectionStatus?: (status:
 
   useEffect(() => {
     if (room?.status !== "playing") return;
-    if (room.paused) {
-      const timer = window.setTimeout(() => setSeconds(Math.ceil(room.remaining_seconds ?? 0)), 0);
-      return () => window.clearTimeout(timer);
-    }
-    if (!room.deadline) return;
-    const update = () => setSeconds(Math.max(0, Math.ceil(room.deadline! - Date.now() / 1000)));
-    update();
-    const timer = window.setInterval(update, 200);
-    return () => window.clearInterval(timer);
+    const end = performance.now() + (room.remaining_seconds ?? 0) * 1000;
+    const update = () => setSeconds(Math.max(0, Math.ceil((end - performance.now()) / 1000)));
+    const first = window.setTimeout(update, 0);
+    const timer = room.paused || !room.deadline ? undefined : window.setInterval(update, 200);
+    return () => {
+      window.clearTimeout(first);
+      window.clearInterval(timer);
+    };
   }, [room?.deadline, room?.paused, room?.remaining_seconds, room?.status]);
 
   useEffect(() => {
@@ -303,6 +302,7 @@ export function HomePage({ onConnectionStatus }: { onConnectionStatus?: (status:
                     }}
                   >
                     <input
+                      autoFocus
                       autoComplete="off"
                       aria-label="Your answer"
                       maxLength={120}
