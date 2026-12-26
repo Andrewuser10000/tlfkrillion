@@ -156,3 +156,462 @@ Bowser, Ganondorf, Dr. Eggman=Dr. Robotnik | Sephiroth, GLaDOS | Joker, M. Bison
 
 Name a card game played with a standard 52-card deck.
 Poker, Blackjack, Go Fish | Solitaire, Uno | War, Crazy Eights, Hearts, Spades | Rummy, Bridge, Gin Rummy | Euchre, Cribbage, Old Maid | Canasta, Pinochle, Baccarat
+
+[Everyday Life]
+Name something you'd ask for at a hotel front desk.
+Towel, Key, Wi-Fi password | A front desk=Desk | Toothbrush, Pillow, Wake-up call, Late checkout | Iron, Charger, Taxi, Adapter | Cot, Razor, Luggage storage | Pillow menu, Humidifier
+
+Name a reason someone might be late for work.
+Traffic, Overslept, Car trouble | Time zones | Sick child, Late bus, Weather | Flat tyre, Lost keys, Appointment | Pet emergency, Power cut, Roadworks | Clocks changing, Cows on the road
+
+Name something that's delivered to your door.
+Pizza, Mail, Package | Baby | Groceries, Flowers, Newspaper, Takeaway | Milk, Furniture, Medicine | Meal kit, Firewood, Wine subscription | Singing telegram, Ice blocks
+
+Name something people forget to do.
+Lock the door, Charge their phone | Remember | Take out the bins, Reply to texts, Water plants | Pay bills, Turn off lights, Flush | Cancel free trials, Floss, Renew passport | Descale the kettle, Wind a clock
+
+Name something you wait for to dry.
+Paint, Laundry, Hair | A desert | Nail polish, Glue, Dishes | Concrete, Ink, Towel | Varnish, Plaster, Clay | Tobacco leaves, Cured timber
+
+Name a form you might have to fill in.
+Job application, Tax return | Human shape=Body | Passport application, Census, Survey | Insurance claim, Medical history, Visa application | Customs declaration, Ballot, Mortgage application | Dog licence, Gift Aid declaration
+
+Name something you adjust before driving.
+Seat, Mirrors | Your attitude=Attitude | Seatbelt, Steering wheel, Radio | Air conditioning, GPS, Headrest | Lumbar support, Sun visor | Headlight aim, Booster seat
+
+Name something you see on a restaurant table.
+Fork, Plate, Napkin | Elbows | Salt, Menu, Glass, Candle | Table number, Flowers, Ketchup | Toothpicks, Tablecloth, Bread basket | Lazy Susan, Cruet
+
+Name a way people exercise without going to a gym.
+Running, Walking, Cycling | Lifting the TV remote=TV remote | Swimming, Yoga, Hiking, Dancing | Skipping rope, Home workout, Gardening | Parkour, Stair climbing, Rollerblading | Rucking, Plogging
+
+Name something that has a password or PIN.
+Phone, Email, Bank card | A secret club=Speakeasy | Wi-Fi, Computer, Social media, Safe | Voicemail, Door keypad, Alarm system | Parental controls, Locker, SIM card | Zip file, Luggage lock
+
+Name something you unlock.
+Door, Phone, Car | A new level | Padlock, Locker, Diary, Safe | Bike lock, Suitcase, Gate, Laptop | Glovebox, Gun safe, Deed box | Chastity belt, Puzzle box
+
+Name something you wind up.
+Clock, Watch, Toy | Your sibling=Sibling | Music box, Hose, Yarn, Car window | Jack-in-the-box, Fishing reel, Kite string | Wind-up radio, Metronome, Gramophone | Orrery, Clockwork lantern
+
+Name something you keep in a fridge.
+Milk, Eggs, Cheese | Light | Butter, Juice, Leftovers, Vegetables | Medicine, Condiments, Yogurt, Beer | Baking soda, Batteries, Film rolls | Face roller, Worm bait
+
+Name a job that's mostly done outdoors.
+Farmer, Gardener, Construction worker | Weather=Weather presenter | Lifeguard, Postman, Roofer, Park ranger | Fisherman, Surveyor, Lumberjack, Window cleaner | Arborist, Shepherd, Lineman, Gamekeeper | Thatcher, Dry stone waller
+
+Name something you'd find at a gym.
+Treadmill, Weights, Dumbbells | Jim=A guy called Jim | Bench, Lockers, Mats, Rowing machine | Kettlebell, Pull-up bar, Sauna, Mirrors | Medicine ball, Cable machine, Foam roller | Sled, Peg board, GHD machine
+
+Name something that has a lid.
+Jar, Pot, Box | Eye | Bin, Bottle, Toilet, Pan | Laptop, Coffin, Piano, Lunchbox | Teapot, Chest freezer, Petri dish | Ciborium, Stein, Tagine
+
+Name something you wear on your wrist.
+Watch, Bracelet, Fitness tracker | Handcuffs | Hair tie, Wristband, Bangle, Sweatband | Friendship bracelet, Medical ID, Cuffs | Wrist guard, Pin cushion, Corsage | Vambrace, Kara
+
+Name something you might find in a car's glovebox.
+Manual, Registration, Insurance papers | Gloves | Napkins, Sunglasses, Pens, Charger | Tire gauge, Flashlight, Tissues, Receipts | Fuses, First aid kit, Ice scraper | Tape cassette, Paper map, Window hammer
+
+Name a reason a flight gets delayed.
+Weather, Fog, Snow | Flight wasn't early=Running late | Mechanical problem, Strike, Air traffic control | Missing crew, Late incoming plane, Security alert | Bird strike, Volcanic ash, Medical emergency | Lightning strike, Fuel contamination
+
+Name something you'd find in a classroom.
+Desk, Chair, Whiteboard | Class | Teacher, Books, Clock, Globe | Projector, Posters, Bin, Pencil sharpener | Abacus, Class hamster, Seating plan | Overhead projector, Inkwell
+
+Name something that gets stamped.
+Passport, Letter, Envelope | Feet | Ticket, Document, Parcel, Loyalty card | Library book, Hand at a club, Coin | Notarised form, Cattle hide, Gold bar | Seed packet, Butter
+
+Name something you'd see at an airport.
+Plane, Suitcase, Security | Port | Gate, Duty free, Passport control, Pilot | Baggage carousel, Departure board, Lounge | Jet bridge, Windsock, Sniffer dog, Tug | Follow-me car, Deicing truck
+
+Name something that can be rented.
+House, Car, Movie | Your time | Bike, Tux, Boat, Scooter | Storage unit, Skis, Costume, Office | Bouncy castle, Goats, Textbooks, Bowling shoes | A friend, Christmas tree
+
+Name something you use in the shower.
+Soap, Shampoo, Water | Your singing voice=Voice | Conditioner, Loofah, Body wash, Towel | Razor, Shower cap, Sponge, Pumice | Squeegee, Back brush, Shower radio | Shower steamer, Sisal mitt
+
+Name a job that involves driving.
+Taxi driver, Truck driver, Bus driver | Golfer | Delivery driver, Chauffeur, Racing driver | Paramedic, Police officer, Train driver | Driving instructor, Valet, Stunt driver | Zamboni driver, Hearse driver
+
+Name something people collect.
+Stamps, Coins, Cards | Debts | Rocks, Comics, Figurines, Shells | Magnets, Vinyl, Watches, Sneakers | Thimbles, Snow globes, Autographs | Sugar packets, Airline sick bags
+
+Name something you'd find in an office.
+Computer, Desk, Printer | The Office DVD=The Office | Stapler, Chair, Phone, Coffee machine | Water cooler, Filing cabinet, Sticky notes | Paper shredder, Lanyard, Whiteboard | Franking machine, Rolodex
+
+Name something that needs to be sharpened.
+Knife, Pencil, Axe | Your mind | Scissors, Chisel, Saw, Sword | Lawnmower blade, Ice skates, Shears | Scythe, Drill bit, Eyeliner | Quill, Card scraper
+
+Name something people do before going to bed.
+Brush teeth, Shower, Read | Get tired | Set an alarm, Scroll phone, Lock doors | Skincare, Pray, Charge phone, Floss | Journal, Stretch, Lay out clothes | Bank the fire, Mouth taping
+
+Name something that's sold by weight.
+Fruit, Meat, Vegetables | Boxers | Gold, Candy, Cheese, Coffee | Nuts, Spices, Fish, Laundry | Scrap metal, Frozen yogurt, Fabric offcuts | Truffles, Saffron
+
+Name a way to pay for something.
+Cash, Credit card, Debit card | With your life=Your life | Phone, Check, Bank transfer, Gift card | Crypto, Voucher, Instalments, IOU | Money order, Barter, Direct debit | Cowrie shells, Postal order
+
+Name something with pockets.
+Jeans, Jacket, Backpack | Pool table | Shorts, Apron, Wallet, Coat | Cargo pants, Tool belt, Vest, Dress | Kangaroo pouch, Binder, Car door | Sporran belt, Pita bread
+
+Name something you'd see on a construction site.
+Crane, Hard hat, Bulldozer | Builder's bum=Builder | Excavator, Scaffolding, Cement mixer, Bricks | Cones, Portable toilet, Wheelbarrow, Fence | Theodolite, Rebar, Skip | Pile driver, Screed
+
+Name a sound you hear in a house.
+Doorbell, TV, Footsteps | Silence | Running water, Creaking, Barking, Snoring | Kettle whistle, Fridge hum, Vacuum, Alarm | Radiator clank, Dripping tap, Cuckoo clock | House settling, Water hammer
+
+Name something you break on purpose.
+Egg, Record, Glow stick | Silence | Piñata, Wishbone, Bread, Habit | Seal, Ice, Glass at a wedding | Fortune cookie, Karate board, Champagne bottle | Geode, Plate at a Greek party
+
+Name something people queue for.
+Food, Concert, Ride | The letter U=U | Toilet, Bank, Bus, New phone | Nightclub, Passport control, Santa | Sample sale, Autograph, Ski lift | Papal audience, Wimbledon tickets
+
+Name something you'd find in a bedroom.
+Bed, Pillow, Wardrobe | Sleep | Lamp, Alarm clock, Dresser, Mirror | Nightstand, Rug, Curtains, Teddy bear | Hamper, Vanity, Humidifier | Trouser press, Bed warmer
+
+Name a job that requires a licence or certification.
+Doctor, Driver, Lawyer | James Bond | Pilot, Electrician, Teacher, Nurse | Plumber, Barber, Real estate agent | Bartender, Crane operator, Pharmacist | Auctioneer, Ship pilot
+
+Name something you might lend a neighbour.
+Sugar, Ladder, Tools | An ear | Eggs, Milk, Drill, Lawnmower | Jumper cables, Hose, Flour, Salt | Folding chairs, Wheelbarrow, Car | Pressure washer, Stud finder
+
+Name something that goes stale.
+Bread, Chips, Crackers | Jokes | Cake, Cereal, Cookies, Air | Popcorn, Beer, Pastry | Marshmallows, Tortillas, Coffee beans | Communion wafers, Cigars
+
+Name something you'd see at a funfair or theme park.
+Roller coaster, Ferris wheel, Carousel | Fun | Bumper cars, Mascots, Queue, Prizes | Haunted house, Log flume, Teacups | Coconut shy, Hall of mirrors, Helter skelter | Wall of death, Guess-your-weight stall
+
+[Geography]
+Name a country known for a famous sport or martial art.
+Japan, Brazil, England | Ancient Olympia=Greece | Thailand, China, New Zealand, Canada | South Korea, India, Kenya, Cuba | Mongolia, Ireland, Bhutan, Senegal | Nauru, Afghanistan
+
+Name a city known for its canals.
+Venice, Amsterdam | Panama City | Bruges, Bangkok, Birmingham | Suzhou, Saint Petersburg, Stockholm | Annecy, Copenhagen, Giethoorn | Alappuzha, Aveiro
+
+Name a US state people visit for its nature.
+Alaska, Hawaii, Colorado | New York | California, Utah, Arizona, Wyoming | Montana, Washington, Maine, Oregon | Vermont, West Virginia, South Dakota | Arkansas, North Dakota
+
+Name a country famous for making cars.
+Germany, Japan, United States | Vatican City | South Korea, Italy, China, France | United Kingdom, Sweden, India, Mexico | Czechia, Spain, Slovakia, Romania | Malaysia, Morocco
+
+Name a US state known for farming.
+Iowa, Nebraska, Kansas | New York | California, Texas, Idaho, Illinois | Wisconsin, Minnesota, Indiana, Georgia | North Dakota, Arkansas, Washington | Delaware, Vermont
+
+Name a country with a famous rainforest.
+Brazil, Peru, Indonesia | Rainforest Cafe's home=United States | Colombia, Australia, Ecuador, Costa Rica | Democratic Republic of the Congo, Malaysia, Venezuela | Papua New Guinea, Cameroon, Guyana, Gabon | Suriname, Brunei
+
+Name a city famous for its skyline.
+New York, Dubai, Hong Kong | Gotham | Chicago, Shanghai, Tokyo, Singapore | London, Toronto, Sydney, Seattle | Kuala Lumpur, Shenzhen, Doha | Benidorm, Frankfurt
+
+Name a country with a king or emperor on the throne today.
+United Kingdom, Japan, Spain | Burger King's=United States | Thailand, Sweden, Saudi Arabia, Morocco | Belgium, Netherlands, Norway, Jordan | Bhutan, Cambodia, Tonga, Eswatini | Lesotho, Bahrain
+
+Name a country whose capital isn't the city most people think of.
+Australia, United States, Canada | Nauru | Turkey, Brazil, Switzerland | Morocco, Nigeria, New Zealand | Myanmar, Kazakhstan, Tanzania | Ivory Coast, Palau, Benin
+
+Name a place famous for gambling.
+Las Vegas, Monaco, Macau | Wall Street | Atlantic City, Reno, Monte Carlo | Singapore, Sun City, Blackpool | Baden-Baden, Deadwood, Estoril | Campione d'Italia, Spa
+
+Name a country known for very cold winters.
+Russia, Canada, Iceland | Chile | Norway, Finland, Sweden | Mongolia, Kazakhstan, United States | Estonia, Belarus, Kyrgyzstan | Bhutan, Lesotho
+
+Name a famous bridge city or river crossing.
+San Francisco, London, Venice | Bridgetown | New York, Sydney, Prague | Florence, Budapest, Porto | Mostar, Pittsburgh, Isfahan | Hamburg, Chongqing
+
+Name a country that's long and skinny or small and narrow.
+Chile, Italy, Vietnam | United States | Norway, Japan, Portugal | Panama, The Gambia, Argentina | Israel, Togo, Laos, Malawi | Benin, Cuba
+
+Name a country where coffee is grown.
+Brazil, Colombia, Ethiopia | Italy | Vietnam, Jamaica, Kenya, Indonesia | Guatemala, Costa Rica, Peru, Honduras | Yemen, Rwanda, Uganda, Panama | Timor-Leste, Saint Helena
+
+Name a place people make a wish or pilgrimage.
+Mecca, Trevi Fountain, Jerusalem | Disneyland | Vatican City, Lourdes, Varanasi | Santiago de Compostela, Bodh Gaya, Fatima | Lumbini, Amritsar, Karbala | Croagh Patrick, Mount Kailash
+
+Name a country that shares a border with France.
+Spain, Germany, Italy | England | Belgium, Switzerland, Luxembourg | Andorra, Monaco, Brazil | Suriname | Netherlands
+
+Name a world city famous for its fashion.
+Paris, Milan, New York | Fashion City, Arizona=Fashion | London, Tokyo, Los Angeles | Florence, Copenhagen, Seoul | Antwerp, Sao Paulo, Lagos | Tbilisi, Arnhem
+
+Name a country with a famous volcano.
+Italy, Japan, Iceland | Vulcan | Indonesia, United States, Mexico | Philippines, Ecuador, Guatemala | Tanzania, New Zealand, Chile | Vanuatu, Eritrea, Cape Verde
+
+Name a US city with a famous nickname.
+New York, Chicago, Las Vegas | Gotham City | New Orleans, Detroit, Los Angeles | Philadelphia, Seattle, Denver, Boston | Nashville, Cleveland, Pittsburgh, Reno | Akron, Fort Worth
+
+Name a European country that's known for chocolate, cheese or wine.
+France, Switzerland, Italy | Wales | Belgium, Netherlands, Spain | Portugal, Germany, Greece, Austria | Hungary, Georgia, Slovenia | Moldova, North Macedonia
+
+Name a part of the world where people speak Portuguese.
+Brazil, Portugal | Michigan | Angola, Mozambique | Cape Verde, East Timor, Macau | Guinea-Bissau, São Tomé and Príncipe | Equatorial Guinea, Goa
+
+Name a country famous for its pyramids or ancient ruins.
+Egypt, Mexico, Greece | Las Vegas | Peru, Italy, Guatemala | Sudan, Cambodia, Jordan, Turkey | Honduras, Belize, Iran | Bolivia, Zimbabwe
+
+Name a country with mountains you can ski in.
+Switzerland, Austria, France | Dubai=United Arab Emirates | Canada, United States, Italy, Japan | Norway, Chile, New Zealand, Andorra | Bulgaria, Slovakia, Georgia, Argentina | Lesotho, Lebanon
+
+Name a place with a famous waterfall.
+Niagara, Venezuela, Iceland | A shower | Zambia, Zimbabwe, Brazil | Argentina, Norway, Yosemite | Guyana, Laos, South Africa | Lesotho, Plitvice
+
+[Arts & Entertainment]
+Name a movie with a robot or computer that turns bad.
+The Terminator, M3GAN | WALL-E | 2001: A Space Odyssey, The Matrix, I Robot | Ex Machina, Westworld, Avengers: Age of Ultron | WarGames, Upgrade, Tron | Demon Seed, Colossus: The Forbin Project
+
+Name a movie that makes people cry.
+Titanic, Up, The Notebook | The Onion Movie | Marley and Me, The Lion King, Coco | Hachi, Toy Story 3, Schindler's List | Grave of the Fireflies, Beaches, Steel Magnolias | Dear Zachary, Threads
+
+Name a movie set in New York.
+Home Alone 2, Spider-Man, King Kong | New York | Ghostbusters, Elf, Friends With Benefits | Taxi Driver, Big, Enchanted, West Side Story | The Warriors, Do the Right Thing, After Hours | The Taking of Pelham One Two Three, Smithereens
+
+Name a TV show about a family.
+The Simpsons, Modern Family, Family Guy | The Sopranos | Full House, Succession, Bluey | This Is Us, Arrested Development, Shameless | The Waltons, Malcolm in the Middle, Schitt's Creek | The Royle Family, My So-Called Life
+
+Name a singer known by one name.
+Beyoncé, Adele, Madonna | The Weeknd | Rihanna, Prince, Cher, Drake | Shakira, Bono, Sting, Lorde | Enya, Sade, Björk, Morrissey | Aurora, Yma
+
+Name a movie with a car chase.
+Fast and Furious, Mad Max, Baby Driver | Cars | The Italian Job, Bullitt, Gone in 60 Seconds | Ronin, Drive, Speed, The Blues Brothers | Vanishing Point, The French Connection | Death Proof, The Seven-Ups
+
+Name a TV show you'd watch for cooking or food.
+MasterChef, The Great British Bake Off | Breaking Bad | Hell's Kitchen, Chopped, Top Chef | The Bear, Iron Chef, Nailed It | Chef's Table, Ready Steady Cook | Two Fat Ladies, Great Chefs
+
+Name a movie about sports.
+Rocky, Space Jam, Remember the Titans | Dodgeball | Moneyball, Creed, The Blind Side | Rush, Coach Carter, Cool Runnings, Slap Shot | Hoop Dreams, Breaking Away, Eight Men Out | The Loneliness of the Long Distance Runner
+
+Name a famous song about love.
+I Will Always Love You, Perfect, All of Me | Love Shack | Can't Help Falling in Love, Endless Love | Your Song, At Last, Something | God Only Knows, Wonderful Tonight | The Book of Love, Sea of Love
+
+Name a character who wears glasses.
+Harry Potter, Velma, Clark Kent | Pair of binoculars=Binoculars | Edna Mode, Carl Fredricksen, Milhouse | Dexter, Arthur, Waldo, Sophia Petrillo | Simon Seville, Daria, Chuckie Finster | Penfold, Brains
+
+Name a movie with magic in it.
+Harry Potter, Aladdin, Frozen | Magic Mike | The Prestige, Now You See Me, Encanto | Matilda, Hocus Pocus, The Craft | Willow, Practical Magic, The Illusionist | Ladyhawke, The Love Witch
+
+Name a famous comedian.
+Kevin Hart, Adam Sandler, Jim Carrey | Comedy Central=Central | Robin Williams, Dave Chappelle, Eddie Murphy | Ricky Gervais, Amy Schumer, John Mulaney | George Carlin, Joan Rivers, Billy Connolly | Mitch Hedberg, Maria Bamford
+
+Name a movie that takes place mostly in one building or room.
+Die Hard, Home Alone, Panic Room | Room | The Breakfast Club, 12 Angry Men, Saw | Rear Window, Clue, The Shining | Cube, Buried, Phone Booth, Rope | Exam, The Man from Earth
+
+Name a song people sing at karaoke.
+Bohemian Rhapsody, Don't Stop Believin' | Silent song=4'33" | Sweet Caroline, Mr. Brightside, I Will Survive | Wonderwall, Livin' on a Prayer, Valerie | Total Eclipse of the Heart, My Way, Africa | Islands in the Stream, Copacabana
+
+Name a movie with a famous twist.
+The Sixth Sense, Fight Club | Oliver Twist | Planet of the Apes, Psycho, The Usual Suspects | Shutter Island, Se7en, Gone Girl, The Others | Oldboy, Memento, The Prestige, Arrival | Sleepaway Camp, The Wicker Man
+
+Name a famous TV or movie house or home.
+Hogwarts, Simpsons house, Friends apartment | White House | Addams mansion, Wayne Manor, Barbie Dreamhouse | Downton Abbey, Bates house, 221B Baker Street | Tracy Island, Fawlty Towers, Pemberley | Manderley, Hill House
+
+Name a TV show about police or crime solving.
+CSI, Law and Order, Brooklyn Nine-Nine | Cops and Robbers=Cops | Sherlock, Criminal Minds, NCIS | The Wire, True Detective, Castle, Bones | Broadchurch, Luther, Line of Duty | The Bridge, Cracker
+
+Name a movie with a talking object.
+Toy Story, Beauty and the Beast | The King's Speech | Cars, Sausage Party, The Brave Little Toaster | Ted, The Lego Movie, Pinocchio | 2001: A Space Odyssey, Child's Play | Rubber, Kill the Moonlight
+
+Name a musician famous for playing an instrument.
+Jimi Hendrix, Mozart, Elton John | Squidward | Slash, Eric Clapton, Louis Armstrong | Yo-Yo Ma, Ringo Starr, Miles Davis, Lizzo | Ravi Shankar, Itzhak Perlman, Flea | Evelyn Glennie, Béla Fleck
+
+Name a movie where someone gets stranded.
+Cast Away, The Martian | The Terminal | Life of Pi, Gravity, Frozen | 127 Hours, The Revenant, Open Water | All Is Lost, The Mountain Between Us, Arctic | Gerry, Hell in the Pacific
+
+Name a famous animated sidekick.
+Olaf, Donkey, Dory | Robin | Timon, Mushu, Sebastian, Abu | Sven, Pascal, Heihei, Gromit | Jiminy Cricket, Meeko, Flounder | Archimedes, Gurgi
+
+[Food & Drink]
+Name a food you'd eat at a barbecue.
+Burger, Hot dog, Ribs | Coal | Steak, Corn, Chicken, Coleslaw | Kebab, Sausage, Brisket, Potato salad | Halloumi, Pulled pork, Grilled pineapple | Choripán, Boerewors
+
+Name a food that's crunchy.
+Chips, Carrot, Apple | Captain Crunch=Cereal | Crackers, Celery, Nuts, Toast | Pretzel, Pickle, Croutons, Granola | Water chestnut, Pork rinds, Jicama | Lotus root chips, Wood ear
+
+Name a food people are often allergic to.
+Peanuts, Shellfish, Milk | Pollen | Eggs, Wheat, Soy, Fish | Tree nuts, Sesame, Strawberries | Mustard, Celery, Kiwi, Lupin | Buckwheat, Molluscs
+
+Name a drink with alcohol in it.
+Beer, Wine, Vodka | Mouthwash | Whiskey, Rum, Tequila, Gin | Champagne, Cider, Sake, Brandy | Mead, Absinthe, Port, Soju | Pulque, Kumis
+
+Name something you'd order at a coffee shop besides coffee.
+Muffin, Tea, Croissant | Wi-Fi password=Wi-Fi | Hot chocolate, Cookie, Bagel, Juice | Scone, Banana bread, Smoothie, Sandwich | Cake pop, Chai latte, Babyccino | Affogato, Puppuccino
+
+Name a food that smells strong.
+Fish, Onion, Garlic | Perfume cake=Perfume | Blue cheese, Eggs, Durian | Kimchi, Sauerkraut, Truffle, Cabbage | Natto, Fish sauce, Limburger | Surströmming, Hákarl
+
+Name a food you'd give someone who is sick.
+Soup, Toast, Crackers | Medicine | Rice, Banana, Ginger ale, Tea | Applesauce, Jelly, Popsicle, Porridge | Congee, Khichdi, Beef tea | Arrowroot, Calf's foot jelly
+
+Name something you'd sprinkle on food.
+Salt, Pepper, Sugar | Water | Cheese, Sprinkles, Cinnamon, Herbs | Paprika, Sesame seeds, Croutons, Chili flakes | Za'atar, Furikake, Nutritional yeast | Sumac salt, Gomasio
+
+Name a food that comes in slices.
+Bread, Pizza, Cake | Fruit Ninja fruit=Fruit | Cheese, Ham, Pie, Watermelon | Bacon, Salami, Cucumber, Lemon | Prosciutto, Terrine, Fruitcake | Carpaccio, Membrillo
+
+Name something you bake.
+Cake, Cookies, Bread | A sunbather | Pie, Muffins, Brownies, Potatoes | Lasagna, Pastry, Scones, Ham | Soufflé, Baklava, Pretzels | Baked Alaska, Kouign-amann
+
+Name a green food that isn't a vegetable.
+Kiwi, Grapes, Apple | Money | Lime, Pistachio, Pesto, Avocado | Melon, Guacamole, Mint jelly, Olive | Matcha cake, Wasabi, Pandan | Feijoa, Greengage
+
+Name a food that's eaten raw.
+Sushi, Carrot, Lettuce | Raw deal | Apple, Sashimi, Oysters, Cucumber | Steak tartare, Ceviche, Cookie dough | Carpaccio, Sprouts, Poke | Kibbeh nayyeh, Mett
+
+Name something you'd find on a cheese board besides cheese.
+Crackers, Grapes, Ham | Board | Olives, Nuts, Figs, Honey | Chutney, Salami, Apple slices, Bread | Quince paste, Cornichons, Dates | Honeycomb, Mostarda
+
+Name a food that's frozen when you buy it.
+Ice cream, Peas, Pizza | Ice | Fries, Fish fingers, Waffles | Berries, Dumplings, Chicken nuggets | Edamame, Puff pastry, Sorbet | Frogs' legs, Cassava
+
+Name a food that kids often refuse to eat.
+Broccoli, Brussels sprouts, Spinach | Dinner | Mushrooms, Peas, Onions, Liver | Olives, Tomatoes, Fish, Cauliflower | Eggplant, Beetroot, Okra | Anchovies, Tripe
+
+Name something that goes well with chips or fries.
+Ketchup, Salt, Burger | Fork | Mayo, Vinegar, Fish, Cheese | Gravy, Curry sauce, Aioli, Steak | Truffle oil, Mussels, Satay sauce | Scraps, Joppiesaus
+
+Name a food you'd eat with chopsticks.
+Sushi, Noodles, Rice | Fork noodles=Fork | Dumplings, Ramen, Dim sum | Sashimi, Kimchi, Spring rolls, Tofu | Hot pot, Bibimbap, Tempura | Century egg, Cheese puffs
+
+Name something that pops or fizzes in your mouth.
+Pop Rocks, Soda, Champagne | Bubble gum | Sherbet, Boba, Tonic | Caviar, Sour candy, Kombucha | Popping boba, Tobiko, Sea grapes | Finger lime, Buzz button
+
+[Sports & Games]
+Name a sport where athletes wear something on their feet besides ordinary shoes.
+Ice skating, Skiing, Soccer | Running barefoot=Barefoot running | Snowboarding, Scuba diving, Roller derby | Cycling, Golf, Climbing, Ballet | Water skiing, Snowshoeing, Speed skating | Fin swimming, Stilt walking
+
+Name a game where you have to guess something.
+Hangman, Charades, Wordle | The lottery | Guess Who, Pictionary, Battleship | 20 Questions, Clue, Mastermind | Codenames, Wavelength, GeoGuessr | Coda, Liar's dice
+
+Name something that decides who goes first in a game.
+Coin toss, Dice roll | The impatient one | Rock paper scissors, Youngest player, Drawing cards | Spinner, Jump ball, Eeny meeny | Drawing straws, Lag for break | Nigiri, Highest domino
+
+Name a sport you can play with just two people.
+Tennis, Chess, Boxing | Solitaire | Badminton, Table tennis, Golf, Squash | Fencing, Wrestling, Judo, Pool | Racquetball, Padel, Arm wrestling | Eton fives, Real tennis
+
+Name a piece of sports equipment you swing.
+Baseball bat, Golf club, Tennis racket | Swing set=Swing | Cricket bat, Hockey stick, Badminton racket | Lacrosse stick, Squash racket, Polo mallet | Hurley, Croquet mallet, Kettlebell | Shinty caman, Meteor hammer
+
+Name a sport where you wear a special uniform or outfit.
+Karate, Fencing, Football | Streaking | Judo, Swimming, Equestrian, Skiing | Sumo, Cricket, Gymnastics, Scuba diving | Kendo, Luge, Wingsuit flying | Kabaddi, Pehlwani
+
+Name a game that uses dice.
+Monopoly, Yahtzee, Snakes and Ladders | Chess | Ludo, Craps, Backgammon, Dungeons and Dragons | Risk, Catan, Trouble, Farkle | Bunco, Sic bo, Perudo | Mia, Hazard
+
+Name a sport with a referee or umpire on a high chair or stand.
+Tennis, Volleyball | Lifeguarding | Badminton, Table tennis, Netball | Pickleball, Sepak takraw, Water polo | Padel, Korfball | Real tennis, Fistball
+
+Name something you win in a competition.
+Trophy, Medal, Money | The argument=Argument | Cup, Ribbon, Certificate, Car | Belt, Holiday, Stuffed toy, Crown | Green jacket, Rosette, Wooden spoon | Cheese wheel, Cow
+
+Name a game you can play on your phone.
+Candy Crush, Angry Birds, Wordle | Telephone | Subway Surfers, Clash of Clans, Snake | Flappy Bird, Temple Run, Sudoku | Monument Valley, 2048, Threes | Kami, Hoplite
+
+Name a move or trick in any sport.
+Slam dunk, Bicycle kick, Ace | Pulling a sickie=Sickie | Ollie, Nutmeg, Hat-trick, Backflip | Googly, Spiral, Triple axel | Fosbury flop, Suplex, Panenka | Rabona, Elastico
+
+Name a sport that's played indoors.
+Basketball, Bowling, Table tennis | Chess | Volleyball, Badminton, Squash, Darts | Futsal, Snooker, Handball, Gymnastics | Racquetball, Indoor cricket, Floorball | Teqball, Headis
+
+Name a sport involving animals.
+Horse racing, Polo, Rodeo | Butterfly stroke=Butterfly | Dressage, Show jumping, Greyhound racing | Falconry, Dog agility, Camel racing | Sled dog racing, Skijoring, Pigeon racing | Buzkashi, Snail racing
+
+Name an activity you'd do at an adventure park or on an adventure holiday.
+Zip line, Climbing, Rafting | Sunbathing | Bungee jumping, Paintball, Kayaking | Abseiling, Canyoning, Skydiving | Zorbing, Coasteering, Via ferrata | Highlining, Volcano boarding
+
+Name something a sports fan brings or wears to a match.
+Jersey, Scarf, Hat | Opinions | Flag, Face paint, Foam finger | Banner, Drum, Cowbell, Seat cushion | Vuvuzela, Rattle, Flare | Cheesehead, Thundersticks
+
+Name a sport that uses a target.
+Archery, Darts | Dodgeball | Shooting, Bowls, Curling | Biathlon, Golf, Axe throwing, Cornhole | Horseshoes, Clay pigeon, Boccia | Atlatl, Toad in the hole
+
+[Science & Math]
+Name a part of your body that keeps growing.
+Hair, Nails | Ego | Ears, Nose, Skin | Beard, Teeth roots, Liver | Eyebrows, Cuticles, Bone marrow | Lens of the eye, Toenail ridges
+
+Name something your body does without you thinking about it.
+Breathing, Blinking, Heartbeat | Thinking | Digestion, Sneezing, Sweating, Yawning | Shivering, Hiccups, Goosebumps | Pupil dilation, Swallowing, Healing | Peristalsis, Piloerection
+
+Name something that orbits.
+Moon, Earth, Satellite | Orbit gum=Gum | Planets, Space station, Comet | Asteroid, Telescope, Space junk | Exoplanet, Binary star, Electron | Trojan asteroid, Quasi-moon
+
+Name a force or thing you can't see but can feel.
+Wind, Gravity, Heat | Love | Magnetism, Sound, Electricity | Friction, Pressure, Cold, Vibration | Static, Radiation, Inertia | Coriolis force, Casimir force
+
+Name something that expands when heated.
+Air, Metal, Balloon | Waistline | Water, Popcorn, Bread | Mercury, Bridge joints, Railway tracks | Bimetallic strip, Thermometer liquid | Nitinol spring, Wax motor
+
+Name a source of renewable energy.
+Solar, Wind, Water | Coffee | Hydroelectric, Geothermal, Biomass | Tidal, Wave, Wood | Biogas, Ethanol, Green hydrogen | Osmotic power, Kinetic floor tiles
+
+Name an invention used in hospitals to see or monitor the body.
+X-ray, Stethoscope, Thermometer | Mirror | MRI, Ultrasound, CT scanner | ECG, Endoscope, Pulse oximeter | EEG, PET scanner, Capnograph | Gamma camera, Ballistocardiograph
+
+Name something that dissolves in water.
+Sugar, Salt | A witch | Coffee, Aspirin, Soap | Bath bomb, Baking soda, Candy floss | Epsom salt, Citric acid, Laundry pod | Catgut stitches, Urea
+
+Name a number that's considered lucky or unlucky.
+Seven, Thirteen, Four | Zero | Eight, Three, Nine | 666, Seventeen, Eleven | 39, 888, 26 | 191, 87
+
+Name something studied by scientists that lives only under a microscope.
+Bacteria, Viruses, Cells | Microscope slide=Slide | Amoeba, Plankton, Yeast | Paramecium, Algae, Dust mites | Rotifer, Diatom, Euglena | Stentor, Volvox
+
+[Animals & Nature]
+Name an animal that's known for being slow.
+Sloth, Snail, Tortoise | Internet Explorer | Turtle, Slug, Koala | Manatee, Slow loris, Starfish | Seahorse, Gila monster, Greenland shark | American woodcock, Banana slug
+
+Name an animal that's known for being smart.
+Dolphin, Chimpanzee, Elephant | Human | Crow, Pig, Octopus, Dog | Parrot, Raven, Orca, Rat | Raccoon, Magpie, Bee | Portia spider, Cleaner wrasse
+
+Name an animal that changes its appearance.
+Chameleon, Butterfly, Frog | Makeover human=Human | Octopus, Snake, Cuttlefish | Arctic fox, Stoat, Flounder | Ptarmigan, Snowshoe hare, Axolotl | Golden tortoise beetle, Mimic octopus
+
+Name something that grows on a tree but isn't a leaf.
+Apple, Branch, Fruit | Money | Bark, Nuts, Flowers, Moss | Pinecone, Sap, Acorn, Mistletoe | Gall, Burl, Lichen, Catkin | Witch's broom, Epiphyte
+
+Name an animal that hunts in a group.
+Wolf, Lion, Orca | Human | Hyena, Dolphin, African wild dog | Piranha, Chimpanzee, Ant, Pelican | Harris's hawk, Meerkat, Dhole | Goatfish, Social spider
+
+Name a bird you might see in a city.
+Pigeon, Sparrow, Crow | Angry Bird=Angry Birds | Seagull, Robin, Starling, Magpie | Peregrine falcon, Swift, Blackbird | Ring-necked parakeet, Ibis, Cockatoo | Black redstart, Nighthawk
+
+Name a natural thing that can be dangerous to hikers.
+Bear, Snake, Cliff | Boredom | Lightning, River, Poison ivy, Fog | Avalanche, Heat, Ticks, Rockfall | Quicksand, Giant hogweed, Flash flood | Widowmaker branch, Gympie-gympie
+
+Name an animal that carries its home or bed with it or builds one.
+Snail, Turtle, Bird | Camper van owner=Human | Beaver, Hermit crab, Bee, Spider | Termite, Weaver bird, Ant, Squirrel | Caddisfly larva, Trapdoor spider, Bowerbird | Larvacean, Tailorbird
+
+[Books & Language]
+Name a word that's also a name.
+Rose, Will, Grace | Name | Mark, Hope, Summer, Jack | Frank, Bill, Art, April | Sue, Dawn, Chase, Wade | Clement, Ernest
+
+Name a word people often misspell.
+Necessary, Definitely, Separate | Misspell | Embarrass, Accommodate, Receive | Rhythm, Conscience, Occurrence | Liaison, Millennium, Fluorescent | Supersede, Desiccate
+
+Name a children's book character.
+The Very Hungry Caterpillar, Winnie the Pooh | Reader | The Gruffalo, Paddington, Matilda | Peter Rabbit, Curious George, The Cat in the Hat | Babar, Madeline, Elmer | Orlando the Marmalade Cat, Mog
+
+Name a way to say yes without saying "yes".
+Yeah, Sure, OK | Nod | Absolutely, Yep, Definitely | Aye, Of course, Totally | Roger, Affirmative, Indeed | Righto, Yea
+
+Name a word that describes a sound.
+Bang, Buzz, Crash | Silent | Pop, Sizzle, Splash, Boom | Clink, Rustle, Thud, Creak | Plink, Whoosh, Gurgle | Susurrus, Tintinnabulation
+
+Name a book most people have to read at school.
+Romeo and Juliet, To Kill a Mockingbird | Textbook | Of Mice and Men, Animal Farm, Macbeth | Lord of the Flies, The Great Gatsby | The Crucible, An Inspector Calls, Night | A Separate Peace, Kes
+
+Name a type of punctuation or mark that people use wrongly.
+Apostrophe, Comma | Question mark | Semicolon, Quotation marks, Colon | Hyphen, Ellipsis, Exclamation mark | Em dash, Brackets, Full stop | Interrobang, Guillemets
+
+Name a word for something very big.
+Huge, Giant, Massive | Big | Enormous, Gigantic, Colossal | Immense, Mammoth, Vast | Gargantuan, Titanic, Humongous | Brobdingnagian, Elephantine
+
+[History & Mythology]
+Name something you'd find in an ancient Egyptian tomb.
+Mummy, Gold, Sarcophagus | Archaeologist | Hieroglyphs, Jars, Scarab, Treasure | Canopic jars, Amulets, Shabti, Chariot | Board game, Model boats, Mummified cats | False door, Serdab
+
+Name something a knight would use or wear.
+Sword, Armor, Shield | Night light | Helmet, Horse, Lance | Chainmail, Mace, Gauntlet | Visor, Tabard, Spurs | Sabaton, Couter
+
+Name a historical event people wish they could have witnessed.
+Moon landing, Building the pyramids | Big Bang | Fall of the Berlin Wall, Woodstock | Signing of the Declaration of Independence, First flight | Coronation of Charlemagne, Gettysburg Address | Eruption of Thera, Great Exhibition
+
+Name a creature that's half one thing and half another.
+Mermaid, Centaur | Mule | Minotaur, Werewolf, Sphinx | Griffin, Faun, Harpy, Pegasus | Chimera, Hippocampus, Manticore | Peryton, Lamassu
