@@ -287,6 +287,16 @@ export function HomePage({ onConnectionStatus }: { onConnectionStatus?: (status:
                       </button>
                     )}
                   </div>
+                ) : room.confirm ? (
+                  <div className="answered-state" role="group" aria-label="Confirm your answer">
+                    <p>You typed “{room.confirm.typed}”. Did you mean <strong>{room.confirm.answer}</strong>?</p>
+                    <button type="button" autoFocus className="primary-button" onClick={() => send({ type: "game.confirm", code: room.code, accept: true })}>
+                      Yes, use it
+                    </button>
+                    <button type="button" className="secondary-button" onClick={() => send({ type: "game.confirm", code: room.code, accept: false })}>
+                      No, change it
+                    </button>
+                  </div>
                 ) : me?.checking ? (
                   <div className="answered-state">
                     <strong>Checking with web sources…</strong>
