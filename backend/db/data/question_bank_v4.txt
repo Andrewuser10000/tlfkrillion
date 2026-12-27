@@ -615,3 +615,304 @@ Moon landing, Building the pyramids | Big Bang | Fall of the Berlin Wall, Woodst
 
 Name a creature that's half one thing and half another.
 Mermaid, Centaur | Mule | Minotaur, Werewolf, Sphinx | Griffin, Faun, Harpy, Pegasus | Chimera, Hippocampus, Manticore | Peryton, Lamassu
+
+[Minecraft]
+Name a yellow block or item in Minecraft.
+Gold Ingot, Sponge, Hay Bale | Sunflower | Dandelion, Glowstone, Yellow Wool | Honeycomb Block, Ochre Froglight | Bamboo Block, Golden Dandelion | Sulfur
+
+Name an orange block or item in Minecraft.
+Pumpkin, Carrot, Orange Wool | Lava | Jack o'Lantern, Copper Block, Terracotta | Orange Tulip, Acacia Planks | Torchflower, Open Eyeblossom | Resin Block
+
+Name a purple block or item in Minecraft.
+Obsidian, Amethyst, Purpur | Nether Portal | Chorus Fruit, Shulker Box, Purple Wool | Allium, Mycelium | Crying Obsidian, Popped Chorus Fruit | Lilac
+
+Name a pink block or item in Minecraft.
+Pink Wool, Porkchop, Cherry Leaves | Pig Spawn Egg | Pink Petals, Peony, Pink Tulip | Brain Coral, Cherry Sapling | Pearlescent Froglight, Pink Terracotta | Cactus Flower
+
+Name a brown block or item in Minecraft.
+Dirt, Oak Log, Leather | Cocoa Beans | Mud, Brown Mushroom, Brown Wool | Soul Soil, Spruce Planks | Podzol, Rooted Dirt | Brown Egg
+
+Name a gray block or item in Minecraft.
+Stone, Iron Ingot, Gravel | Gray Dye | Andesite, Cobblestone, Flint | Clay, Tuff, Anvil | Deepslate, Cauldron | Heavy Core
+
+Name a mob that starts with B in Minecraft.
+Bee, Bat, Blaze | Baby Zombie | Breeze, Bogged | Brown Mooshroom | Baby Turtle | Baby Nautilus
+
+Name a mob that starts with G in Minecraft.
+Ghast, Goat, Guardian | Giant | Glow Squid | Ghastling | Ghast Jockey | Green Sheep
+
+Name a mob that starts with H in Minecraft.
+Horse, Husk, Hoglin | Horse Jockey | Happy Ghast | Baby Horse | Husk Zombie | Baby Hoglin
+
+Name a mob that starts with Z in Minecraft.
+Zombie, Zombie Villager | Zombie Jockey | Zoglin, Zombified Piglin | Zombie Horse | Zombie Nautilus | Zombie Camel
+
+Name a mob that starts with E in Minecraft.
+Enderman, Ender Dragon | Egg | Endermite, Evoker | Elder Guardian | Evocation Illager | Exploding Creeper
+
+Name a block that starts with C in Minecraft.
+Cobblestone, Chest, Crafting Table | Creeper Head | Cactus, Cauldron, Clay | Composter, Calcite, Candle | Cartography Table, Crafter | Chiseled Tuff Bricks, Conduit
+
+Name a block that starts with D in Minecraft.
+Dirt, Diamond Block, Deepslate | Door | Diorite, Dispenser, Dropper | Daylight Detector, Dripstone Block | Dragon Egg, Dried Kelp Block | Decorated Pot, Dried Ghast
+
+Name a block that starts with G in Minecraft.
+Glass, Grass Block, Gravel | Ghast | Glowstone, Granite | Grindstone, Gold Block | Glazed Terracotta, Glow Lichen | Gilded Blackstone
+
+Name a block that starts with O in Minecraft.
+Obsidian, Oak Log | Ore | Observer, Oak Planks | Orange Wool, Ochre Froglight | Oxidized Copper | Open Eyeblossom
+
+Name a block that starts with P in Minecraft.
+Piston, Pumpkin | Portal | Prismarine, Podzol, Purpur Block | Packed Ice, Pressure Plate | Powder Snow, Pointed Dripstone | Pale Hanging Moss
+
+Name a block that starts with R in Minecraft.
+Redstone Block, Rail | Rose | Red Sand, Repeater | Respawn Anchor, Rooted Dirt | Reinforced Deepslate | Resin Clump
+
+Name a block that starts with M in Minecraft.
+Magma Block, Melon | Minecart | Mossy Cobblestone, Mycelium | Mud Bricks, Moss Block | Mangrove Roots, Muddy Mangrove Roots | Monster Spawner
+
+Name a block that starts with L in Minecraft.
+Lava, Ladder, Lantern | Leather | Leaves, Lectern, Loom | Lodestone, Lapis Block | Lightning Rod | Large Amethyst Bud
+
+Name an item that starts with A in Minecraft.
+Apple, Arrow | Air | Amethyst Shard, Axe, Armor Stand | Anvil | Armadillo Scute | Angler Pottery Sherd
+
+Name an item that starts with B in Minecraft.
+Bread, Bow, Bucket | Bed | Bone, Book, Boat | Blaze Rod, Bundle | Brush, Breeze Rod | Brick
+
+Name an item that starts with D in Minecraft.
+Diamond, Door | Dirt | Diamond Sword, Dried Kelp | Dragon's Breath | Disc Fragment | Debug Stick
+
+Name an item that starts with E in Minecraft.
+Emerald, Egg, Elytra | End Portal | Ender Pearl, Eye of Ender | Enchanted Book | Echo Shard | Exposed Copper Lantern
+
+Name an item that starts with F in Minecraft.
+Flint, Fishing Rod | Fire | Flint and Steel, Feather | Firework Rocket, Fire Charge | Fermented Spider Eye | Filled Map
+
+Name an item that starts with S in Minecraft.
+Sword, Stick, Shield | Stone | String, Saddle, Shears | Snowball, Spyglass | Shulker Shell, Spear | Sniffer Egg
+
+Name a mob found in a desert in Minecraft.
+Husk, Camel, Rabbit | Cactus | Skeleton, Zombie, Spider | Creeper, Enderman | Parched, Camel Husk | Villager
+
+Name a mob found in a jungle in Minecraft.
+Parrot, Panda, Ocelot | Jungle Villager | Chicken, Zombie | Creeper, Spider | Skeleton | Pig
+
+Name a mob found in a swamp in Minecraft.
+Frog, Slime, Witch | Shrek | Bogged, Zombie | Tadpole, Creeper | Enderman | Villager
+
+Name a mob found in the ocean in Minecraft.
+Cod, Squid, Drowned | Boat | Dolphin, Turtle, Guardian | Salmon, Pufferfish, Tropical Fish | Elder Guardian, Glow Squid | Nautilus
+
+Name a mob found in snowy places in Minecraft.
+Polar Bear, Stray, Snow Golem | Snowman | Wolf, Rabbit | Fox, Goat | Skeleton | Creeper
+
+Name a mob found in a woodland mansion in Minecraft.
+Vindicator, Evoker | Butler | Allay | Vex | Spider | Zombie
+
+Name a mob found in an ocean monument in Minecraft.
+Guardian, Elder Guardian | Sponge | Drowned | Cod, Squid | Glow Squid | Salmon
+
+Name something you might find in an End City in Minecraft.
+Elytra, Shulker | Ender Dragon | Diamond Armour, Purpur, End Rod | Ender Chest, Dragon Head | Brewing Stand, Item Frame | Spire Armour Trim
+
+Name something you might find in an Ancient City in Minecraft.
+Sculk, Warden, Chest | Silence | Echo Shard, Soul Lantern | Disc Fragment, Swift Sneak Book | Reinforced Deepslate, Candles | Ward Armour Trim
+
+Name something you might find in a shipwreck in Minecraft.
+Chest, Treasure Map | Ship | Emerald, Iron, Paper | Suspicious Stew, Moss Block | Bamboo, Coast Armour Trim | Potato
+
+Name something you might find in a bastion in Minecraft.
+Piglin, Gold Block | Gold rush | Piglin Brute, Hoglin | Netherite Upgrade Template, Ancient Debris | Pigstep Disc, Chain | Snout Armour Trim
+
+Name something you might find in a stronghold in Minecraft.
+End Portal, Silverfish | Ender Dragon | Library, Cobweb, Iron Bars | Ender Pearl, Cracked Stone Bricks | Silverfish Spawner | Eye Armour Trim
+
+Name something you might find in a mineshaft in Minecraft.
+Rails, Cobweb, Chest Minecart | Miner | Cave Spider, Planks, Torches | Fences, Name Tag | Golden Apple, Melon Seeds | Glow Berries
+
+Name something you might find in a desert pyramid in Minecraft.
+TNT, Chests, Sand | Mummy | Pressure Plate, Bones, Gold | Rotten Flesh, Terracotta | Suspicious Sand, Dune Armour Trim | Archer Pottery Sherd
+
+Name something a zombie can drop in Minecraft.
+Rotten Flesh | Its head | Iron Ingot, Carrot, Potato | Iron Sword, Iron Shovel | Zombie Head | Copper Ingot
+
+Name something a skeleton can drop in Minecraft.
+Bone, Arrow | Music Disc | Bow | Skeleton Skull | Armour, Experience | Enchanted Bow
+
+Name something you get from a sheep in Minecraft.
+Wool, Mutton | Sweater | Cooked Mutton | Dyed Wool | Experience | Baby Sheep
+
+Name something you get from a cow in Minecraft.
+Beef, Leather, Milk | Cheese | Steak | Experience | Calf | Mushroom Stew
+
+Name a way to get string in Minecraft.
+Killing spiders, Cobwebs | String theory | Loot chests, Cave spiders | Fishing, Striders | Cat gifts | Piglin bartering
+
+Name a way to get gunpowder in Minecraft.
+Creepers | A gun shop | Ghasts, Chests | Witches | Desert temples | Wandering Trader
+
+Name a way to get leather in Minecraft.
+Cows, Horses | Rabbit Hide | Llamas, Mooshrooms | Hoglins, Donkeys, Mules | Fishing, Chests | Piglin bartering
+
+Name a way to get food in Minecraft.
+Farming, Hunting, Fishing | Cheating | Villager trading, Chests | Breeding animals, Foraging | Suspicious Stew | Fox drops
+
+Name an enchantment you'd put on boots in Minecraft.
+Feather Falling, Protection | Sharp Boots | Depth Strider, Frost Walker, Soul Speed | Unbreaking, Mending, Thorns | Fire Protection, Blast Protection | Curse of Binding, Projectile Protection
+
+Name an enchantment you'd put on a helmet in Minecraft.
+Protection, Respiration | Head start | Aqua Affinity, Unbreaking | Mending, Thorns | Fire Protection, Blast Protection | Curse of Binding, Projectile Protection
+
+Name an enchantment you'd put on a fishing rod in Minecraft.
+Luck of the Sea, Lure | Fishing | Unbreaking | Mending | Curse of Vanishing | Lure III
+
+Name something a librarian villager might sell in Minecraft.
+Enchanted Book | Knowledge | Bookshelf, Lantern | Glass, Clock, Compass | Name Tag | Yellow Candle
+
+Name something a cleric villager might sell in Minecraft.
+Ender Pearl, Redstone | Holy water | Lapis Lazuli, Glowstone | Bottle o' Enchanting | Rabbit's Foot | Nether Wart
+
+Name something a farmer villager might sell in Minecraft.
+Bread, Apple | Farm | Cookie, Pumpkin Pie | Cake, Golden Carrot | Suspicious Stew | Glistering Melon Slice
+
+Name something you can do with a water bucket in Minecraft.
+Put out fire, Save a fall | Drink it | Farm crops, Make obsidian | Move items, Scare Endermen | Make cobblestone generator, Soak Sponge | Make Concrete
+
+Name something you can do with a lava bucket in Minecraft.
+Burn things, Fuel a furnace | Bathe | Make obsidian, Light up | Trap mobs, Build a portal | Cobblestone generator, Trash bin | Fill a cauldron
+
+Name something you can do with shears in Minecraft.
+Shear sheep | Cut hair | Collect leaves, Cut cobwebs | Harvest honeycomb, Carve pumpkins | Disarm tripwire, Shear Mooshroom | Trim vines, Remove wolf armour
+
+Name something you can do with flint and steel in Minecraft.
+Light a fire, Light a Nether portal | Cook | Ignite TNT, Burn wool | Light a campfire, Light candles | Ignite a Creeper | Relight soul fire
+
+Name something you can do with a boat in Minecraft.
+Travel on water, Cross oceans | Cook it | Trap mobs, Move villagers | Ice boat racing, Break a fall | Use as fuel, Carry a chest | Leash it
+
+Name something you can use a lead on in Minecraft.
+Horse, Cow, Sheep | A dog walker | Pig, Llama, Dolphin | Boat, Fence | Happy Ghast, Sniffer | Allay
+
+Name something you can use honeycomb on in Minecraft.
+Copper | Toast | Signs | Candles, Beehive | Hanging Signs | Lightning Rod, Copper Golem
+
+Name an item crafted with diamonds in Minecraft.
+Diamond Sword, Pickaxe | Diamond Ore | Armour, Axe, Enchanting Table | Jukebox, Diamond Block | Diamond Hoe, Diamond Horse Armour | Firework Star
+
+Name an item crafted with copper in Minecraft.
+Copper Block, Spyglass | Copper Ore | Lightning Rod, Brush | Copper Armour, Copper Tools | Copper Chest, Copper Lantern | Copper Grate, Copper Bulb
+
+Name an item crafted with leather in Minecraft.
+Armour, Book | Cow | Item Frame, Saddle | Leather Horse Armour | Writable Book | Enchanted Book
+
+Name an item crafted with glass in Minecraft.
+Glass Pane, Glass Bottle | Sand | Beacon, Daylight Detector | Light Gray Stained Glass | Tinted Glass, End Crystal | Stained Glass Pane
+
+Name an item crafted with cobblestone or stone in Minecraft.
+Furnace, Stone Tools | Stonecutter | Lever, Piston, Dispenser | Dropper, Observer, Brewing Stand | Smoker, Blast Furnace | Lodestone
+
+Name an item crafted with planks in Minecraft.
+Crafting Table, Sticks | Wood | Chest, Door, Boat | Bowl, Barrel, Shield | Loom, Fletching Table, Note Block | Chiseled Bookshelf, Shelf
+
+Name an item crafted with coal or charcoal in Minecraft.
+Torch, Block of Coal | Coal Ore | Campfire, Fire Charge | Soul Torch | Soul Campfire | Copper Torch
+
+Name a Nether block in Minecraft.
+Netherrack, Soul Sand, Glowstone | Nether Star | Nether Bricks, Magma Block, Basalt | Blackstone, Nylium, Quartz Ore | Ancient Debris, Shroomlight | Weeping Vines
+
+Name an ocean block or plant in Minecraft.
+Water, Sand, Kelp | Boat | Seagrass, Coral, Gravel | Prismarine, Sea Lantern, Sponge | Sea Pickle, Magma Block | Bubble Column
+
+Name a plant in Minecraft.
+Grass, Wheat, Cactus | Creeper | Bamboo, Fern, Vines | Azalea, Kelp, Dead Bush | Spore Blossom, Big Dripleaf | Firefly Bush, Leaf Litter
+
+Name a type of door or gate in Minecraft.
+Oak Door, Iron Door | Nether Portal | Fence Gate, Trapdoor | Copper Door, Spruce Door | Bamboo Door, Crimson Door | Pale Oak Door
+
+Name a type of fence or wall in Minecraft.
+Oak Fence, Cobblestone Wall | Great Wall | Nether Brick Fence, Stone Brick Wall | Bamboo Fence, Sandstone Wall | Blackstone Wall, Mud Brick Wall | Resin Brick Wall
+
+Name a type of slab or stairs in Minecraft.
+Oak Slab, Stone Stairs | Staircase | Cobblestone Slab, Brick Stairs | Quartz Slab, Purpur Stairs | Prismarine Stairs, Tuff Slab | Resin Brick Slab
+
+Name a type of sapling or thing that grows into a tree in Minecraft.
+Oak Sapling, Spruce Sapling | Stick | Birch, Jungle, Acacia Sapling | Cherry Sapling, Dark Oak Sapling | Mangrove Propagule, Azalea | Nether Fungus, Pale Oak Sapling
+
+Name a type of boat or raft in Minecraft.
+Oak Boat, Chest Boat | Gravy boat | Bamboo Raft, Spruce Boat | Cherry Boat, Mangrove Boat | Pale Oak Boat | Bamboo Chest Raft
+
+Name a type of horse armour or wolf gear in Minecraft.
+Diamond Horse Armour, Wolf Armour | Saddle | Iron Horse Armour, Gold Horse Armour | Leather Horse Armour | Copper Horse Armour | Netherite Horse Armour
+
+Name a type of arrow or projectile in Minecraft.
+Arrow, Snowball | Words | Egg, Trident, Spectral Arrow | Tipped Arrow, Wind Charge | Fireball, Shulker Bullet | Llama Spit, Wither Skull
+
+Name something a mob shoots or throws at you in Minecraft.
+Arrows, Fireballs | Insults | Trident, Potions | Shulker Bullet, Wither Skulls | Wind Charges, Llama Spit | Dragon Breath
+
+Name a mob that gives you a bad effect in Minecraft.
+Witch, Cave Spider | Creeper | Wither Skeleton, Husk | Elder Guardian, Warden | Stray, Bogged, Shulker | Parched, Pufferfish
+
+Name a mob that burns in daylight in Minecraft.
+Zombie, Skeleton | Vampire | Drowned, Phantom | Stray, Zombie Villager | Zombie Horse | Bogged
+
+Name a mob that is immune to fire or lava in Minecraft.
+Blaze, Ghast, Strider | Fireman | Magma Cube, Wither Skeleton | Zombified Piglin, Wither | Zoglin, Ender Dragon | Warden, Vex
+
+Name a mob that can climb or jump well in Minecraft.
+Spider, Goat | Ladder | Cave Spider, Frog | Rabbit, Horse | Magma Cube, Slime | Breeze, Camel
+
+Name a mob you can breed in Minecraft.
+Cow, Sheep, Pig, Chicken | Player | Horse, Wolf, Cat, Villager | Fox, Panda, Bee, Rabbit | Strider, Hoglin, Axolotl, Goat | Sniffer, Armadillo, Nautilus
+
+Name something you might find in a village chest in Minecraft.
+Bread, Emerald, Apple | Villager's pockets | Iron Ingot, Potato, Carrot | Saddle, Obsidian | Cactus, Leather Armour | Bundle
+
+Name something you might find in a dungeon in Minecraft.
+Spawner, Chest, Mossy Cobblestone | Prison bars | Saddle, Name Tag, Music Disc | Bread, String, Bucket | Golden Apple, Horse Armour | Enchanted Golden Apple
+
+Name something you might find in a jungle temple in Minecraft.
+Chest, Lever, Tripwire | Tarzan | Dispenser, Arrows, Vines | Bamboo, Sticky Piston | Mossy Cobblestone, Redstone | Wild Armour Trim
+
+Name something you might find in an igloo in Minecraft.
+Bed, Furnace | Penguin | Crafting Table, Carpet | Brewing Stand, Cauldron | Villager, Zombie Villager | Splash Potion of Weakness
+
+Name something you might find in a swamp hut in Minecraft.
+Witch, Cauldron | Shrek | Black Cat, Crafting Table | Flower Pot | Red Mushroom | Potted Mushroom
+
+Name something you might find at a pillager outpost in Minecraft.
+Pillagers, Crossbow | Flag | Ominous Banner, Iron Golem | Cage, Allay, Tents | Goat Horn, Dark Oak Log | Sentry Armour Trim
+
+Name something you might find in trial chambers in Minecraft.
+Trial Spawner, Vault | Courtroom | Breeze, Trial Key | Copper, Decorated Pots | Heavy Core, Wind Charge | Flow Armour Trim
+
+Name something you might find in a ruined portal in Minecraft.
+Obsidian, Chest | A working portal | Crying Obsidian, Gold Block, Netherrack | Flint and Steel, Lava | Golden Apple, Fire Charge | Bell
+
+Name a way to get wool in Minecraft.
+Shear sheep, Kill sheep | Steel wool | Craft from string | Village chests, Trading with shepherds | Pillager outposts | Ancient City chests
+
+Name a way to get emeralds in Minecraft.
+Trade with villagers, Mine emerald ore | Money | Loot chests | Raids, Selling crops | Vindicator drops, Evoker drops | Buried treasure
+
+Name a way to get obsidian in Minecraft.
+Water on lava, Mine it | Ask nicely | Ruined portals, The End pillars | Piglin bartering | Village chests | Bastion chests
+
+Name something you can put in a flower pot in Minecraft.
+Poppy, Dandelion | Dirt | Cactus, Sapling, Fern | Bamboo, Mushroom, Dead Bush | Azalea, Wither Rose | Mangrove Propagule
+
+Name something you can put in an item frame in Minecraft.
+Map, Sword | Another item frame | Clock, Compass, Diamond | Mob Head, Food | Written Book, Trim | Debug Stick
+
+Name something you can put on an armor stand in Minecraft.
+Helmet, Chestplate, Boots | A person | Leggings, Elytra | Mob Head, Carved Pumpkin | Shield, Sword | Player Head
+
+Name something you can put in a brewing stand in Minecraft.
+Water Bottle, Blaze Powder | Beer | Nether Wart, Glowstone, Redstone | Gunpowder, Dragon's Breath | Spider Eye, Ghast Tear | Slime Block, Breeze Rod
+
+Name something you can grow with bone meal in Minecraft.
+Wheat, Carrots, Trees | Your bones | Grass, Flowers, Saplings | Bamboo, Kelp, Moss | Glow Berries, Cocoa | Pitcher Crop, Pale Hanging Moss
+
+Name something you can grow without light in Minecraft.
+Mushrooms | Your beard | Glow Berries, Nether Wart | Sugar Cane, Cactus | Chorus Plant, Kelp | Amethyst Buds
