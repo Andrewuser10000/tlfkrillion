@@ -18,7 +18,7 @@ PACK_V1 = Path(__file__).with_name("data") / "question_bank_v1.txt"
 PACK_V2 = PACK_V1.with_name("question_bank_v2.txt")
 PACK_V3 = PACK_V1.with_name("question_bank_v3.txt")
 PACK_V4 = PACK_V1.with_name("question_bank_v4.txt")
-MIN_ANSWERS = 15
+MIN_ANSWERS = 0
 TIERS = ("plankton", "too_clever", "schooler", "rare", "deep_cut", "krillion")
 
 
