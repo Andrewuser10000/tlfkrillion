@@ -223,7 +223,7 @@ export function AdminPage() {
                   <h3>{question.prompt}</h3>
                   <p>
                     {question.category} · {question.answers.length} accepted answers {question.hint && "· hint included"} · AI {question.use_model ? "on" : "off"}
-                    {question.answers.length < 15 && " · Needs 15 answers to appear in play"}
+                    {question.answers.length < 0 && " · Needs 0 answers to appear in play"}
                   </p>
                 </div>
                 <div className="question-actions">
