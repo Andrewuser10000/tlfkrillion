@@ -379,6 +379,11 @@ async def test_room_host_and_guest_play_all_seven_prompts(client, create_user, a
     host_check = await host_ws.receive_json()
     assert next(player for player in guest_check["players"] if player["username"] == "guest")["checking"] is True
     assert next(player for player in host_check["players"] if player["username"] == "guest")["checking"] is True
+    guest_prompt = await guest_ws.receive_json()
+    host_prompt = await host_ws.receive_json()
+    assert guest_prompt["confirm"] == {"typed": "new accepted answer", "answer": "AI-verified answer"}
+    assert "confirm" not in host_prompt
+    await guest_ws.send_json({"type": "game.confirm", "code": code, "accept": True})
     guest_score = await guest_ws.receive_json()
     host_score = await host_ws.receive_json()
     assert next(player for player in guest_score["players"] if player["username"] == "guest")["score"] == 85
