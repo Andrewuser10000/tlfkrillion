@@ -284,3 +284,28 @@ async def test_login_removes_expired_refresh_sessions(client, create_user, auth_
 
     await login(client, "user", "user", auth_headers)
     assert await count_sessions(db) == 1
+
+@pytest.mark.asyncio
+async def test_player_can_change_own_password(client, create_user, auth_headers) -> None:
+    await create_user("reef-diver", "old-password")
+    await login(client, "reef-diver", "old-password", auth_headers)
+    response = await client.post("/api/auth/change-password", json={"current_password": "old-password", "new_password": "new-password"}, headers=auth_headers)
+    assert response.status == 200
+    await login(client, "reef-diver", "new-password", auth_headers)
+
+
+@pytest.mark.asyncio
+async def test_shared_user_cannot_change_password(client, create_user, auth_headers) -> None:
+    await create_user("user", "user")
+    await login(client, "user", "user", auth_headers)
+    response = await client.post("/api/auth/change-password", json={"current_password": "user", "new_password": "new-password"}, headers=auth_headers)
+    assert response.status == 403
+
+
+@pytest.mark.asyncio
+async def test_change_password_requires_correct_current_password(client, create_user, auth_headers) -> None:
+    await create_user("reef-diver", "old-password")
+    await login(client, "reef-diver", "old-password", auth_headers)
+    response = await client.post("/api/auth/change-password", json={"current_password": "wrong-password", "new_password": "new-password"}, headers=auth_headers)
+    assert response.status == 401
+    await login(client, "reef-diver", "old-password", auth_headers)
