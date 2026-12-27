@@ -14,6 +14,7 @@ import { NotFoundPage } from "../pages/NotFoundPage";
 import { clearSavedRoomCode } from "../shared/gameSession";
 import type { SocketStatus } from "../shared/socket";
 import { ProfilePage } from "../pages/ProfilePage";
+import { ChangePasswordPage } from "../pages/ChangePasswordPage";
 import "./navigation.css";
 
 function Layout({ children, status }: { children: React.ReactNode; status: SocketStatus }) {
@@ -45,6 +46,11 @@ function Layout({ children, status }: { children: React.ReactNode; status: Socke
             <NavLink to="/" onClick={() => setMenuOpen(false)}>{user ? "Dive" : "Home"}</NavLink>
             {user ? (
               <>
+                {user.username.toLowerCase() !== "user" && (
+                  <NavLink to="/change-password" onClick={() => setMenuOpen(false)}>
+                    Change Player Password
+                  </NavLink>
+                )}
                 {user.is_admin && (
                   <NavLink to="/admin" onClick={() => setMenuOpen(false)}>
                     Questions
@@ -97,6 +103,7 @@ export function App() {
         <Route path="/login" element={<LoginPage key="login" />} />
         <Route path="/register" element={<LoginPage key="register" signup />} />
         <Route path="/profile" element={<ProfilePage />} />
+        <Route path="/change-password" element={<ChangePasswordPage />} />
         <Route
           path="/admin"
           element={
