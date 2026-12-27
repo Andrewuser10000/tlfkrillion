@@ -20,7 +20,7 @@ import aiosqlite
 from backend.db.game_questions import add_verified_answer, get_random_questions, list_playable_categories
 from backend.db.progression import player_stats, save_void_result, saved_result, settle
 from backend.game.answer_checker import AnswerCheckError, check_answer
-from backend.game.answer_match import find_answer
+from backend.game.answer_match import _normalize, find_answer
 from backend.game.matchmaking import RANKED_OPEN_SECONDS, RECONNECT_SECONDS, Matchmaking
 from backend.game.rewards import public_match_rewards, rank_for, skin_catalog
 from backend.ws.hub import WebSocketHub
@@ -102,6 +102,8 @@ class GameRooms:
             await self.start_room(user, payload.get("code"))
         elif action == "game.answer":
             await self.submit_answer(user, payload.get("code"), payload.get("answer"))
+        elif action == "game.confirm":
+            await self.confirm_answer(user, payload.get("code"), payload.get("accept") is True)
         elif action == "game.next":
             await self.next_round(user, payload.get("code"))
         elif action == "game.leave":
@@ -329,6 +331,7 @@ class GameRooms:
             await self._error(user["id"], "round_expired", "Time is up for this question.")
             return
         player["submitted"] = True
+        player["pending"] = None
         answer_text = raw_answer.strip()
         accepted = find_answer(answer_text, question["answers"])
         if accepted is None and not question.get("use_model", True):
@@ -367,32 +370,73 @@ class GameRooms:
                 await self._error(user["id"], "answer_not_accepted", "That answer was not confirmed by web search. Try another.")
                 return
 
-            question_id = question.get("id")
-            if isinstance(question_id, int):
-                lock = self.question_locks.setdefault(question_id, asyncio.Lock())
-                async with lock:
-                    saved_question = await add_verified_answer(
-                        self.db,
-                        question_id,
-                        result["canonical_answer"],
-                        answer_text,
-                        result["tier"],
-                    )
-                if saved_question is not None:
-                    question["answers"] = saved_question["answers"]
-            if room["status"] != "playing" or room["round"] != round_number or player["forfeited"]:
+            # Ask first if the AI's answer differs by more than case, accents or punctuation.
+            if _normalize(result["canonical_answer"]) != _normalize(answer_text):
+                player["pending"] = {"typed": answer_text, "result": result}
+                player["checking"] = False
+                self._resume_round_if_ready(room)
+                await self._broadcast(room)
                 return
-            accepted = next(
-                (
-                    candidate
-                    for candidate in question["answers"]
-                    if answer_text.casefold() == candidate["answer"].casefold()
-                    or any(answer_text.casefold() == alias.casefold() for alias in candidate.get("aliases", []))
-                ),
-                {"answer": result["canonical_answer"], "tier": result["tier"]},
-            )
-            if accepted not in question["answers"]:
-                question["answers"].append(accepted)
+            accepted = await self._save_verified(room, player, question, answer_text, result)
+            if accepted is None:
+                return
+        await self._score(room, player, question, accepted)
+
+    async def confirm_answer(self, user: dict[str, Any], raw_code: Any, accept: bool) -> None:
+        room = self._find_room(raw_code)
+        if room is None or room["status"] != "playing" or user["id"] not in room["players"]:
+            await self._error(user["id"], "game_not_active", "There is no active question for that room.")
+            return
+        player = room["players"][user["id"]]
+        pending = player.get("pending")
+        if pending is None or player["answered"] or player["forfeited"]:
+            await self._error(user["id"], "nothing_to_confirm", "There is no answer to confirm.")
+            return
+        if not room["paused"] and room["deadline"] is not None and time.time() >= room["deadline"]:
+            await self._error(user["id"], "round_expired", "Time is up for this question.")
+            return
+        player["pending"] = None
+        if not accept:
+            await self._broadcast(room)
+            return
+        question = room["questions"][room["round"]]
+        player["checking"] = True
+        self._pause_round(room)
+        accepted = await self._save_verified(room, player, question, pending["typed"], pending["result"])
+        if accepted is not None:
+            await self._score(room, player, question, accepted)
+
+    async def _save_verified(self, room, player, question, answer_text, result):
+        round_number = room["round"]
+        question_id = question.get("id")
+        if isinstance(question_id, int):
+            lock = self.question_locks.setdefault(question_id, asyncio.Lock())
+            async with lock:
+                saved_question = await add_verified_answer(
+                    self.db,
+                    question_id,
+                    result["canonical_answer"],
+                    answer_text,
+                    result["tier"],
+                )
+            if saved_question is not None:
+                question["answers"] = saved_question["answers"]
+        if room["status"] != "playing" or room["round"] != round_number or player["forfeited"]:
+            return None
+        accepted = next(
+            (
+                candidate
+                for candidate in question["answers"]
+                if answer_text.casefold() == candidate["answer"].casefold()
+                or any(answer_text.casefold() == alias.casefold() for alias in candidate.get("aliases", []))
+            ),
+            {"answer": result["canonical_answer"], "tier": result["tier"]},
+        )
+        if accepted not in question["answers"]:
+            question["answers"].append(accepted)
+        return accepted
+
+    async def _score(self, room, player, question, accepted) -> None:
         player["answered"] = True
         player["checking"] = False
         player["score"] += TIER_POINTS[accepted["tier"]]
@@ -481,7 +525,7 @@ class GameRooms:
         room["paused"] = False
         room["deadline"] = time.time() + ROUND_SECONDS
         for player in room["players"].values():
-            player.update({"answered": player["forfeited"], "checking": False, "submitted": False, "last_answer": None, "last_tier": None})
+            player.update({"answered": player["forfeited"], "checking": False, "submitted": False, "pending": None, "last_answer": None, "last_tier": None})
         room["timer"] = asyncio.create_task(self._round_timeout(room["code"], room["round"], ROUND_SECONDS))
         await self._broadcast(room)
 
@@ -501,6 +545,7 @@ class GameRooms:
                 player["unsubmitted_rounds"] += 1
             player["answered"] = True
             player["checking"] = False
+            player["pending"] = None
         await self._broadcast(room)
         self._schedule_advance(room)
 
@@ -571,7 +616,7 @@ class GameRooms:
         player = room["players"][user_id]
         if player["forfeited"]:
             return
-        player.update(forfeited=True, answered=True, checking=False)
+        player.update(forfeited=True, answered=True, checking=False, pending=None)
         contenders = [p for p in room["players"].values() if not p["forfeited"]]
         connected = [p for p in contenders if self.hub.count_for_user(p["id"])]
         if room["online"] == "ranked" or (len(contenders) <= 1 and (connected or not contenders)):
@@ -703,7 +748,11 @@ class GameRooms:
         for player_id in room["players"] if recipient is None else (recipient,):
             active = self._active_online(player_id)
             if active is room or (active is None and player_id not in self.matchmaking.entries):
-                await self.hub.send_to_user(player_id, snapshot)
+                pending = room["players"][player_id].get("pending")
+                message = snapshot
+                if pending:  # only the player who typed it may see it
+                    message = {**snapshot, "confirm": {"typed": pending["typed"], "answer": pending["result"]["canonical_answer"]}}
+                await self.hub.send_to_user(player_id, message)
 
     async def _error(self, user_id: int, code: str, message: str) -> None:
         await self.hub.send_to_user(user_id, {"type": "game.error", "code": code, "message": message})
