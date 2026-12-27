@@ -16,11 +16,11 @@ from aiohttp import web
 from backend.app_keys import DB, SETTINGS
 from backend.auth.access import require_user
 from backend.auth.accounts import create_player
-from backend.auth.passwords import verify_password
+from backend.auth.passwords import hash_password, verify_password
 from backend.auth.tokens import build_access_token, create_refresh_token_pair, hash_refresh_token
 from backend.config import Settings
 from backend.db.refresh_sessions import create_session, delete_expired_sessions, delete_session, get_session, rotate_session
-from backend.db.users import get_user_by_id, get_user_by_username, row_to_user
+from backend.db.users import get_user_by_id, get_user_by_username, row_to_user, set_user_password_and_admin
 from backend.http.json_api import AppError, ok, read_json
 from backend.http.middleware import require_allowed_origin
 
@@ -163,9 +163,34 @@ async def me(request: web.Request) -> web.Response:
     return ok({"user": row_to_user(user_row)})
 
 
+async def change_password(request: web.Request) -> web.Response:
+    require_allowed_origin(request)
+    user = require_user(request)
+    db = request.app[DB]
+    user_row = await get_user_by_id(db, user["id"])
+    if user_row is None:
+        raise AppError(401, "not_authenticated", "User does not exist.")
+    if user_row["username"].casefold() == "user":
+        raise AppError(403, "account_not_eligible", "The shared user account cannot change its password here.")
+
+    payload = await read_json(request)
+    current_password = payload.get("current_password")
+    new_password = payload.get("new_password")
+    if not isinstance(current_password, str) or not isinstance(new_password, str):
+        raise AppError(400, "bad_request", "Enter your current password and a new password.")
+    if not verify_password(user_row["password_hash"], current_password):
+        raise AppError(401, "invalid_credentials", "Your current password is incorrect.")
+    if len(new_password) < 8 or len(new_password) > 128:
+        raise AppError(400, "bad_request", "Your new password must be between 8 and 128 characters.")
+
+    await set_user_password_and_admin(db, user_row["id"], hash_password(new_password), bool(user_row["is_admin"]))
+    return ok({"password_changed": True})
+
+
 def setup_auth_routes(app: web.Application) -> None:
     app.router.add_post("/api/auth/register", register)
     app.router.add_post("/api/auth/login", login)
     app.router.add_post("/api/auth/refresh", refresh)
     app.router.add_post("/api/auth/logout", logout)
     app.router.add_post("/api/auth/me", me)
+    app.router.add_post("/api/auth/change-password", change_password)
