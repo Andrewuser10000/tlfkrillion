@@ -192,5 +192,464 @@ Serve, Forehand, Backhand, Volley | Drop shot, Lob | Smash=Overhead smash, Slice
 Name a trick in skateboarding.
 Ollie, Kickflip, Heelflip, Manual | Caveman | Shuvit=Shove-it, Pop shuvit=Pop shove-it, 360 flip=Tre flip, Boardslide, Nollie, Fakie ollie, Nose manual, 50-50 grind | Varial kickflip, Hardflip, Impossible=Ollie impossible, Pressure flip, Laser flip, Crooked grind, Smith grind, Feeble grind, Bluntslide | Casper flip, Hospital flip, Dolphin flip, No comply, Boneless, Wallride | Gazelle flip, Sal flip, Barley grind, Darkslide
 
+[Everyday Life]
+Name something red you'd find at home.
+Apple, Ketchup, Blanket | Red herring | Mug, Fire extinguisher, Pillow, Lipstick | Candle, Toolbox, Kettle, Book | Thimble, Sealing wax, Hot water bottle | Pincushion, Cinnabar box
+
+Name something blue you'd find at home.
+Jeans, Towel, Mug | The blues=Blues | Pen, Sofa, Plate, Toothbrush | Toilet cleaner, Bin, Vase, Sponge | Delftware, Ice pack, Chalk | Spirit level, Laundry bluing
+
+Name something white you'd find at home.
+Paper, Fridge, Milk | White lie | Toilet, Sheets, Walls, Salt | Bathtub, Soap, Radiator, Eggs | Chalk, Cotton buds, Mothballs | Doily, Pumice
+
+Name something black you'd find at home.
+TV, Phone, Remote | Black sheep | Frying pan, Cables, Shoes, Pepper | Router, Umbrella, Kettle, Bin bag | Vinyl record, Soy sauce, Piano | Jet brooch, Carbon paper
+
+Name something in a kitchen that gets hot.
+Oven, Stove, Kettle | Chef | Toaster, Microwave, Pan, Coffee maker | Dishwasher, Air fryer, Slow cooker | Waffle iron, Blowtorch, Rice cooker | Salamander, Sous vide bath
+
+Name something in a kitchen that's sharp.
+Knife, Scissors, Grater | Sharp cheddar | Peeler, Fork, Can lid, Blender blade | Mandoline, Skewer, Corkscrew | Zester, Cleaver, Pizza cutter | Larding needle, Oyster knife
+
+Name something in a kitchen made of wood.
+Spoon, Cutting board, Table | Woodlice | Rolling pin, Chopsticks, Chairs, Cupboards | Salad bowl, Knife block, Pepper mill | Honey dipper, Spatula, Bread bin | Spurtle, Butter pat
+
+Name a job that involves working at night.
+Nurse, Security guard, Police officer | Knight | Taxi driver, Baker, Bartender, DJ | Cleaner, Truck driver, Paramedic, Firefighter | Astronomer, Shelf stacker, Night porter | Lighthouse keeper, Bat surveyor
+
+Name a job that involves working with children.
+Teacher, Nanny, Babysitter | Goat farmer=Goatherd | Paediatrician, Coach, Childminder | Children's entertainer, Crossing guard, Librarian | Social worker, Camp counsellor, Au pair | Child psychologist, Toy tester
+
+Name a job that involves cutting things.
+Barber, Surgeon, Butcher | Film editor | Chef, Lumberjack, Tailor, Gardener | Carpenter, Hairdresser, Florist | Glazier, Jeweller, Sheep shearer | Lapidary, Topiarist
+
+Name a job that involves a lot of talking.
+Teacher, Lawyer, Salesperson | Ventriloquist | Politician, Radio host, Telemarketer | Tour guide, Therapist, News anchor | Auctioneer, Interpreter, Call centre agent | Town crier, Croupier
+
+Name something you'd see in a hospital.
+Doctor, Bed, Nurse | Patience | Wheelchair, Ambulance, Syringe | IV drip, Stretcher, Monitor, Gown | Bedpan, Defibrillator, Crash cart | Kidney dish, Sluice room
+
+Name something you'd see in a supermarket.
+Food, Trolley, Cashier | Market | Shelves, Checkout, Basket, Freezer | Self-checkout, Price tags, Security guard | Conveyor belt, Divider, Deli counter | Planogram, Lobster tank
+
+Name something you'd see at a train station.
+Train, Platform, Tickets | Training shoes=Trainers | Tracks, Timetable, Bench, Clock | Departure board, Barriers, Vending machine | Signal, Luggage, Conductor | Buffer stop, Split-flap display
+
+Name something you'd see at a zoo.
+Lion, Giraffe, Elephant | Zoologist | Cages, Gift shop, Penguins, Map | Zookeeper, Reptile house, Feeding time | Aviary, Enrichment toys, Petting area | Moat, Nocturnal house
+
+Name something you'd see on a farm that isn't an animal.
+Tractor, Barn, Hay | Farmer | Fence, Field, Silo, Crops | Scarecrow, Plough, Trough, Windmill | Combine harvester, Milking machine | Cattle grid, Baler
+
+Name something you'd take on a plane.
+Passport, Phone, Headphones | A seat | Book, Neck pillow, Snacks, Charger | Eye mask, Tablet, Gum, Jacket | Compression socks, Earplugs | Inflatable footrest, Universal bath plug
+
+Name something you shouldn't take on a plane.
+Knife, Gun, Liquids | Your problems | Scissors, Lighter, Fireworks | Aerosols, Matches, Spare batteries | Baseball bat, Gas canister, Bleach | Mercury thermometer, Snow globe
+
+Name a brand of car.
+Toyota, Ford, BMW | Hot Wheels | Honda, Audi, Mercedes-Benz, Tesla | Kia, Volvo, Mazda, Porsche, Jeep | Skoda, Alfa Romeo, Lancia, Dacia | Koenigsegg, Morgan
+
+Name a brand of shoe.
+Nike, Adidas, Converse | Horseshoe | Vans, Puma, Reebok, Dr. Martens | Crocs, Timberland, Clarks, Skechers | Birkenstock, Hoka, Salomon | Veja, Grenson
+
+Name a brand of watch.
+Rolex, Casio, Apple | Neighbourhood Watch | Omega, Seiko, Swatch, Cartier | Tag Heuer, Citizen, Fossil, Timex | Patek Philippe, Tissot, Longines | A. Lange and Söhne, Nomos
+
+Name a brand of soap or shampoo.
+Dove, Head and Shoulders | Soap opera | Pantene, Herbal Essences, L'Oréal, Nivea | Dettol, TRESemmé, Garnier, Aussie | Imperial Leather, Aveda, Pears | Wright's Coal Tar, Marseille
+
+Name an app with a mostly blue logo.
+Facebook, Telegram, Shazam | Blued | LinkedIn, Zoom, Skype, Twitter | PayPal, Venmo, Booking.com, Vimeo | Signal, Coinbase, Waze | Trello, Canva
+
+Name an app with a mostly green logo.
+WhatsApp, Spotify | Greenify | Duolingo, Messages, Phone, Robinhood | Deliveroo, Line, WeChat, Evernote | Xbox, Fiverr, Grab | Ecosia, Upwork
+
+Name something you do when you're bored.
+Watch TV, Scroll phone, Sleep | Yawn | Read, Play games, Snack, Draw | Clean, Walk, Call a friend, Doodle | Online shop, Twiddle thumbs, Puzzle | Count ceiling tiles, Whittle
+
+Name something you do when you're nervous.
+Bite nails, Sweat, Pace | Stay calm=Calm down | Fidget, Shake, Tap feet, Stutter | Laugh, Play with hair, Breathe deeply | Crack knuckles, Blush, Click a pen | Hum, Pick at a label
+
+Name something you do when you're cold.
+Shiver, Wear a jumper | Sneeze | Turn on the heating, Rub hands | Drink tea, Huddle, Jump around | Blow on hands, Light a fire, Get a blanket | Fill a hot water bottle, Flap arms
+
+Name a reason someone might call the police.
+Theft, Car crash, Break-in | To return a missed call=Missed call | Noise complaint, Assault, Missing person | Fraud, Vandalism, Suspicious activity | Stray animal, Lost property, Trespassing | Cattle on the road, Metal theft
+
+Name a reason someone might go to the dentist.
+Toothache, Check-up, Cavity | To work there=Work | Cleaning, Filling, Braces, Whitening | Chipped tooth, Wisdom teeth, Root canal | Gum disease, Crown, Dentures | Night guard, Tongue tie
+
+Name something that's soft.
+Pillow, Blanket, Cotton | Software | Teddy bear, Marshmallow, Cat, Sponge | Velvet, Silk, Fleece, Bread | Chamois, Moss, Putty | Eiderdown, Talc
+
+Name something that's heavy.
+Elephant, Car, Anvil | Heavy metal | Truck, Piano, Fridge, Rock | Dumbbell, Safe, Anchor, Wardrobe | Wrecking ball, Lead, Millstone | Osmium, Kettlebell
+
+Name something that's round.
+Ball, Wheel, Coin | Round of drinks | Plate, Clock, Orange, Ring | Button, Globe, Donut, Moon | Porthole, Manhole cover, Bagel | Roundel, Puffball
+
+Name something yellow you'd find at home.
+Banana, Lemon, Sponge | Yellow Pages | Butter, Rubber duck, Highlighter, Mustard | Cheese, Sticky notes, Pencil, Egg yolk | Rubber gloves, Turmeric, Tennis ball | Beeswax, Chamois
+
+[Geography]
+Name a country with the letter Z in its name.
+Brazil, New Zealand, Switzerland | Czechia | Zimbabwe, Zambia, Mozambique, Venezuela | Tanzania, Azerbaijan, Kazakhstan, Uzbekistan | Belize, Swaziland | Bosnia and Herzegovina, Kyrgyzstan
+
+Name a country with the letter K in its name.
+Kenya, United Kingdom, North Korea | Korea | Pakistan, South Korea, Denmark, Ukraine | Kuwait, Kazakhstan, Sri Lanka, Slovakia | Kyrgyzstan, Uzbekistan, Kiribati | Burkina Faso, Kosovo, Turkmenistan, Tajikistan
+
+Name a country with the letter V in its name.
+Vietnam, Venezuela, Vatican City | Cabo Verde=Cape Verde | Vanuatu, Slovakia, Slovenia | Bolivia, El Salvador, Latvia | Moldova, Tuvalu, Maldives | Ivory Coast, Saint Vincent and the Grenadines, Bosnia and Herzegovina
+
+Name a country with the letter J in its name.
+Japan, Jamaica | Jersey | Jordan | Fiji | Azerbaijan, Djibouti | Tajikistan
+
+Name a country whose name starts with B.
+Brazil, Belgium | Burma | Bangladesh, Bolivia, Bulgaria | Bahamas, Belarus, Botswana, Bahrain | Barbados, Belize, Benin, Brunei | Burundi, Bhutan, Burkina Faso, Bosnia and Herzegovina
+
+Name a country whose name starts with C.
+China, Canada | Czechoslovakia | Chile, Colombia, Cuba, Croatia | Cambodia, Cameroon, Costa Rica, Cyprus, Czechia | Chad, Central African Republic | Comoros, Cabo Verde, Congo
+
+Name a country whose name starts with M.
+Mexico, Morocco | Macedonia=North Macedonia | Malaysia, Mongolia, Madagascar, Malta | Monaco, Mali, Myanmar, Maldives | Malawi, Mauritius, Mozambique, Moldova, Montenegro | Mauritania, Micronesia, Marshall Islands
+
+Name a country whose name starts with P.
+Portugal, Peru, Poland | Persia | Pakistan, Philippines, Panama | Paraguay | Palestine, Papua New Guinea | Palau
+
+Name a capital city that starts with M.
+Madrid, Moscow | Monte Carlo | Manila, Mexico City, Montevideo | Muscat, Minsk, Monaco, Maputo | Managua, Malé, Mogadishu, Monrovia | Maseru, Mbabane, Malabo, Majuro, Moroni
+
+Name a capital city that starts with A.
+Athens, Amsterdam | Algiers | Ankara, Abu Dhabi, Addis Ababa | Amman, Accra, Abuja, Asunción | Astana, Ashgabat, Apia | Antananarivo, Asmara, Andorra la Vella
+
+Name a US state that borders Canada.
+Washington, Michigan, New York | Ohio | Maine, Montana, North Dakota, Minnesota, Alaska | Vermont, New Hampshire | Idaho | Pennsylvania
+
+Name a US state with a coastline on the Gulf.
+Florida, Texas | Mexico | Louisiana | Alabama | Mississippi | Gulf of Alaska=Alaska
+
+Name a city in France.
+Paris, Marseille, Lyon | French Lick | Nice, Toulouse, Bordeaux, Cannes | Nantes, Strasbourg, Lille, Montpellier | Dijon, Reims, Avignon, Grenoble | Limoges, Arras, Vichy
+
+Name a city in Italy.
+Rome, Venice, Milan | Vatican City | Florence, Naples, Pisa, Turin | Verona, Bologna, Genoa, Palermo | Siena, Bari, Padua, Parma | Matera, Lecce, Aosta
+
+Name a city in Spain.
+Madrid, Barcelona | Spanish Town | Seville, Valencia, Ibiza, Malaga | Bilbao, Granada, Toledo, Alicante | Salamanca, Zaragoza, Cordoba, Cadiz | Cuenca, Teruel
+
+Name a city in Australia.
+Sydney, Melbourne | Australia | Brisbane, Perth, Canberra, Adelaide | Gold Coast, Hobart, Darwin, Cairns | Newcastle, Geelong, Townsville | Wagga Wagga, Kalgoorlie
+
+Name a city in China.
+Beijing, Shanghai, Hong Kong | Chinatown | Shenzhen, Guangzhou, Wuhan, Chengdu | Xi'an, Nanjing, Chongqing, Hangzhou | Harbin, Tianjin, Suzhou, Kunming | Lhasa, Urumqi, Yiwu
+
+Name a country you could drive to from Germany without leaving land.
+France, Austria, Poland | East Germany | Italy, Spain, Netherlands, Belgium, Switzerland | Czechia, Hungary, Greece, Russia | China, Turkey, Portugal, Iran | India, Singapore, Vietnam
+
+Name a country whose flag is only red and white.
+Canada, Japan, Switzerland | England | Poland, Indonesia, Austria, Denmark | Monaco, Peru, Turkey | Latvia, Qatar, Bahrain, Singapore | Tonga, Georgia
+
+[Arts & Entertainment]
+Name a movie starring Tom Hanks.
+Forrest Gump, Cast Away, Toy Story | The Simpsons Movie | Big, Saving Private Ryan, The Terminal, The Green Mile | Philadelphia, Apollo 13, Sully, Captain Phillips | Splash, The Burbs, Road to Perdition | Joe Versus the Volcano, The Man with One Red Shoe
+
+Name a movie starring Leonardo DiCaprio.
+Titanic, Inception, The Wolf of Wall Street | Critters 3 | The Revenant, Shutter Island, Django Unchained | The Departed, Catch Me If You Can, The Great Gatsby | Blood Diamond, The Aviator, Body of Lies | Marvin's Room, Total Eclipse
+
+Name a movie starring Will Smith.
+Men in Black, I Am Legend, Aladdin | Fresh Prince | Bad Boys, Independence Day, Hitch, Ali | Hancock, I Robot, Enemy of the State, King Richard | Seven Pounds, Focus, Wild Wild West | Six Degrees of Separation, Where the Day Takes You
+
+Name a movie starring Margot Robbie.
+Barbie, The Wolf of Wall Street, Suicide Squad | Neighbours | I Tonya, Once Upon a Time in Hollywood, Babylon | Focus, The Legend of Tarzan, Bombshell | Mary Queen of Scots, Amsterdam, Z for Zachariah | Terminal, Dreamland
+
+Name a movie starring Dwayne Johnson.
+Jumanji, Moana, San Andreas | The Rock | Jungle Cruise, Rampage, Fast Five, Skyscraper | Central Intelligence, Hercules, The Scorpion King | Walking Tall, The Game Plan, Tooth Fairy | Southland Tales, Snitch
+
+Name a song by The Beatles.
+Hey Jude, Let It Be, Yesterday | Good Morning Good Morning | Help!, Yellow Submarine, Here Comes the Sun | Something, Come Together, Penny Lane, Blackbird | Norwegian Wood, Eleanor Rigby, Michelle | Only a Northern Song, Wild Honey Pie
+
+Name a song by Michael Jackson.
+Billie Jean, Thriller, Beat It | Ben | Bad, Smooth Criminal, Black or White | Man in the Mirror, Rock with You, Heal the World | Human Nature, Dirty Diana, Leave Me Alone | Liberian Girl, Morphine
+
+Name a song by ABBA.
+Dancing Queen, Mamma Mia, Waterloo | Money Money Money | Take a Chance on Me, Super Trouper, Gimme Gimme Gimme | The Winner Takes It All, SOS, Fernando | Chiquitita, Voulez-Vous, Angeleyes | The Visitors, Eagle
+
+Name a movie directed by Tim Burton.
+Edward Scissorhands, Beetlejuice, Corpse Bride | The Nightmare Before Christmas | Batman, Charlie and the Chocolate Factory, Alice in Wonderland | Big Fish, Sweeney Todd, Sleepy Hollow | Ed Wood, Mars Attacks, Frankenweenie | Vincent, Big Eyes
+
+Name a movie that came out in the 1990s.
+Titanic, The Lion King, The Matrix | Apollo 13 | Jurassic Park, Toy Story, Home Alone, Pulp Fiction | Fargo, Clueless, Se7en, Notting Hill | The Iron Giant, Gattaca, Heat | Safe, Dead Man
+
+Name a movie that came out in the 1980s.
+E.T., Back to the Future, Ghostbusters | The Eighties | Die Hard, Top Gun, The Breakfast Club | Beetlejuice, The Goonies, Big, Scarface | Labyrinth, They Live, Withnail and I | Repo Man, Local Hero
+
+Name a TV show that started in the 2000s.
+The Office, Lost, Breaking Bad | Recount | How I Met Your Mother, Dexter, Glee | The Wire, Heroes, Prison Break, Peep Show | Pushing Daisies, Arrested Development, Carnivàle | Wonderfalls, Nathan Barley
+
+Name a character from Family Guy.
+Peter, Stewie, Brian | Seth MacFarlane | Lois, Meg, Chris, Quagmire | Cleveland, Joe, Herbert | Mort, Adam West, Consuela | Ernie the Giant Chicken, Greased-up Deaf Guy
+
+Name a character from Friends.
+Ross, Rachel, Monica | The Friends theme singers=The Rembrandts | Chandler, Joey, Phoebe | Janice, Gunther, Mike | Richard, Emma, Ben, Ursula | Ugly Naked Guy, Mr. Heckles
+
+Name a character from The Office (US).
+Michael, Dwight, Jim, Pam | David Brent | Angela, Kevin, Stanley, Andy | Creed, Toby, Kelly, Ryan | Meredith, Phyllis, Oscar, Darryl | Todd Packer, Hank
+
+Name a Disney movie with a talking animal.
+The Lion King, Zootopia | Animal Farm | The Jungle Book, Lady and the Tramp, Bolt | Robin Hood, The Aristocats, Dumbo | The Great Mouse Detective, Oliver and Company | The Rescuers Down Under, Home on the Range
+
+[Food & Drink]
+Name a food from Japan.
+Sushi, Ramen, Tempura | Japanese knotweed | Udon, Miso soup, Sashimi, Mochi | Takoyaki, Okonomiyaki, Gyoza, Katsu curry | Natto, Onigiri, Yakitori, Soba | Funazushi, Chawanmushi
+
+Name a food from Mexico.
+Tacos, Burritos, Guacamole | Mexican wave | Quesadillas, Enchiladas, Salsa, Nachos | Tamales, Churros, Pozole, Mole | Elote, Chilaquiles, Sopes | Huitlacoche, Escamoles
+
+Name a food from India.
+Curry, Naan, Samosa | Indian summer | Biryani, Tikka masala, Dal, Chapati | Dosa, Paneer, Pakora, Vindaloo | Idli, Vada pav, Gulab jamun | Litti chokha, Pitha
+
+Name a food from France.
+Baguette, Croissant, Cheese | French fries | Crepe, Snails, Macaron, Quiche | Ratatouille, Soufflé, Coq au vin | Bouillabaisse, Cassoulet, Tarte Tatin | Aligot, Andouillette
+
+Name a food from China.
+Dumplings, Fried rice, Noodles | Fortune cookie | Spring rolls, Peking duck, Dim sum | Mapo tofu, Hot pot, Bao, Wonton soup | Kung pao chicken, Zongzi, Mooncake | Stinky tofu, Century egg
+
+Name a drink made from fruit.
+Orange juice, Wine, Smoothie | Fruit punch | Apple juice, Cider, Lemonade | Sangria, Coconut water, Cranberry juice | Brandy, Perry, Agua fresca | Tepache, Umeshu
+
+Name a drink made from grain.
+Beer, Whiskey | Grain alcohol | Vodka, Sake, Bourbon, Oat milk | Gin, Rice milk, Barley water, Horchata | Kvass, Soju, Baijiu | Boza, Chicha
+
+Name a meal you'd eat for breakfast in another country.
+Croissant, Full English | Brunch | Congee, Miso soup, Shakshuka | Churros, Idli, Pho | Ful medames, Chilaquiles, Arepas | Mohinga, Skyr
+
+Name a vegetable that grows underground.
+Potato, Carrot, Onion | Peanut | Radish, Beetroot, Turnip, Garlic | Sweet potato, Parsnip, Ginger | Yam, Cassava, Swede | Salsify, Oca
+
+Name a vegetable that grows above the ground.
+Lettuce, Tomato, Cucumber | Spinach | Broccoli, Cabbage, Pepper, Peas | Cauliflower, Zucchini, Eggplant, Celery | Kohlrabi, Okra, Asparagus | Romanesco, Chayote
+
+Name a sauce you'd put on pasta.
+Tomato, Bolognese, Pesto | Apple sauce | Alfredo, Carbonara, Marinara | Arrabbiata, Vodka sauce, Cream | Puttanesca, Aglio e olio, Ragù | Genovese, Norma
+
+Name a dessert with chocolate.
+Cake, Brownie, Ice cream | Death by chocolate | Mousse, Cookie, Pudding, Profiteroles | Fondue, Tart, Éclair, Soufflé | Sachertorte, Tiramisu, Truffles | Nanaimo bar, Chocolate salami
+
+Name a food that's sour.
+Lemon, Lime, Vinegar | Sour grapes | Yogurt, Pickles, Sour candy | Rhubarb, Sauerkraut, Grapefruit, Tamarind | Sourdough, Kimchi, Gooseberry | Umeboshi, Sumac
+
+Name a food that's salty.
+Chips, Bacon, Popcorn | Old salt | Pretzels, Olives, Soy sauce, Cheese | Anchovies, Ham, Feta, Capers | Miso, Biltong, Salted licorice | Bottarga, Vegemite
+
+Name a food that's bitter.
+Coffee, Dark chocolate | Bitterness | Grapefruit, Kale, Brussels sprouts | Rocket, Radicchio, Tonic water | Bitter melon, Endive, Campari | Dandelion greens, Fenugreek
+
+[Sports & Games]
+Name a famous cyclist.
+Lance Armstrong, Chris Hoy | E.T. | Tadej Pogačar, Bradley Wiggins, Mark Cavendish | Eddy Merckx, Geraint Thomas, Laura Kenny | Fausto Coppi, Marianne Vos, Jonas Vingegaard | Major Taylor, Beryl Burton
+
+Name a famous boxer.
+Muhammad Ali, Mike Tyson | Boxer dog | Floyd Mayweather, Rocky Balboa, Tyson Fury | Anthony Joshua, Manny Pacquiao, George Foreman | Sugar Ray Leonard, Joe Frazier, Katie Taylor | Jack Johnson, Harry Greb
+
+Name a famous golfer.
+Tiger Woods, Rory McIlroy | Happy Gilmore | Jack Nicklaus, Arnold Palmer, Phil Mickelson | Scottie Scheffler, John Daly, Seve Ballesteros | Gary Player, Annika Sörenstam, Nick Faldo | Old Tom Morris, Babe Zaharias
+
+Name a famous Formula 1 driver.
+Lewis Hamilton, Michael Schumacher, Max Verstappen | Lightning McQueen | Ayrton Senna, Fernando Alonso, Sebastian Vettel | Charles Leclerc, Lando Norris, Niki Lauda | Alain Prost, James Hunt, Jim Clark | Juan Manuel Fangio, Lella Lombardi
+
+Name a team in the NBA.
+Lakers, Bulls, Warriors | Harlem Globetrotters | Celtics, Heat, Knicks, Nets | Bucks, Spurs, Suns, Mavericks | Pacers, Jazz, Hornets, Pelicans | Grizzlies, Timberwolves, Kings
+
+Name a team in the NFL.
+Cowboys, Patriots, Chiefs | London Monarchs | Eagles, Packers, 49ers, Steelers | Ravens, Bills, Dolphins, Broncos | Bengals, Falcons, Seahawks, Lions | Jaguars, Titans, Texans
+
+Name a team in the English Premier League.
+Manchester United, Liverpool, Arsenal | Rangers | Chelsea, Manchester City, Tottenham | Newcastle, Aston Villa, Everton, West Ham | Brighton, Fulham, Brentford, Crystal Palace | Bournemouth, Nottingham Forest
+
+Name a sport played by two teams of players with a goal at each end.
+Soccer, Ice hockey | Quidditch | Handball, Water polo, Field hockey, Lacrosse | Rugby, Netball, Gaelic football, Polo | Hurling, Futsal, Bandy | Kayak polo, Camogie
+
+Name a sport you can play alone.
+Running, Golf, Swimming | Solitaire | Cycling, Skiing, Skateboarding, Climbing | Archery, Bowling, Surfing, Darts | Orienteering, Free diving, Snooker | Speed stacking, Disc golf
+
+Name a game that needs only pen and paper.
+Tic-tac-toe, Hangman | Origami | Battleship, Dots and Boxes, Sudoku | Crossword, Consequences, Categories | Sprouts, Bulls and Cows, Five in a row | Sim, Jotto
+
+Name a classic game played with a standard deck of cards.
+Poker, Solitaire, Blackjack | Uno | Go Fish, Snap, Rummy, War | Bridge, Hearts, Cribbage, Crazy Eights | Speed, Canasta, Whist, Cheat | Pinochle, Skat
+
+Name a game in the Mario series.
+Super Mario Bros., Mario Kart | Mario Teaches Typing | Super Mario Odyssey, Super Mario 64, Mario Party | Super Mario Galaxy, Super Mario World, Luigi's Mansion | Super Mario Sunshine, Paper Mario, Super Mario Wonder | Wrecking Crew, Mario Clash
+
+Name a Winter Olympic sport.
+Skiing, Figure skating, Ice hockey | Skijoring | Snowboarding, Curling, Bobsled, Speed skating | Luge, Skeleton, Biathlon, Ski jumping | Nordic combined, Ski mountaineering | Military patrol, Bandy
+
+[Science & Math]
+Name a part of your body that starts with E.
+Ear, Eye, Elbow | Ego | Eyebrow, Eyelash, Esophagus | Eyelid, Eardrum, Enamel | Epiglottis, Epidermis | Endocrine gland, Ethmoid bone
+
+Name a part of your body that starts with T.
+Toe, Tooth, Tongue | T-zone | Thumb, Throat, Thigh, Tonsils | Temple, Tendon, Trachea, Tibia | Thyroid, Thorax, Torso | Trapezius, Talus
+
+Name a part of your body that starts with S.
+Stomach, Skin, Shoulder | Soul | Skull, Spine, Shin | Spleen, Sinus, Sternum | Scapula, Scalp, Septum | Sacrum, Sphenoid
+
+Name an element that's a gas at room temperature.
+Oxygen, Hydrogen, Nitrogen | Air | Helium, Neon, Chlorine | Argon, Fluorine | Krypton, Xenon, Radon | Ozone
+
+Name a metal element.
+Iron, Gold, Silver | Sodium | Copper, Aluminium, Lead, Zinc | Titanium, Nickel, Tin, Platinum | Lithium, Calcium, Potassium, Uranium | Praseodymium, Rhenium
+
+Name a planet farther from the Sun than Earth.
+Mars, Jupiter | Pluto | Saturn | Neptune | Uranus | Planet Nine
+
+Name a shape with four sides.
+Square, Rectangle | Box | Rhombus, Trapezoid, Parallelogram | Kite, Diamond, Quadrilateral | Isosceles trapezoid, Dart | Cyclic quadrilateral, Antiparallelogram
+
+Name something a calculator or computer can do.
+Add, Subtract, Multiply | Crash | Divide, Percentages, Square root | Graphs, Store memory, Run programs | Factorials, Convert units | Solve matrices, Spell words upside down
+
+[Animals & Nature]
+Name an animal that lives in Africa.
+Lion, Elephant, Giraffe | Human | Zebra, Hippo, Rhino, Cheetah | Gorilla, Hyena, Warthog, Meerkat | Okapi, Aardvark, Pangolin, Lemur | Shoebill, Dik-dik
+
+Name an animal that lives in Australia.
+Kangaroo, Koala | Australian Shepherd | Emu, Wombat, Platypus, Dingo | Tasmanian devil, Echidna, Kookaburra, Wallaby | Quokka, Cassowary, Sugar glider | Numbat, Thorny devil
+
+Name an animal that lives in the Arctic.
+Polar bear, Seal | Arctic tern | Walrus, Reindeer, Arctic fox | Narwhal, Beluga, Snowy owl | Musk ox, Arctic hare, Lemming | Ivory gull, Sea angel
+
+Name an animal that starts with the letter B.
+Bear, Bat, Bee | Bookworm | Beaver, Bison, Butterfly, Buffalo | Baboon, Badger, Barracuda | Bonobo, Binturong, Bongo | Babirusa, Bandicoot
+
+Name an animal that starts with the letter S.
+Snake, Shark, Sheep | Seahorse | Spider, Squirrel, Swan, Seal | Sloth, Skunk, Salamander, Stingray | Serval, Springbok, Stoat | Saiga, Solenodon
+
+Name an animal with a beak.
+Parrot, Duck, Eagle | Toucan Sam | Toucan, Pelican, Chicken, Penguin | Octopus, Turtle, Platypus | Puffin, Ibis, Kiwi, Squid | Shoebill, Crossbill
+
+Name an animal that starts with the letter M.
+Monkey, Mouse, Moose | Human=Man | Meerkat, Mole, Magpie, Manatee | Mongoose, Moth, Mule, Marmoset | Mandrill, Manta ray, Mink, Macaw | Markhor, Margay
+
+[Books & Language]
+Name a way to say "thank you" in any language.
+Thank you, Gracias, Merci | Ta | Danke, Grazie, Arigato, Cheers | Obrigado, Xie xie, Spasibo, Shukran | Takk, Dziękuję, Asante, Mahalo | Köszönöm, Terima kasih
+
+Name a way to say "yes" in any language.
+Yes, Sí, Oui | Nod | Ja, Da, Hai | Sim, Aye, Ne, Naam | Tak, Ndiyo, Evet, Haan | Já, Igen
+
+Name a way to say "no" in any language.
+No, Non, Nein | Shaking your head=Head shake | Nyet, Iie, Nope, Nah | Nee, Nie, La, Nahin | Hapana, Hayır, Ochi | Nei, Ez
+
+Name a way to say "I love you" in any language.
+I love you, Je t'aime, Te amo | 143 | Te quiero, Ich liebe dich, Ti amo | Aishiteru, Wo ai ni, Saranghae | Ya lyublyu tebya, Aloha wau ia oe | Ég elska þig, Nakupenda
+
+Name a word for a number in any language.
+One, Uno, Two | Won | Tres, Deux, Drei, Cinco | Ichi, Ni, San, Quatre | Sieben, Dix, Tano | Einn, Hána
+
+Name a title of a Roald Dahl book.
+Matilda, Charlie and the Chocolate Factory, The BFG | Willy Wonka | The Witches, James and the Giant Peach, Fantastic Mr Fox | The Twits, George's Marvellous Medicine, Danny the Champion of the World | Esio Trot, The Magic Finger, Boy | The Gremlins, The Minpins
+
+[History & Mythology]
+Name a person from history whose name starts with A.
+Albert Einstein, Abraham Lincoln | Adam | Alexander the Great, Anne Frank, Aristotle | Augustus, Archimedes, Attila | Amelia Earhart, Ada Lovelace, Akbar | Ashoka, Aethelflaed
+
+Name a god from Greek mythology.
+Zeus, Poseidon, Hades | Kratos | Apollo, Ares, Hermes, Athena | Dionysus, Hephaestus, Artemis, Hera | Pan, Helios, Nyx, Demeter | Hypnos, Eris
+
+Name a god from Norse mythology.
+Thor, Odin, Loki | Hel | Freya, Baldur, Heimdall | Frigg, Tyr, Freyr | Njord, Bragi, Idunn, Skadi | Vidar, Forseti, Ullr
+
+[Minecraft]
+Name a red block or item in Minecraft.
+Redstone, Apple, Red Wool | Lava | Red Dye, TNT, Poppy, Bricks | Nether Wart, Red Mushroom, Red Sand | Red Sandstone, Crimson Planks, Red Nether Bricks | Sweet Berries, Resin Block
+
+Name a blue block or item in Minecraft.
+Lapis Lazuli, Diamond, Water | Charged Creeper | Blue Wool, Blue Ice, Ice | Blue Orchid, Cornflower, Soul Fire | Warped Planks, Sculk | Blue Egg, Heart of the Sea
+
+Name a white block or item in Minecraft.
+Snow, Wool, Bone | Ghast Tear | Bone Meal, Quartz, Milk, Sugar | Paper, Egg, Iron Block, White Concrete | Calcite, Diorite, Snowball | Pale Moss Block, Lily of the Valley
+
+Name a black block or item in Minecraft.
+Coal, Obsidian | Black Dye | Ink Sac, Blackstone, Black Wool | Wither Skull, Netherite, Coal Block | Wither Rose, Crying Obsidian | Polished Blackstone Button
+
+Name a Minecraft mob that starts with S.
+Skeleton, Spider, Sheep | Slime | Squid, Salmon, Strider | Snow Golem, Shulker, Sniffer, Stray | Silverfish, Skeleton Horse | Sulfur Cube
+
+Name a Minecraft mob that starts with C.
+Creeper, Cow, Chicken | Charged Creeper | Cat, Cod, Cave Spider | Camel, Creaking | Copper Golem | Camel Husk
+
+Name a Minecraft mob that starts with P.
+Pig, Pillager, Phantom | Player | Panda, Parrot, Piglin | Polar Bear, Pufferfish | Piglin Brute | Parched
+
+Name a Minecraft mob that starts with W.
+Wolf, Witch | Warped Strider=Strider | Wither | Warden | Wither Skeleton | Wandering Trader
+
+Name a Minecraft block that starts with S.
+Stone, Sand, Sandstone | Sun | Slime Block, Sponge, Smooth Stone | Scaffolding, Soul Sand, Spruce Log | Shroomlight, Sculk, Smoker | Structure Void, Suspicious Sand
+
+Name a Minecraft block that starts with B.
+Bedrock, Bricks, Bookshelf | Bed | Beacon, Blast Furnace, Barrel | Basalt, Blackstone, Bone Block | Brewing Stand, Beehive, Bell | Budding Amethyst, Barrier
+
+Name a Minecraft item that starts with G.
+Gold Ingot, Golden Apple | Grass | Gunpowder, Ghast Tear, Glass Bottle | Glowstone Dust, Golden Carrot, Goat Horn | Gray Dye, Glow Ink Sac | Globe Banner Pattern, Glistering Melon Slice
+
+Name a Minecraft item used in the Nether.
+Fire Resistance Potion, Flint and Steel | Water Bucket | Gold Armour, Bow, Sword | Warped Fungus on a Stick, Ender Pearl | Respawn Anchor, Lodestone Compass | Dried Ghast, Harness
+
+Name something you'd bring to fight the Ender Dragon.
+Bow, Arrows, Sword | Courage | Beds, Armour, Water Bucket, Food | Ender Pearls, Pumpkin, Ladders | Slow Falling Potion, End Crystal | Glass Bottle, Wind Charge
+
+Name something you'd bring mining in Minecraft.
+Pickaxe, Torch, Food | Parrot | Water Bucket, Sword, Armour, Wood | Shield, Ladders, Shulker Box | Ender Chest, Night Vision Potion | Recovery Compass, Bundle
+
+Name a mob found in caves in Minecraft.
+Zombie, Skeleton, Creeper | Chest Minecart | Spider, Bat, Enderman | Cave Spider, Slime, Glow Squid | Warden, Axolotl, Silverfish | Sulfur Cube
+
+Name a mob that avoids or is scared of another mob in Minecraft.
+Creeper, Skeleton | Player | Villager, Spider, Phantom | Rabbit, Fox, Piglin | Wandering Trader, Hoglin, Llama | Turtle, Armadillo
+
+Name a mob that can spawn in a village in Minecraft.
+Villager, Iron Golem, Cat | Zombie | Cow, Pig, Sheep | Horse, Zombie Villager, Chicken | Wandering Trader, Trader Llama | Camel
+
+Name an item a mob can hold in Minecraft.
+Sword, Bow | Nothing | Crossbow, Trident, Axe | Flower, Emerald, Gold Ingot | Fishing Rod, Nautilus Shell, Spear | Copper Item
+
+Name a block that villagers or players sleep or sit near at night in Minecraft.
+Bed, Campfire, Torch | Sleeping bag | Door, Lantern, Bell | Furnace, Fence, Glass Pane | Candle, Carpet | Soul Lantern
+
+Name a Minecraft block made from sand.
+Glass, Sandstone, TNT | Sand | Concrete Powder, Smooth Sandstone | Chiseled Sandstone, Cut Sandstone | Sandstone Stairs, Stained Glass | Suspicious Sand
+
+Name a Minecraft item made from sticks.
+Torch, Pickaxe, Sword | Stick | Ladder, Fence, Bow, Arrow | Sign, Fishing Rod, Item Frame | Painting, Lever, Armor Stand | Grindstone, Soul Torch
+
+Name a Minecraft item made from wool.
+Bed | Sheep | Carpet | Painting | Banner | Harness
+
+Name a food that comes from an animal in Minecraft.
+Steak, Porkchop, Chicken | Cake | Mutton, Egg, Cod, Salmon | Rabbit, Milk, Honey Bottle | Pufferfish, Tropical Fish, Rabbit Stew | Rotten Flesh, Spider Eye
+
+Name a food that comes from a plant in Minecraft.
+Bread, Apple, Carrot | Cake | Potato, Melon Slice, Beetroot | Cookie, Sweet Berries, Dried Kelp | Glow Berries, Pumpkin Pie, Mushroom Stew | Chorus Fruit, Suspicious Stew
+
+Name something you can craft with a single ingredient in Minecraft.
+Planks, Button | Button from planks | Sticks, Sugar, Bone Meal | Iron Ingot, Dye, Seeds | Iron Nugget, Slimeball | Honeycomb Block
+
+Name a structure you might find in a desert in Minecraft.
+Desert Pyramid, Village | Mirage | Desert Well, Pillager Outpost | Ruined Portal, Fossil | Mineshaft, Stronghold | Trail Ruins, Trial Chambers
+
+Name a way to light up an area in Minecraft.
+Torch, Lantern, Glowstone | Sunrise | Lava, Campfire, Jack o'Lantern | Sea Lantern, Redstone Lamp, Shroomlight | Froglight, End Rod, Beacon | Glow Lichen, Copper Bulb
+
+Name something that can kill you in the Nether.
+Lava, Ghast, Falling | Bed | Blaze, Wither Skeleton, Fire | Piglin, Hoglin, Magma Block | Magma Cube, Enderman, Soul Fire | Basalt Deltas
+
+Name a thing you can do with a villager in Minecraft.
+Trade, Breed | Punch | Cure, Trap, Transport | Give a job, Put in a boat, Protect | Gift food, Lead to a bed | Get Hero of the Village gifts
+
+Name a green block or item in Minecraft.
+Emerald, Grass Block, Cactus | Creeper=Creeper Head | Leaves, Slime Block, Lime Wool, Moss | Sugar Cane, Sea Pickle, Green Dye | Oxidized Copper, Melon, Turtle Scute | Prismarine, Kelp
 Name an official Olympic alpine skiing event or discipline.
 Downhill, Slalom | | Giant slalom=GS, Super-G=Super G=Super giant slalom, Alpine combined=Combined | Mixed team parallel=Mixed team event=Parallel team event | Team combined |
