@@ -916,3 +916,454 @@ Wheat, Carrots, Trees | Your bones | Grass, Flowers, Saplings | Bamboo, Kelp, Mo
 
 Name something you can grow without light in Minecraft.
 Mushrooms | Your beard | Glow Berries, Nether Wart | Sugar Cane, Cactus | Chorus Plant, Kelp | Amethyst Buds
+
+[Minecraft]
+Name a block or item with "Copper" in its name in Minecraft.
+Copper Ingot, Copper Block, Copper Ore | Waxed Copper | Raw Copper, Copper Door | Copper Grate, Copper Bulb | Copper Golem Statue, Copper Chest | Copper Nugget, Copper Horse Armour
+
+Name a block or item with "Stone" in its name in Minecraft.
+Stone, Cobblestone, Redstone | Whetstone Grindstone=Grindstone | Sandstone, Glowstone, Blackstone | End Stone, Lodestone | Dripstone Block, Stonecutter | Gilded Blackstone, Smooth Stone
+
+Name a block or item with "Red" in its name in Minecraft.
+Redstone, Red Wool | Redstone Torch | Red Sand, Red Dye, Red Mushroom | Red Sandstone, Red Nether Bricks | Red Candle, Red Tulip | Redstone Comparator
+
+Name a block or item with "Gold" in its name in Minecraft.
+Gold Ingot, Gold Ore | Golden Dandelion | Golden Apple, Gold Block, Golden Carrot | Gold Nugget, Raw Gold | Nether Gold Ore, Golden Boots | Golden Spear
+
+Name a block or item with "Iron" in its name in Minecraft.
+Iron Ingot, Iron Ore | Iron Golem Spawn Egg | Iron Door, Iron Sword | Iron Bars, Raw Iron | Iron Trapdoor, Iron Nugget | Iron Horse Armour, Iron Chain
+
+Name a block or item with "Dark" in its name in Minecraft.
+Dark Oak Log, Dark Oak Planks | Dark Prismarine | Dark Oak Door, Dark Oak Sapling | Dark Oak Boat, Dark Oak Stairs | Dark Oak Shelf | Dark Oak Hanging Sign
+
+Name a block or item with "Soul" in its name in Minecraft.
+Soul Sand, Soul Torch | Soul Speed Book | Soul Soil, Soul Lantern | Soul Campfire | Soul Speed Enchanted Book | Soul Fire
+
+Name a block or item with "Sculk" in its name in Minecraft.
+Sculk, Sculk Sensor | Sculk Vein | Sculk Catalyst | Sculk Shrieker | Calibrated Sculk Sensor | Sculk Charge
+
+Name a block or item with "Prismarine" in its name in Minecraft.
+Prismarine, Prismarine Bricks | Prismarine Shard | Dark Prismarine, Prismarine Crystals | Prismarine Stairs | Prismarine Slab | Prismarine Wall
+
+Name a block or item with "Deepslate" in its name in Minecraft.
+Deepslate, Deepslate Diamond Ore | Cobbled Deepslate | Polished Deepslate, Deepslate Bricks | Deepslate Tiles | Chiseled Deepslate, Reinforced Deepslate | Infested Deepslate
+
+Name a block or item with "Mud" in its name in Minecraft.
+Mud, Mud Bricks | Muddy Mangrove Roots | Packed Mud | Mud Brick Stairs | Mud Brick Slab | Mud Brick Wall
+
+Name a block or item with "Snow" in its name in Minecraft.
+Snow, Snowball | Snow Golem Spawn Egg | Snow Block | Powder Snow | Powder Snow Bucket | Snow Layer
+
+Name a block or item with "Glow" in its name in Minecraft.
+Glowstone, Glow Berries | Glow Squid Spawn Egg | Glow Ink Sac, Glow Lichen | Glowstone Dust | Glow Item Frame | Glowing Obsidian
+
+Name a block with "Chiseled" in its name in Minecraft.
+Chiseled Stone Bricks, Chiseled Bookshelf | Chisel | Chiseled Sandstone, Chiseled Quartz | Chiseled Deepslate, Chiseled Tuff | Chiseled Copper, Chiseled Nether Bricks | Chiseled Resin Bricks, Chiseled Polished Blackstone
+
+Name a block with "Mossy" in its name in Minecraft.
+Mossy Cobblestone, Mossy Stone Bricks | Moss Block | Mossy Cobblestone Stairs | Mossy Stone Brick Wall | Mossy Cobblestone Slab | Infested Mossy Stone Bricks
+
+Name a cyan or light blue block or item in Minecraft.
+Diamond, Cyan Wool | Sky | Ice, Cyan Dye, Light Blue Wool | Warped Planks, Blue Orchid | Diamond Block, Cyan Terracotta | Pitcher Plant
+
+Name a lime or magenta block or item in Minecraft.
+Slime Ball, Lime Wool | Creeper | Lime Dye, Magenta Wool | Allium, Lilac | Sea Pickle, Lime Concrete | Magenta Glazed Terracotta
+
+Name a mob with four legs in Minecraft.
+Cow, Pig, Sheep | Creeper | Wolf, Cat, Horse | Fox, Panda, Goat | Camel, Ravager | Hoglin, Armadillo
+
+Name a mob with two legs in Minecraft.
+Zombie, Villager, Chicken | Player | Skeleton, Enderman, Piglin | Parrot, Witch | Strider, Warden | Creaking, Copper Golem
+
+Name a mob with no legs in Minecraft.
+Squid, Cod, Ghast | Slime | Guardian, Salmon, Blaze | Snow Golem, Dolphin | Vex, Shulker | Magma Cube, Breeze
+
+Name a mob with more than four legs in Minecraft.
+Spider, Cave Spider | Jockey | Bee | Squid, Glow Squid | Sniffer | Silverfish, Endermite
+
+Name a mostly green mob in Minecraft.
+Creeper, Zombie | Villager's eyes | Slime, Turtle | Frog, Guardian | Parrot, Bogged | Sniffer
+
+Name a mostly black mob in Minecraft.
+Enderman, Spider | Shadow | Wither, Wither Skeleton | Squid, Cat | Bat, Ender Dragon | Black Sheep, Black Rabbit
+
+Name a mostly white mob in Minecraft.
+Sheep, Chicken, Ghast | Snowman | Skeleton, Polar Bear | Snow Golem, Goat | White Rabbit, Arctic Fox | Happy Ghast, Stray
+
+Name a mob that hops or jumps to move in Minecraft.
+Rabbit, Slime | Player | Magma Cube, Frog | Goat | Breeze | Killer Bunny
+
+Name a mob bigger than a player in Minecraft.
+Ender Dragon, Ghast | Giant | Ravager, Warden, Iron Golem | Camel, Horse | Elder Guardian, Sniffer | Hoglin, Happy Ghast
+
+Name a mob smaller than one block tall in Minecraft.
+Chicken, Silverfish | Baby Zombie | Bat, Rabbit, Bee | Endermite, Frog | Cod, Tadpole | Vex, Salmon
+
+Name a mob added in the Update Aquatic era in Minecraft.
+Dolphin, Turtle | Fish | Drowned, Phantom | Cod, Salmon | Pufferfish | Tropical Fish
+
+Name a mob added in the Village & Pillage era in Minecraft.
+Pillager, Fox | Villager | Panda, Cat | Ravager, Wandering Trader | Trader Llama | Wandering Trader Llama
+
+Name a mob added in the Nether Update in Minecraft.
+Piglin, Hoglin | Zombie Pigman | Strider | Zoglin | Piglin Brute | Zombified Piglin
+
+Name a mob added in Caves & Cliffs in Minecraft.
+Axolotl, Goat | Cave Spider | Glow Squid | Baby Axolotl | Baby Goat | Screaming Goat
+
+Name a mob added in the Wild Update in Minecraft.
+Warden, Frog | Wild Wolf | Allay | Tadpole | Frog colours=Temperate Frog | Warm Frog
+
+Name a mob added in Tricky Trials or later in Minecraft.
+Breeze, Creaking | Trial Spawner | Bogged, Happy Ghast | Armadillo | Copper Golem | Parched, Nautilus
+
+Name a block you'd find in a swamp in Minecraft.
+Water, Oak Log | Shrek | Lily Pad, Vines | Seagrass, Clay | Blue Orchid, Mushroom | Firefly Bush
+
+Name a block you'd find in a jungle in Minecraft.
+Jungle Log, Vines | Jungle Gym | Bamboo, Cocoa | Melon, Jungle Leaves | Podzol, Fern | Mossy Cobblestone
+
+Name a block you'd find in a desert in Minecraft.
+Sand, Sandstone | Water | Cactus, Dead Bush | Cactus Flower | Short Dry Grass, Tall Dry Grass | Suspicious Sand
+
+Name a block you'd find in a taiga in Minecraft.
+Spruce Log, Spruce Leaves | Tiger | Fern, Podzol | Sweet Berry Bush, Mossy Cobblestone | Coarse Dirt | Large Fern
+
+Name a block you'd find in a snowy biome in Minecraft.
+Snow, Ice | Cold Stone | Packed Ice, Spruce Log | Powder Snow | Blue Ice | Snow Layer
+
+Name a block you'd find in the Badlands in Minecraft.
+Terracotta, Red Sand | Bad Block | Red Sandstone, Dead Bush | Cactus, Gold Ore | Orange Terracotta | Dry Grass
+
+Name a block you'd find in a lush cave in Minecraft.
+Moss Block, Clay | Grass | Glow Berries, Azalea | Big Dripleaf, Spore Blossom | Small Dripleaf, Rooted Dirt | Hanging Roots
+
+Name a block you'd find in a dripstone cave in Minecraft.
+Dripstone Block, Pointed Dripstone | Drip | Water, Lava | Copper Ore | Stalactite | Calcite
+
+Name a block you'd find in the Deep Dark in Minecraft.
+Sculk, Deepslate | Darkness | Sculk Sensor, Sculk Shrieker | Sculk Catalyst, Sculk Vein | Reinforced Deepslate | Soul Lantern
+
+Name a block you'd find in a Cherry Grove in Minecraft.
+Cherry Log, Cherry Leaves | Cherry Bomb | Pink Petals, Grass Block | Cherry Sapling | Bee Nest | Emerald Ore
+
+Name a block you'd find in the Pale Garden in Minecraft.
+Pale Oak Log, Pale Moss Block | Garden Gnome | Creaking Heart, Eyeblossom | Pale Hanging Moss | Pale Moss Carpet | Resin Clump
+
+Name a block you'd find in a Crimson Forest in Minecraft.
+Crimson Stem, Netherrack | Rose | Crimson Nylium, Nether Wart Block | Shroomlight, Weeping Vines | Crimson Fungus | Crimson Roots
+
+Name a block you'd find in a Warped Forest in Minecraft.
+Warped Stem, Netherrack | Warp Pipe | Warped Nylium, Warped Wart Block | Shroomlight, Twisting Vines | Warped Fungus | Nether Sprouts
+
+Name a block you'd find in a village house in Minecraft.
+Door, Bed, Chest | Villager | Crafting Table, Torch | Flower Pot, Glass Pane | Terracotta, Furnace | Cartography Table
+
+Name a block you'd find in a stronghold in Minecraft.
+Stone Bricks, Iron Door | Herobrine | Bookshelf, Cobweb | End Portal Frame | Infested Stone Bricks | Silverfish Spawner
+
+Name a block you'd find in a Nether Fortress in Minecraft.
+Nether Bricks, Nether Brick Fence | Fort | Soul Sand, Nether Wart | Blaze Spawner, Chest | Nether Brick Stairs | Lava Well
+
+Name a block you'd find in an ocean monument in Minecraft.
+Prismarine, Sea Lantern | Water | Sponge, Gold Block | Dark Prismarine | Wet Sponge | Prismarine Bricks
+
+Name a block you'd find in a woodland mansion in Minecraft.
+Dark Oak Planks, Cobblestone | Wood | Red Carpet, Bookshelf | Cobweb, Diamond Block | Flower Pot, TNT | Obsidian Room
+
+Name something an armorer villager might trade in Minecraft.
+Iron Armour, Emerald | Armour | Bell, Shield | Chainmail Armour | Diamond Armour | Lava Bucket
+
+Name something a butcher villager might trade in Minecraft.
+Raw Chicken, Porkchop | Meat | Cooked Porkchop, Rabbit Stew | Coal, Raw Beef | Dried Kelp Block | Sweet Berries
+
+Name something a fletcher villager might trade in Minecraft.
+Arrow, Bow | Feathers | Stick, Flint | Crossbow, String | Tipped Arrow | Tripwire Hook
+
+Name something a shepherd villager might trade in Minecraft.
+Wool, Shears | Sheep | Bed, Painting | Carpet, Dye | Banner | Black Wool
+
+Name something a mason villager might trade in Minecraft.
+Brick, Clay Ball | Stone | Quartz Block, Terracotta | Andesite, Granite | Dripstone Block | Chiseled Stone Bricks
+
+Name something a cartographer villager might trade in Minecraft.
+Map, Paper | Atlas | Compass, Glass Pane | Explorer Map, Item Frame | Banner | Globe Banner Pattern
+
+Name a villager trade a fisherman might make in Minecraft.
+Cod, Salmon | Fishing | Fishing Rod, Campfire | Coal, String | Pufferfish, Tropical Fish | Boat
+
+Name something a leatherworker villager might trade in Minecraft.
+Leather, Leather Boots | Cow | Saddle, Leather Tunic | Rabbit Hide, Flint | Leather Horse Armour | Turtle Scute
+
+Name something a toolsmith or weaponsmith might trade in Minecraft.
+Iron Ingot, Iron Axe | Tools | Diamond Pickaxe, Bell | Coal, Flint | Diamond Sword | Stone Hoe
+
+Name an item crafted with Nether quartz in Minecraft.
+Quartz Block, Comparator | Quartz Ore | Observer, Daylight Detector | Quartz Slab, Quartz Stairs | Quartz Pillar | Smooth Quartz
+
+Name an item crafted with bamboo in Minecraft.
+Stick, Scaffolding | Panda | Bamboo Block, Bamboo Planks | Bamboo Raft | Bamboo Mosaic | Bamboo Hanging Sign
+
+Name an item crafted with gunpowder in Minecraft.
+TNT, Firework Rocket | Creeper | Fire Charge, Firework Star | Splash Potion | Lingering Potion base | Large Fireball
+
+Name something you can do with a snowball in Minecraft.
+Throw it, Craft Snow Block | Eat it | Damage Blazes, Knock back mobs | Put out nothing=Distract mobs | Trigger target block | Activate projectile plate
+
+Name something you can do with an egg in Minecraft.
+Throw it, Make cake | Hatch a dragon | Spawn chickens, Pumpkin pie | Knock back mobs | Break decorated pots | Hit a target block
+
+Name something you can do with an Ender Pearl in Minecraft.
+Teleport, Make Eye of Ender | Eat it | Cross gaps, Trade with cleric | Escape fights | Pearl stasis chamber | Get an Endermite
+
+Name something you can do with an Elytra in Minecraft.
+Glide, Fly with rockets | Walk | Add to Item Frame, Repair with Phantom Membrane | Enchant with Mending | Dive bomb with Mace | Display on Armour Stand
+
+Name something you can do with a trident in Minecraft.
+Throw it, Melee | Fork food | Riptide launch, Loyalty return | Channel lightning | Enchant Impaling | Break decorated pots
+
+Name something you can do with a fishing rod in Minecraft.
+Catch fish, Get treasure | Fish for compliments | Pull mobs, Craft Carrot on a Stick | Press a button or plate | Hook a boat | Reel a player off a cliff
+
+Name something you can do with TNT in Minecraft.
+Blow things up, Mine | Eat it | Make cannon, Trap | TNT Minecart, Duplicate nothing=Clear land | Find Ancient Debris | Underwater excavation
+
+Name something you can do with a piston in Minecraft.
+Push blocks, Make a door | Press juice | Farm sugar cane, Trap | Flying machine | Hidden stairs | Zero tick farm
+
+Name something you can do with a hopper in Minecraft.
+Move items, Feed a furnace | Hop | Collect drops, Item sorter | Auto brewing | Lock with redstone | Comparator counter
+
+Name something you can do with a compass in Minecraft.
+Find spawn, Make a map | Draw circles | Lodestone link, Recovery Compass | Put in item frame | Trade with cartographer | Watch it spin in the Nether
+
+Name something you can do with a saddle in Minecraft.
+Ride horse, Ride pig | Sit on it | Ride strider, Camel | Mule, Donkey | Skeleton Horse | Nautilus
+
+Name something you can do with obsidian in Minecraft.
+Build a portal, Enchanting table | Mine it quickly | Ender Chest, Blast shelter | Wither cage | Beacon | End Crystal base
+
+Name something you can do with slime blocks in Minecraft.
+Bounce, Make flying machine | Eat it | Break falls, Launch with piston | Trampoline | Move blocks | Parkour
+
+Name something you can do with sand in Minecraft.
+Smelt into glass, Build | Make a sandwich | TNT, Concrete Powder | Make sandstone, Kill with suffocation | Grow cactus and sugar cane | Trap a mob
+
+Name something you can do with a map in Minecraft.
+Explore, Put in item frame | Get lost | Clone it, Zoom out | Add banner markers | Lock with glass pane | Make map art
+
+Name a block you might find inside a mine you built in Minecraft.
+Torch, Ladder | Diamond Mine | Chest, Crafting Table | Furnace, Cobblestone | Rail, Water | Bed
+
+Name a mob that drops something you can eat in Minecraft.
+Cow, Pig, Chicken | Player | Sheep, Rabbit, Cod | Zombie, Spider, Salmon | Hoglin, Pufferfish | Husk, Polar Bear
+
+Name a mob that drops a brewing ingredient in Minecraft.
+Spider, Blaze | Player | Creeper, Ghast, Witch | Magma Cube, Pufferfish | Phantom, Rabbit | Breeze, Slime
+
+Name a mob that only comes out or spawns in the dark in Minecraft.
+Zombie, Skeleton | Vampire | Creeper, Spider | Enderman, Witch | Slime, Drowned | Phantom, Bogged
+
+Name a mob that can swim well in Minecraft.
+Squid, Dolphin | Boat | Turtle, Axolotl, Drowned | Guardian, Frog | Nautilus, Tadpole | Zombie Nautilus
+
+Name a mob that wears or can wear equipment in Minecraft.
+Zombie, Skeleton | Armor Stand | Horse, Wolf, Piglin | Llama, Pig | Happy Ghast, Strider | Nautilus, Camel
+
+Name a block or item with "Wood" in its name in Minecraft.
+Oak Wood, Wooden Sword | Driftwood | Spruce Wood, Wooden Pickaxe | Stripped Oak Wood, Birch Wood | Wooden Hoe, Mangrove Wood | Pale Oak Wood
+
+Name a block or item with "Raw" in its name in Minecraft.
+Raw Iron, Raw Beef | Block of Raw Iron | Raw Gold, Raw Copper | Raw Porkchop, Raw Chicken | Raw Cod, Raw Salmon | Raw Mutton, Raw Rabbit
+
+Name a block or item with "Cooked" in its name in Minecraft.
+Cooked Beef, Cooked Porkchop | Steak | Cooked Chicken, Cooked Cod | Cooked Salmon | Cooked Mutton | Cooked Rabbit
+
+Name a block or item with "Polished" in its name in Minecraft.
+Polished Andesite, Polished Granite | Chiseled Polished Blackstone | Polished Diorite, Polished Deepslate | Polished Blackstone | Polished Basalt, Polished Tuff | Polished Blackstone Button
+
+Name a block or item with "Smooth" in its name in Minecraft.
+Smooth Stone, Smooth Sandstone | Smooth Sandstone Stairs | Smooth Quartz | Smooth Basalt | Smooth Red Sandstone | Smooth Quartz Stairs, Smooth Stone Slab
+
+Name a block or item with "Cut" in its name in Minecraft.
+Cut Sandstone, Cut Copper | Shears | Stonecutter, Cut Red Sandstone | Cut Copper Stairs | Cut Copper Slab | Waxed Oxidized Cut Copper
+
+Name a block or item with "Hanging" in its name in Minecraft.
+Hanging Sign, Oak Hanging Sign | Painting | Hanging Roots | Pale Hanging Moss | Bamboo Hanging Sign | Crimson Hanging Sign
+
+Name a block or item with "Stained" in its name in Minecraft.
+Stained Glass, Stained Glass Pane | Stain | Stained Terracotta | Red Stained Glass | Black Stained Glass Pane | Light Gray Stained Glass
+
+Name a block or item with "Stripped" in its name in Minecraft.
+Stripped Oak Log, Stripped Spruce Log | Zebra | Stripped Birch Wood, Stripped Jungle Log | Stripped Crimson Stem | Stripped Bamboo Block | Stripped Warped Hyphae
+
+Name a block or item with "Potted" or "Pot" in its name in Minecraft.
+Flower Pot, Decorated Pot | Potato | Potted Cactus, Potion | Potted Poppy | Pottery Sherd | Potted Azalea
+
+Name a music disc or sound-related item in Minecraft.
+Music Disc, Jukebox | Ears | Note Block, Goat Horn | Disc Fragment, Bell | Amethyst Block | Sculk Sensor
+
+Name a bed colour players pick in Minecraft.
+Red, Blue, White | Flower | Black, Green, Yellow | Purple, Pink, Orange | Lime, Cyan, Light Blue | Brown, Magenta, Gray, Light Gray
+
+Name a mob that can be dyed or has a dyeable part in Minecraft.
+Sheep, Wolf | Player's armour | Cat, Shulker | Tropical Fish | Llama | Happy Ghast, Trader Llama
+
+Name a mob that can be sheared or harvested in Minecraft.
+Sheep, Mooshroom | Hairdresser | Snow Golem, Bogged | Copper Golem | Beehive | Chicken eggs
+
+Name a mob that can be milked or collected from in Minecraft.
+Cow, Mooshroom | Almond | Goat | Chicken, Armadillo | Turtle | Sniffer
+
+Name a mob that sits or can be told to stay in Minecraft.
+Wolf, Cat | Player | Parrot | Camel | Fox | Nautilus, Panda
+
+Name a mob that follows the player holding food in Minecraft.
+Cow, Pig, Sheep | Zombie | Chicken, Rabbit, Horse | Goat, Llama, Bee | Strider, Axolotl, Hoglin | Sniffer, Armadillo, Camel
+
+Name a mob that lays or drops things while alive in Minecraft.
+Chicken, Sniffer | Player | Armadillo, Turtle | Frog, Cat | Panda, Dolphin | Fox
+
+Name a mob that runs away when hit in Minecraft.
+Pig, Cow, Sheep | Coward | Chicken, Rabbit | Horse, Villager | Fox, Squid | Armadillo
+
+Name a mob that can poison or wither you in Minecraft.
+Cave Spider, Bee | Poisonous Potato | Wither, Wither Skeleton | Witch, Pufferfish | Bogged | Parched
+
+Name a mob that cannot attack you at all in Minecraft.
+Chicken, Cow | Armor Stand | Sheep, Villager, Bat | Allay, Squid | Sniffer, Turtle | Tadpole, Mooshroom
+
+Name a mob you'd find in a Nether Fortress in Minecraft.
+Blaze, Wither Skeleton | Fort guard | Skeleton, Magma Cube | Zombified Piglin | Enderman | Ghast
+
+Name a mob you'd find in a Bastion in Minecraft.
+Piglin, Piglin Brute | Bastian | Hoglin | Magma Cube | Zombified Piglin | Skeleton
+
+Name a mob you might meet at night in plains in Minecraft.
+Zombie, Skeleton, Creeper | Cow | Spider, Enderman | Witch, Slime | Zombie Villager, Phantom | Spider Jockey
+
+Name a mob you might meet in a forest in Minecraft.
+Wolf, Pig, Sheep | Tree | Fox, Rabbit | Chicken, Cow | Bee, Spider | Creaking
+
+Name a thing that lives in a river in Minecraft.
+Salmon, Squid | Boat | Drowned, Seagrass | Frog | Cod | Clay
+
+Name something you'd put in a chest near your furnace in Minecraft.
+Coal, Iron Ore | Another chest | Raw food, Charcoal | Sand, Logs | Lava Bucket, Cobblestone | Dried Kelp Block
+
+Name something you'd put in a brewing room in Minecraft.
+Brewing Stand, Nether Wart | Beer | Cauldron, Glass Bottles | Blaze Powder, Chest | Water source, Glowstone | Fermented Spider Eye
+
+Name something you'd put in an animal pen in Minecraft.
+Cow, Sheep, Fence | Animal | Gate, Water, Hay Bale | Torch, Lead | Composter, Trough | Carpet on fence
+
+Name something you'd put in a Minecraft garden.
+Flowers, Fence | Gnome | Water, Leaves, Path | Lantern, Bee Nest | Composter, Azalea | Spore Blossom
+
+Name something you'd put in a Minecraft library.
+Bookshelf, Lectern | Silence | Chiseled Bookshelf, Candle | Carpet, Ladder | Enchanting Table, Lantern | Cartography Table
+
+Name something you'd put in a Minecraft bedroom.
+Bed, Chest | Sleep | Carpet, Painting | Torch, Bookshelf | Armor Stand, Flower Pot | Candle, Jukebox
+
+Name something you'd put in a Minecraft kitchen.
+Furnace, Smoker | Chef | Cauldron, Barrel | Crafting Table, Item Frame | Cake, Flower Pot | Tripwire Hook
+
+Name something you'd see at a Minecraft dock or harbour.
+Boat, Water | Sailor | Fence, Planks | Barrel, Lantern | Chain, Campfire | Bell, Fishing Rod
+
+Name something you'd see in a Minecraft graveyard build.
+Cross, Cobblestone | Dead players | Sign, Podzol | Soul Lantern, Iron Bars | Skeleton Skull, Cobweb | Wither Rose
+
+Name something you'd see in a Minecraft castle build.
+Stone Bricks, Banner | Princess | Tower, Moat, Drawbridge | Iron Bars, Throne | Armor Stand, Lantern | Portcullis
+
+Name something you'd use to decorate at Christmas in Minecraft.
+Spruce Tree, Snow | Santa | Glowstone, Red Wool | Chest, Candle | End Rod, Snow Golem | Sweet Berries
+
+Name a block or item with "Coral" in its name in Minecraft.
+Tube Coral, Brain Coral | Coral Reef | Fire Coral, Horn Coral, Bubble Coral | Coral Block | Coral Fan | Dead Brain Coral Block
+
+Name a block or item with "Tulip" or "Daisy" or another flower word in Minecraft.
+Poppy, Red Tulip | Sunflower | Oxeye Daisy, Orange Tulip | Blue Orchid, Pink Tulip | White Tulip, Cornflower | Lily of the Valley
+
+Name a block or item with "Fire" in its name in Minecraft.
+Fire, Campfire | Fireball | Fire Charge, Firework Rocket | Soul Fire, Soul Campfire | Firework Star, Fire Coral | Firefly Bush
+
+Name a block or item with "Water" in its name in Minecraft.
+Water, Water Bucket | Watermelon | Water Bottle | Water Cauldron | Splash Water Bottle | Lingering Water Bottle
+
+Name a block or item with "Spruce" in its name in Minecraft.
+Spruce Log, Spruce Planks | Spruce up | Spruce Sapling, Spruce Door | Spruce Boat, Spruce Leaves | Spruce Trapdoor | Spruce Shelf
+
+Name a block or item with "Cherry" in its name in Minecraft.
+Cherry Log, Cherry Leaves | Cherry picking | Cherry Sapling, Cherry Planks | Cherry Door, Cherry Boat | Cherry Sign | Potted Cherry Sapling
+
+Name a block or item with "Bamboo" in its name in Minecraft.
+Bamboo, Bamboo Planks | Panda food | Bamboo Block, Bamboo Door | Bamboo Raft, Bamboo Mosaic | Bamboo Sign | Stripped Bamboo Block
+
+Name a block or item with "Honey" in its name in Minecraft.
+Honey Bottle, Honey Block | Bee Nest | Honeycomb | Honeycomb Block | Waxed Copper | Bottle o' Honey
+
+Name a block with "Ore" in its name in Minecraft.
+Iron Ore, Diamond Ore | Ore | Gold Ore, Coal Ore | Emerald Ore, Redstone Ore | Nether Quartz Ore, Nether Gold Ore | Deepslate Lapis Ore, Deepslate Emerald Ore
+
+Name an item made mostly of food ingredients that you craft in Minecraft.
+Bread, Cake | Cooking | Cookie, Pumpkin Pie | Rabbit Stew, Mushroom Stew | Beetroot Soup, Suspicious Stew | Golden Carrot
+
+Name a drinkable item in Minecraft.
+Milk, Potion | Lava | Water Bottle, Honey Bottle | Ominous Bottle | Awkward Potion | Mundane Potion
+
+Name a stew, soup or bowl food in Minecraft.
+Mushroom Stew, Rabbit Stew | Bowl | Beetroot Soup | Suspicious Stew | Mooshroom Stew | Stew from a brown Mooshroom
+
+Name something that goes in the off-hand in Minecraft.
+Shield, Torch | Your other hand | Totem of Undying, Map | Food, Arrows | Firework Rocket | Nautilus Shell
+
+Name something you'd want before raiding a bastion in Minecraft.
+Gold Armour, Blocks | Courage | Fire Resistance, Bow | Food, Sword | Ender Pearl, Shulker Box | Respawn Anchor
+
+Name something you'd want before exploring an ocean monument in Minecraft.
+Water Breathing, Sword | A boat | Respiration, Depth Strider | Night Vision, Doors | Sponge, Milk | Conduit
+
+Name something you'd want before fighting the Wither in Minecraft.
+Armour, Sword | A plan | Golden Apple, Bow | Strength Potion, Milk | Smite | Obsidian shelter
+
+Name something you'd want before entering the Deep Dark in Minecraft.
+Wool, Sneaking boots | Silence | Night Vision, Snowballs | Swift Sneak, Carpet | Arrows | Projectile decoys
+
+Name something you'd want when building up high in Minecraft.
+Scaffolding, Water Bucket | Fear | Ladders, Feather Falling | Elytra, Slow Falling | Dirt, Ender Pearl | Boat
+
+Name a thing you can see in a player's storage room in Minecraft.
+Chest, Sign | Mess | Barrel, Item Frame | Hopper, Shulker Box | Ender Chest, Crafting Table | Copper Golem
+
+Name a type of light people build with in Minecraft.
+Torch, Lantern | Sun | Glowstone, Sea Lantern | Shroomlight, Froglight | Redstone Lamp, Candle | Copper Bulb
+
+Name a type of glass block or pane in Minecraft.
+Glass, Glass Pane | Glasses | Stained Glass, Tinted Glass | Red Stained Glass | Stained Glass Pane | Light Gray Stained Glass Pane
+
+Name a type of brick block in Minecraft.
+Bricks, Stone Bricks | Lego | Nether Bricks, Mud Bricks | End Stone Bricks, Deepslate Bricks | Tuff Bricks, Quartz Bricks | Resin Bricks, Prismarine Bricks
+
+Name a type of log or stem in Minecraft.
+Oak, Spruce | Stick | Birch, Jungle | Acacia, Dark Oak | Mangrove, Cherry | Crimson, Warped
+
+Name a type of leaves in Minecraft.
+Oak Leaves, Spruce Leaves | Paper | Birch Leaves, Jungle Leaves | Cherry Leaves, Azalea Leaves | Mangrove Leaves, Pale Oak Leaves | Flowering Azalea Leaves
+
+Name a type of mushroom or fungus block or item in Minecraft.
+Red Mushroom, Brown Mushroom | Mycelium | Mushroom Stem, Mushroom Block | Crimson Fungus, Warped Fungus | Shroomlight | Mushroom Stew
+
+Name a type of bucket in Minecraft.
+Water Bucket, Lava Bucket, Bucket | Bucket list | Milk Bucket, Powder Snow Bucket | Cod Bucket, Axolotl Bucket | Pufferfish Bucket, Tadpole Bucket | Salmon Bucket, Tropical Fish Bucket
+
+Name a type of minecart in Minecraft.
+Minecart, Chest Minecart | Mine | TNT Minecart, Hopper Minecart | Furnace Minecart | Spawner Minecart | Command Block Minecart
+
+Name a type of skull, head or face you can place in Minecraft.
+Creeper Head, Skeleton Skull | Face | Zombie Head, Player Head | Wither Skeleton Skull | Dragon Head | Piglin Head
+
+Name a type of candle or cake item in Minecraft.
+Candle, Cake | Birthday | Red Candle | White Candle, Blue Candle | Candle Cake | Light Gray Candle
