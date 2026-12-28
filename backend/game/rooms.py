@@ -152,6 +152,7 @@ class GameRooms:
         return room
 
     async def create_room(self, user: dict[str, Any], mode: str = "multiplayer", category: str = "") -> None:
+        await self._leave_old_rooms(user)
         room = self._new_room([user], mode, category)
         await self._load_skin(room["players"][user["id"]])
         if mode != "multiplayer":
@@ -277,6 +278,7 @@ class GameRooms:
             await self._error(user["id"], "room_started", "That game has already started.")
             return
         if not already_joined:
+            await self._leave_old_rooms(user, keep=code)
             player = room["players"].setdefault(user["id"], self._player(user))
             await self._load_skin(player)
         await self._broadcast(room)
@@ -495,6 +497,34 @@ class GameRooms:
             if room["host_id"] == user["id"]:
                 room["host_id"] = next(iter(room["players"]))
             await self._broadcast(room)
+            return
+        if room["status"] != "playing":
+            return
+        # Remove the player so this game stops sending them its questions.
+        player = room["players"].pop(user["id"])
+        player.update(forfeited=True, answered=True, checking=False, pending=None)
+        if not room["players"]:
+            self.rooms.pop(room["code"], None)
+            for task_name in ("timer", "transition"):
+                if room[task_name] is not None:
+                    room[task_name].cancel()
+            room["status"] = "finished"
+            return
+        if room["host_id"] == user["id"]:
+            room["host_id"] = next(iter(room["players"]))
+        if all(other["answered"] for other in room["players"].values()):
+            if room["timer"] is not None:
+                room["timer"].cancel()
+                room["timer"] = None
+            self._schedule_advance(room)
+        else:
+            self._resume_round_if_ready(room)
+        await self._broadcast(room)
+
+    async def _leave_old_rooms(self, user, keep=None) -> None:
+        for room in list(self.rooms.values()):
+            if room["code"] != keep and not room["online"] and user["id"] in room["players"]:
+                await self.leave_room(user, room["code"])
 
     def _find_room(self, raw_code: Any) -> dict[str, Any] | None:
         return self.rooms.get(raw_code.strip().upper()) if isinstance(raw_code, str) else None
