@@ -269,7 +269,7 @@ export function HomePage({ onConnectionStatus }: { onConnectionStatus?: (status:
                 {me?.forfeited ? (
                   <p className="answered-state">You left the match. The remaining divers are still playing.</p>
                 ) : answered ? (
-                  <div className="answered-state">
+                  <div key="answered" className="answered-state">
                     <strong>Dive recorded</strong>
                     <span>
                       {me?.last_answer} · {me?.last_tier?.replaceAll("_", " ")}
@@ -288,7 +288,7 @@ export function HomePage({ onConnectionStatus }: { onConnectionStatus?: (status:
                     )}
                   </div>
                 ) : room.confirm ? (
-                  <div className="answered-state" role="group" aria-label="Confirm your answer">
+                  <div key="confirm" className="answered-state" role="group" aria-label="Confirm your answer">
                     <p>You typed “{room.confirm.typed}”. Did you mean <strong>{room.confirm.answer}</strong>?</p>
                     <button type="button" autoFocus className="primary-button" onClick={() => send({ type: "game.confirm", code: room.code, accept: true })}>
                       Yes, use it
@@ -298,7 +298,7 @@ export function HomePage({ onConnectionStatus }: { onConnectionStatus?: (status:
                     </button>
                   </div>
                 ) : me?.checking ? (
-                  <div className="answered-state">
+                  <div key="answered" className="answered-state">
                     <strong>Checking with web sources…</strong>
                     <span>{answer}</span>
                     <small>This can take a few seconds. The round timer is paused while answers are checked.</small>
