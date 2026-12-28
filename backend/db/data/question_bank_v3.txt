@@ -1850,3 +1850,454 @@ Van Gogh, Queen Victoria | Voldemort | Voltaire, Vivaldi | Vasco da Gama, Vlad t
 
 Name a god or goddess from Hinduism.
 Shiva, Vishnu, Ganesha | Avatar | Brahma, Krishna, Lakshmi | Kali, Hanuman, Durga | Saraswati, Parvati, Rama | Kartikeya, Ayyappan
+
+[Minecraft]
+Name a block that needs Silk Touch to collect as itself in Minecraft.
+Glass, Ice | Grass Block | Stone, Glowstone, Bookshelf | Mycelium, Podzol | Sculk, Ender Chest | Turtle Egg
+
+Name a block that can be waterlogged in Minecraft.
+Stairs, Slabs, Fence | Water | Chest, Ladder, Trapdoor | Sign, Lantern, Glass Pane | Campfire, Sea Pickle | Sculk Sensor, Big Dripleaf
+
+Name a block you can break instantly by hand in Minecraft.
+Torch, Flower | Air | Tall Grass, Redstone Dust | Sapling, TNT | Slime Block, Lily Pad | Scaffolding, Tripwire
+
+Name a block that changes over time in Minecraft.
+Crops, Copper | Clock | Sapling, Ice, Farmland | Sugar Cane, Turtle Egg | Frogspawn, Budding Amethyst | Pointed Dripstone, Sniffer Egg
+
+Name a block that can be dyed or comes in 16 colours in Minecraft.
+Wool, Concrete | Sheep | Terracotta, Glass, Bed | Carpet, Candle, Banner | Shulker Box, Concrete Powder | Harness, Glazed Terracotta
+
+Name a block a piston cannot push in Minecraft.
+Obsidian, Bedrock | Piston that is extended=Extended Piston | Chest, Furnace | Enchanting Table, Beacon | Respawn Anchor, Lodestone | Reinforced Deepslate, Vault
+
+Name a block that redstone can activate in Minecraft.
+Door, Redstone Lamp, TNT | Player | Piston, Dispenser, Trapdoor | Note Block, Dropper, Fence Gate | Bell, Hopper | Copper Bulb, Crafter
+
+Name a block that gives off particles in Minecraft.
+Torch, Campfire, Portal | Block you're breaking=Any block being broken | Cherry Leaves, Enchanting Table | Crying Obsidian, Ender Chest | Spore Blossom, Respawn Anchor | Creaking Heart, Pale Oak Leaves
+
+Name a block that can hold or store items in Minecraft.
+Chest, Barrel | Cake | Furnace, Hopper, Shulker Box | Dispenser, Dropper, Lectern | Decorated Pot, Chiseled Bookshelf | Suspicious Sand, Vault
+
+Name a block that is hard to mine in Minecraft.
+Obsidian, Ancient Debris | Bedrock | Netherite Block, Crying Obsidian | Ender Chest, Anvil | Respawn Anchor, Reinforced Deepslate | Heavy Core
+
+Name a block that bounces or slows entities in an unusual way in Minecraft.
+Slime Block, Cobweb | Trampoline bed=Bed | Honey Block, Soul Sand | Powder Snow, Ice | Bubble Column | Sweet Berry Bush
+
+Name a block you can strip or scrape with an axe in Minecraft.
+Oak Log, Spruce Log | Oxidized Copper | Waxed Copper, Crimson Stem | Bamboo Block | Warped Hyphae | Pale Oak Wood
+
+Name a block you can change with a shovel in Minecraft.
+Grass Block, Dirt | Snow | Podzol, Mycelium | Coarse Dirt | Rooted Dirt | Campfire
+
+Name a block a hoe is useful on in Minecraft.
+Dirt, Grass Block | Leaves | Coarse Dirt | Rooted Dirt | Hay Bale | Sculk Catalyst
+
+Name an item with a durability bar in Minecraft.
+Pickaxe, Sword | Health bar | Bow, Armour, Shield | Fishing Rod, Shears | Brush, Elytra | Carrot on a Stick
+
+Name an item you use by holding right-click in Minecraft.
+Bow, Food | Mouse | Shield, Potion | Crossbow, Spyglass | Trident, Brush | Goat Horn, Milk Bucket
+
+Name an item that can't be crafted in Minecraft.
+Saddle, Elytra | Air | Name Tag, Totem of Undying | Trident, Nether Star | Enchanted Golden Apple, Heart of the Sea | Heavy Core, Echo Shard
+
+Name a renewable resource in Minecraft.
+Wood, Wheat | Patience | Cobblestone, Iron, Wool | Lava, Obsidian, Ice | Clay, Dripstone | Amethyst, Tuff
+
+Name a non-renewable resource in Minecraft.
+Diamond, Ancient Debris | Time | Netherite, Elytra | Deepslate | Reinforced Deepslate | Dragon Egg
+
+Name a rare item players show off in Minecraft.
+Elytra, Netherite Armour | Dirt | Dragon Egg, Beacon, Totem | Enchanted Golden Apple, Music Disc | Mob Head, Trim Template | Silence Armour Trim
+
+Name an item you can get only once per world or in very limited supply in Minecraft.
+Dragon Egg | Your first diamond | Reinforced Deepslate | Petrified Oak Slab | Command Block | Spawn Egg
+
+Name a sacrificial or throwaway item players carry in Minecraft.
+Dirt, Cobblestone | Friends | Water Bucket, Boat | Gravel, Scaffolding | Wooden tools | Netherrack
+
+Name a smithing template or armour trim name in Minecraft.
+Netherite Upgrade, Sentry | Trim | Coast, Wild, Dune | Ward, Silence, Vex | Spire, Snout, Rib, Eye | Bolt, Flow, Host, Raiser, Shaper, Tide, Wayfinder
+
+Name a pottery sherd design in Minecraft.
+Angler, Archer | Clay | Arms Up, Blade, Brewer | Danger, Explorer, Friend | Heartbreak, Howl, Miner, Mourner | Plenty, Prize, Sheaf, Snort, Flow, Guster, Scrape
+
+Name a banner pattern or design element in Minecraft.
+Creeper, Skull | Banner | Flower, Mojang | Globe, Snout | Flow, Guster | Field Masoned, Bordure Indented
+
+Name a horse or mount statistic or trait in Minecraft.
+Speed, Jump height | Name | Health, Colour | Markings | Tameness | Temper
+
+Name a type of potion container or version in Minecraft.
+Potion, Splash Potion | Bucket | Lingering Potion | Water Bottle, Awkward Potion | Mundane Potion, Thick Potion | Ominous Bottle
+
+Name a way to get rid of a status effect in Minecraft.
+Drink milk, Wait | Log off | Die | Honey Bottle for poison=Honey Bottle | Totem of Undying | Command
+
+Name a way to heal or regain health in Minecraft.
+Eat food, Regeneration | Restart | Golden Apple, Potion of Healing | Beacon, Suspicious Stew | Totem of Undying | Enchanted Golden Apple
+
+Name a way to lose hunger in Minecraft.
+Sprinting, Jumping | Waiting | Fighting, Mining | Swimming | Hunger effect | Regenerating health
+
+Name a reason you might respawn at world spawn in Minecraft.
+No bed, Bed destroyed | Being new | Bed obstructed | Anchor empty | Anchor in Overworld | Spawn point reset by command
+
+Name a way to break a fall with something you place last second in Minecraft.
+Water, Hay Bale | Luck | Boat, Slime Block | Cobweb, Ladder | Powder Snow, Vines | Scaffolding, Twisting Vines
+
+Name a way to get underwater breathing in Minecraft.
+Turtle Helmet, Potion | Hold your breath | Respiration, Conduit | Bubble Column | Door trick | Breath of the Nautilus
+
+Name a way to see in the dark in Minecraft.
+Torches, Night Vision | Turn up brightness | Glowstone, Lanterns | Golden Carrot brewing | Suspicious Stew | Conduit Power
+
+Name a way to defend your base from intruders in Minecraft.
+Walls, Lava | Ask nicely | Traps, Iron Door | Moat, TNT trap | Tripwire, Observer alarm | Sculk Shrieker
+
+Name a type of redstone contraption in Minecraft.
+Door, Farm | Redstone | Trap, Elevator | Item sorter, Clock | Flying machine, TNT cannon | Calculator, T flip-flop
+
+Name a redstone signal source you might hide in a trap in Minecraft.
+Pressure Plate, Tripwire | Spy | Observer, Trapped Chest | Sculk Sensor, Target | Daylight Detector | Lectern
+
+Name a famous Minecraft glitch or quirk.
+Far Lands, Item duplication | Feature | Quasi-connectivity, Ghost blocks | Zero-tick farming | Boat fall damage | Bedrock breaking
+
+Name a piece of Minecraft slang.
+Noob, GG | Slang | Grief, Mob, Spawn | AFK, Nether hub | Cobble, Strip mine | Skybase, Lag back
+
+Name a Minecraft building style.
+Medieval, Modern | Dirt hut | Cottagecore, Fantasy | Steampunk, Japanese | Gothic, Desert | Brutalist, Solarpunk
+
+Name a mining technique in Minecraft.
+Strip mining, Branch mining | Digging straight down | Caving | Staircase mining | Bed mining | TNT mining, Beacon mining
+
+Name a thing you should never do in Minecraft.
+Dig straight down, Punch a Piglin | Quit | Look at an Enderman, Sleep in the Nether | Attack a Zombified Piglin | Carry everything into lava | Trigger a Warden
+
+Name a Minecraft death message cause.
+Fell, Lava | Drowned | Blown up, Slain | Pricked, Suffocated | Kinetic energy, Intentional game design | Skewered, Squashed
+
+Name an advancement name or goal in Minecraft.
+Stone Age, Diamonds! | Goal | Acquire Hardware, The End? | Monster Hunter, Hot Stuff | Sweet Dreams, Sniper Duel | Two by Two, Arbalistic
+
+Name a game rule in Minecraft.
+keepInventory, doDaylightCycle | Golden rule | mobGriefing, doMobSpawning | doFireTick, doWeatherCycle | randomTickSpeed | playersSleepingPercentage, maxEntityCramming
+
+Name a world type or world creation option in Minecraft.
+Default, Superflat | Real world | Large Biomes, Amplified | Single Biome, Seed | Bonus Chest | Debug Mode
+
+Name a video or graphics setting in Minecraft.
+Render distance, Brightness | Graphics card | FOV, VSync | Smooth lighting, Clouds | Particles, Mipmap Levels | View Bobbing, Entity Shadows
+
+Name a sound category in the audio settings in Minecraft.
+Music, Master | Sound | Weather, Blocks | Players, Ambient | Hostile Creatures, Jukebox | Voice, UI
+
+Name something shown on the debug screen in Minecraft.
+Coordinates, FPS | Bugs | Biome, Facing | Light level, Time | Chunk, Targeted block | Local difficulty, Memory
+
+Name a multiplayer server feature or role in Minecraft.
+Admin, Lobby | Waiter | Whitelist, Spawn | Economy, Shop | Land claims, Ranks | Anticheat, Warps
+
+Name a type of Minecraft video or series.
+Let's Play, Survival | Movie | Speedrun, Manhunt | Parody song, Mod showcase | 100 Days, Hardcore | Machinima, Tutorial
+
+Name a popular type of mod or add-on in Minecraft.
+Shaders, Maps | Modern Art | OptiFine, Minimap | Create, JEI | Furniture mods, Dimension mods | Sodium, Twilight Forest
+
+Name a Minecraft developer or person linked to Mojang.
+Notch, Jeb | Steve | Dinnerbone, C418 | Agnes Larsson, Lena Raine | Grumm, Searge | Kumi Tanioka, Kristoffer Zetterstrand
+
+Name a composer or artist whose work is in Minecraft.
+C418, Lena Raine | Note Block | Kristoffer Zetterstrand | Aaron Cherof, Kumi Tanioka | Samuel Aberg | Amos Roddy, Hyper Potions
+
+Name a feature of the original early versions in Minecraft.
+Grass, Cobblestone | Elytra | Zombies, Sand | Rana, Black Steve | Far Lands, Gears | Cloth blocks, Beast Boy
+
+Name a thing that only happens during a thunderstorm in Minecraft.
+Lightning strikes | Rain stops=Rain | Skeleton Horse trap, Charged Creeper | Villager becomes Witch, Channeling works | Pig becomes Zombified Piglin, Mooshroom changes colour | You can sleep
+
+Name a thing that rain does in Minecraft.
+Puts out fire, Fills cauldrons | Gets you wet | Grows farmland moisture, Hurts Endermen | Powers Riptide | Lets fishing go faster | Hurts Blazes and Striders
+
+Name a thing the time of day affects in Minecraft.
+Mob spawning, Sleeping | Your bedtime | Villager schedules, Bees | Undead burning, Daylight Detector | Eyeblossom, Creaking | Clock, Moon phases
+
+Name something a villager does during the day in Minecraft.
+Work, Trade | Sleep | Farm, Gossip | Share food, Breed | Ring the bell, Panic | Play tag
+
+Name something a cat does in Minecraft.
+Purrs, Meows | Barks | Sits on chests, Scares Creepers | Brings gifts, Sleeps on beds | Hunts rabbits | Hunts baby turtles
+
+Name something a wolf does in Minecraft.
+Barks, Follows | Meows | Howls, Attacks skeletons | Shakes off water, Begs | Hunts sheep | Growls when angry
+
+Name something a bee does in Minecraft.
+Pollinates, Stings | Spelling bee | Makes honey, Flies to hive | Grows crops | Dies after stinging | Sleeps at night and in rain
+
+Name something an Enderman does in Minecraft.
+Teleports, Carries blocks | Smiles | Avoids water, Screams | Attacks Endermites | Opens its mouth | Dodges arrows
+
+Name something an Iron Golem does in Minecraft.
+Protects villagers, Attacks | Irons clothes | Offers poppies, Patrols | Flings mobs | Cracks when damaged | Repaired with ingots
+
+Name something a fox does in Minecraft.
+Sleeps, Jumps | Says the fox=What does the fox say | Steals items, Hunts chickens | Picks berries, Pounces | Gets stuck in snow | Carries totem
+
+Name something a player can do to a mob besides attacking in Minecraft.
+Feed, Tame | Stare | Name, Leash | Breed, Ride | Shear, Milk | Brush, Dye
+
+Name an item used to tame or earn a mob's trust in Minecraft.
+Bone, Fish | Love | Seeds, Golden Apple | Riding | Nautilus food=Pufferfish | Salmon
+
+Name a mob that you can put in a bucket in Minecraft.
+Cod, Salmon | Cow | Axolotl, Tadpole | Pufferfish | Tropical Fish | Sulfur Cube
+
+Name a mob that can be leashed in Minecraft.
+Cow, Horse | Boat | Sheep, Pig, Wolf | Dolphin, Llama | Frog, Allay | Happy Ghast, Sniffer
+
+Name a mob that can pick up items in Minecraft.
+Zombie, Villager | Hopper | Fox, Allay | Skeleton, Piglin | Panda, Dolphin | Copper Golem
+
+Name a mob that can open or break doors in Minecraft.
+Villager, Zombie | Key | Piglin, Vindicator | Pillager | Piglin Brute | Evoker
+
+Name a mob that splits, summons or creates other mobs in Minecraft.
+Slime, Evoker | Spawner | Magma Cube, Wither | Zombie | Chicken | Silverfish
+
+Name a mob that is harmless to you in Minecraft.
+Chicken, Sheep | Creeper without legs=Armor Stand | Bat, Villager | Allay, Cod | Sniffer, Mooshroom | Tadpole
+
+Name a mob that attacks with a ranged attack in Minecraft.
+Skeleton, Ghast | Player | Blaze, Witch | Drowned, Pillager | Shulker, Breeze | Llama, Snow Golem
+
+Name a mob that can be found riding another mob in Minecraft.
+Skeleton, Zombie | Player | Chicken Jockey, Piglin | Husk, Parched | Drowned | Strider
+
+Name a mob players often build farms for in Minecraft.
+Creeper, Zombie, Skeleton | Player | Enderman, Blaze | Guardian, Slime | Shulker, Wither Skeleton | Breeze, Bogged
+
+Name a mob people find the most annoying in Minecraft.
+Creeper, Phantom | Your friend | Skeleton, Silverfish | Baby Zombie, Vex | Endermite, Wandering Trader | Breeze
+
+Name a mob people find the cutest in Minecraft.
+Axolotl, Cat | Creeper | Fox, Panda, Wolf | Bee, Allay | Sniffer, Frog | Armadillo, Happy Ghast
+
+Name a mob with an unusually large size in Minecraft.
+Ender Dragon, Ghast | Giant | Ravager, Warden | Iron Golem, Sniffer | Happy Ghast | Elder Guardian
+
+Name a mob that is very small in Minecraft.
+Silverfish, Bee | Baby Zombie | Endermite, Vex | Bat, Tadpole | Frog, Parrot | Ghastling
+
+Name something you could name with a name tag for a special effect in Minecraft.
+Sheep, Rabbit | Your dog | jeb_, Dinnerbone | Grumm | Toast | Johnny
+
+Name an easter egg or hidden reference in the game in Minecraft.
+jeb_ sheep, Dinnerbone | Chocolate egg | Splash text, Johnny Vindicator | Toast rabbit, Killer Bunny | Creepy cave sounds | Herobrine in patch notes
+
+Name something you might read in the title screen splash text in Minecraft.
+Also try Terraria!, Woo! | Splash potion | 100% pure!, Awesome! | Kinda like Lego! | Now with multiplayer! | Ceci n'est pas une title screen!
+
+Name something on the title screen or main menu in Minecraft.
+Singleplayer, Multiplayer | Title | Options, Realms | Quit Game, Splash text | Panorama | Accessibility button
+
+Name something in the inventory screen in Minecraft.
+Armour slots, Hotbar | Pockets | Crafting grid, Recipe book | Off-hand slot, Character model | Status effects, Search tab | Crafting result slot
+
+Name something displayed on your HUD in Minecraft.
+Health, Hunger | HUD | Hotbar, XP bar | Armour, Air bubbles | Crosshair, Boss bar | Horse jump bar, Locator Bar
+
+Name a way to mark or remember a location in Minecraft.
+Map, Torch trail | Memory | Coordinates, Banner | Beacon, Sign | Lodestone, Tall pillar | Recovery Compass
+
+Name a way to move items automatically in Minecraft.
+Hopper, Water stream | Ask a friend | Dropper, Minecart | Allay, Copper Golem | Bubble Column | Soul Sand elevator
+
+Name a way to make a player or mob go upwards in Minecraft.
+Ladder, Stairs | Hope | Bubble Column, Elytra | Levitation, Scaffolding | Wind Charge | Happy Ghast
+
+Name a source of XP you can leave running while away in Minecraft.
+Mob farm, Furnace array | Sleeping | Kelp smelting | Cactus smelting | Guardian farm | Sculk farm
+
+Name a reason a player might go back to the Overworld from the Nether in Minecraft.
+Sleep, Store loot | Homesickness | Farm, Trade | Water, Food | Repair gear | Cure a villager
+
+Name something that doesn't work or behaves differently in the Nether in Minecraft.
+Water, Bed | Gravity | Clock, Compass | Ice, Sleeping | Daylight Detector, Wet Sponge dries | Lava flows farther
+
+Name something you do to prepare before going to the End in Minecraft.
+Get armour, Collect Eyes of Ender | Say goodbye | Bring beds, Bow | Make Slow Falling, Bring blocks | Carry a Pumpkin | Ender Chest setup
+
+Name a step needed to beat the game in Minecraft.
+Get iron, Enter Nether | Enjoy yourself | Blaze Rods, Ender Pearls | Find Stronghold, Kill Dragon | Fill End Portal | Destroy End Crystals
+
+Name something you can do after beating the Ender Dragon in Minecraft.
+Get Elytra, Build | Quit | Respawn Dragon, Explore outer End | Fight Wither | Get Shulker Boxes | Get Dragon Head
+
+Name a thing needed to set up an enchanting area in Minecraft.
+Enchanting Table, Bookshelves | Magic | Lapis Lazuli, XP | Obsidian, Diamonds | Anvil, Grindstone | Candle to block bookshelves=Candle
+
+Name something you might do at an anvil in Minecraft.
+Repair, Rename | Forge iron | Combine enchantments | Apply Enchanted Book | Drop it on mobs | Make Mace repairs=Repair a Mace
+
+Name something you might do at a smithing table in Minecraft.
+Upgrade to Netherite, Apply trim | Smith | Use template | Trim armour with Emerald | Give a villager a job | Change trim colour
+
+Name something you might do with a cauldron in Minecraft.
+Hold water, Hold lava | Cook soup | Wash banners, Collect snow | Wash leather armour | Put out fire | Drip collection
+
+Name something you might do with a composter in Minecraft.
+Make Bone Meal, Add seeds | Compose music | Give a villager a job | Feed it with a Hopper | Measure with a Comparator | Add Cake
+
+Name something you might do with a campfire in Minecraft.
+Cook food, Make light | Sing songs | Calm bees, Make smoke signals | Deter mobs | Burn arrows | Make XP from cooking
+
+Name something you might do with a lectern in Minecraft.
+Read a book, Give a job | Give a lecture | Emit a redstone signal | Share a story | Collect the book | Comparator page reader
+
+Name something you might do with a jukebox in Minecraft.
+Play a disc | Dance alone=Dance | Make Parrots dance, Make Allays dance | Comparator signal | Feed with Hopper | Lure players
+
+Name something you might do with a note block in Minecraft.
+Play a note, Make music | Take notes | Change pitch, Change instrument | Attract Allays | Alarm | Mob head sounds
+
+Name a note block instrument sound in Minecraft.
+Bass, Harp | Kazoo | Bell, Flute, Guitar | Chime, Xylophone, Snare | Cow Bell, Didgeridoo, Banjo | Bit, Pling, Trumpet
+
+Name a block with more than one texture side or face you can tell apart in Minecraft.
+Grass Block, Crafting Table | Dice | TNT, Furnace, Pumpkin | Barrel, Observer | Loom, Smithing Table | Jigsaw Block
+
+Name a block that can be rotated or faces a direction in Minecraft.
+Stairs, Furnace | Player | Logs, Chest, Piston | Observer, Glazed Terracotta | Lectern, Barrel | Froglight
+
+Name a block you might use as a roof in Minecraft.
+Planks, Stairs | Sky | Slabs, Bricks | Deepslate Tiles, Spruce Wood | Copper, Prismarine | Mud Bricks, Purpur
+
+Name a block you might use as a floor in Minecraft.
+Planks, Stone | Lava | Wool, Carpet, Concrete | Glass, Deepslate Tiles | Quartz, Terracotta | Glazed Terracotta, Mosaic
+
+Name a block you might use for a window in Minecraft.
+Glass, Glass Pane | Air | Stained Glass, Iron Bars | Trapdoor, Tinted Glass | Fence, Copper Grate | Scaffolding
+
+Name a block or item used as a chair or table in builds in Minecraft.
+Stairs, Slab | Floor | Trapdoor, Sign, Fence | Pressure Plate, Carpet | Scaffolding, Banner | Minecart, Loom
+
+Name a block or item used as pretend food or kitchen furniture in builds in Minecraft.
+Furnace, Cauldron | Hunger | Item Frame, Smoker | Tripwire Hook, Trapdoor | Iron Door, Piston | End Rod, Candle
+
+Name a block used to make a path or road in Minecraft.
+Dirt Path, Cobblestone | Yellow brick road | Gravel, Planks | Stone Bricks, Coarse Dirt | Andesite, Packed Mud | Blue Ice
+
+Name a way to make a boat or player go very fast in Minecraft.
+Elytra, Ice | Sprinting uphill | Blue Ice, Firework Rocket | Speed Potion, Horse | Riptide, Soul Speed | Minecart boosters
+
+Name a thing that needs Lapis, XP or levels in Minecraft.
+Enchanting, Anvil repair | Levelling | Renaming, Combining books | Cleric trade | Grindstone returns XP | Mending
+
+Name an item Mending or Unbreaking helps keep alive in Minecraft.
+Elytra, Pickaxe | Your friendship | Sword, Armour | Fishing Rod, Trident | Shears, Flint and Steel | Brush, Carrot on a Stick
+
+Name a curse or downside enchantment or item effect in Minecraft.
+Curse of Vanishing, Curse of Binding | Curses | Bad Omen | Hunger from Rotten Flesh | Poisonous Potato | Ominous Bottle
+
+Name a food with a special effect when eaten in Minecraft.
+Golden Apple, Rotten Flesh | Hunger bar | Chorus Fruit, Spider Eye | Pufferfish, Suspicious Stew | Honey Bottle, Poisonous Potato | Enchanted Golden Apple
+
+Name a food you can eat even when your hunger bar is full in Minecraft.
+Golden Apple, Chorus Fruit | Nothing | Enchanted Golden Apple, Honey Bottle | Suspicious Stew, Milk | Ominous Bottle | Potion
+
+Name an item that only comes from mobs in Minecraft.
+Ender Pearl, Blaze Rod | Trophies | Ghast Tear, Phantom Membrane | Shulker Shell, Rabbit Foot | Breeze Rod, Turtle Scute | Armadillo Scute
+
+Name an item you get through fishing that counts as treasure in Minecraft.
+Enchanted Book, Name Tag | Fish | Saddle, Bow | Nautilus Shell, Fishing Rod | Enchanted Fishing Rod, Enchanted Bow | Enchanted Book of Mending
+
+Name an item used in a potion that reverses or changes an effect in Minecraft.
+Fermented Spider Eye, Redstone | Water | Glowstone Dust, Gunpowder | Dragon's Breath | Spider Eye | Sugar
+
+Name a thing you can collect with an empty hand from a plant in Minecraft.
+Sweet Berries, Glow Berries | Splinters | Apples, Seeds | Cocoa Beans, Melon Slices | Pitcher Pod, Torchflower Seeds | Cactus Flower
+
+Name a sign that a dangerous mob is nearby in Minecraft.
+Hissing, Growls | Music | Rattling bones, Heartbeat | Darkness effect, Web | Warden sniffing, Sculk shriek | Raid horn
+
+Name a way to lure or move a mob where you want in Minecraft.
+Boat, Lead | Asking | Food, Minecart | Water stream, Bell | Allay with note block | Goat Horn
+
+Name a way to trap a mob in Minecraft.
+Boat, Fence | Friendship | Minecart, Hole | Cobweb, Water | Trapdoor trick | Name tag and glass box
+
+Name a way to keep a mob from despawning in Minecraft.
+Boat, Name Tag | Staring | Leash, Minecart | Picked up item | Trading with villager | Bucketing a fish
+
+Name a thing that causes mobs to fight each other in Minecraft.
+Skeleton arrow, Player | Gossip | Ghast fireball, Llama spit | Goat ramming | Snow Golem snowball | Evoker fangs
+
+Name a mob that drops a music disc or helps you get one in Minecraft.
+Creeper, Skeleton | Jukebox | Ghast, Stray | Bogged | Parched | Husk
+
+Name a kind of head or skull block in Minecraft.
+Skeleton Skull, Creeper Head | Headache | Zombie Head, Wither Skeleton Skull | Player Head, Dragon Head | Piglin Head | Copper Golem Statue
+
+Name a thing you might see during a raid in Minecraft.
+Pillagers, Ravager | Police | Witch, Vindicator | Evoker, Bell ringing | Boss bar, Ominous Banner | Ravager riders
+
+Name a reward for winning a raid or trial in Minecraft.
+Emerald, Totem of Undying | Glory | Hero of the Village, Trial Key | Heavy Core, Saddle | Ominous Trial Key | Flow Banner Pattern
+
+Name something that can be found in an ocean ruin in Minecraft.
+Drowned, Chest | Ocean | Suspicious Sand, Treasure Map | Sniffer Egg, Magma Block | Angler Pottery Sherd, Gravel | Emerald
+
+Name something you can get by brushing a suspicious block in Minecraft.
+Pottery Sherd, Emerald | Dandruff | Sniffer Egg, Armour Trim | Music Disc, Coal | Wheat Seeds, Candle | Dead Bush
+
+Name a tool or item used to find a structure in Minecraft.
+Eye of Ender, Treasure Map | Luck | Explorer Map, Compass | Locate command | Seed map website | Lodestone
+
+Name a way to get free or cheap trades from villagers in Minecraft.
+Cure a zombie villager, Hero of the Village | Ask nicely | Popularity, Restock | Trade repeatedly | Gossip | Protect them
+
+Name an ingredient found only in the Nether in Minecraft.
+Nether Wart, Blaze Rod | Lava | Ghast Tear, Quartz | Magma Cream, Ancient Debris | Crimson Fungus | Soul Soil
+
+Name an item found only in the End in Minecraft.
+Elytra, Shulker Shell | The exit | Chorus Fruit, End Stone | Dragon Egg, Dragon Head | Dragon's Breath | Spire Armour Trim
+
+Name a light source that works underwater in Minecraft.
+Sea Lantern, Glowstone | The sun | Conduit, Sea Pickle | Shroomlight, Froglight | Jack o'Lantern, End Rod | Glow Lichen
+
+Name a sound that might make a player panic in Minecraft.
+Creeper hiss, Lava | Silence | Cave ambience, Ghast scream | Warden heartbeat, Zombie groan | Phantom screech | Sculk shrieker
+
+Name a chore players find boring but necessary in Minecraft.
+Mining, Farming | Playing | Collecting wood, Smelting | Sorting chests, Lighting caves | Clearing sand | Draining an ocean monument
+
+Name a megaproject a dedicated player might take on in Minecraft.
+Castle, City | Finishing | Pixel art, Perimeter | Full beacon, Mega base | World eater | Draining an ocean
+
+Name an animal or creature you might keep as a base pet in Minecraft.
+Dog, Cat | Pet rock | Parrot, Axolotl, Horse | Fox, Frog, Bee | Allay, Sniffer | Happy Ghast, Copper Golem
+
+Name a thing that makes a Minecraft base feel cosy.
+Fireplace, Carpet | Creepers outside | Lanterns, Bed | Bookshelves, Paintings | Candles, Flower pots | Trapdoor shutters
+
+Name a thing players commonly lose when they die far from home in Minecraft.
+Diamonds, Armour | Dignity | Tools, XP | Food, Elytra | Maps, Enchanted books | Named pet lead
+
+Name a way to recover items or survive a death in Minecraft.
+keepInventory, Run back | Cry | Recovery Compass, Coordinates | Totem of Undying, Friend guards items | Ender Chest backup | Chunk unloading
+
+Name a risky place to build a base in Minecraft.
+Lava lake, Nether | Your friend's house | Deep Dark, Ocean | The End, Swamp | Mountain peak, Pillager outpost | Nether roof
+
+Name a scenic place players choose to settle in Minecraft.
+Mountains, Beach | Home | Cherry Grove, Plains | Mushroom island, Jungle | Ice Spikes, Pale Garden | Windswept Savanna
+
+Name a resource that players often run short of early on in Minecraft.
+Food, Coal | Time | Iron, Wool | String, Leather | Sand, Gunpowder | Slime balls
+
+Name a resource that players end up with far too much of in Minecraft.
+Cobblestone, Dirt | Regrets | Rotten Flesh, Deepslate | Granite, Diorite | Andesite, Seeds | Tuff
