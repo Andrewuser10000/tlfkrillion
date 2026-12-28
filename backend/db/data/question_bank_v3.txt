@@ -941,3 +941,912 @@ Jupiter, Mars, Venus | Caesar | Neptune, Mercury, Cupid | Juno, Minerva, Saturn 
 
 Name a famous ship or voyage from history.
 Titanic, Mayflower | Friendship | Santa Maria, HMS Victory | Endeavour, Beagle, Bounty | Golden Hind, Endurance, Mary Rose | Fram, Kon-Tiki
+
+[Everyday Life]
+Name something purple you'd find at home.
+Grapes, Aubergine | Purple prose | Lavender, Towel, Red onion | Plum, Candle | Amethyst, Beetroot juice | Heather sprig, Violet creams
+
+Name something grey you'd find at home.
+Laptop, Sofa, Dust | Grey matter | Radiator, Fridge, Socks | Foil, Ash | Pewter mug, Pumice | Galvanised bucket, Slate coaster
+
+Name something silver you'd find at home.
+Spoon, Fork, Foil | Silver lining | Tap, Kettle, Coins | Frame, Key | Tray, Candlestick | Sugar tongs, Thimble
+
+Name something made of wood.
+Table, Chair, Door | Wooden acting | Pencil, Floor, Spoon | Violin, Fence, Ladder | Clog, Totem pole | Spurtle, Dibber
+
+Name something made of clay.
+Pot, Brick, Mug | Clay pigeon | Vase, Plate, Tiles | Flowerpot, Figurine | Tagine, Pipe | Ocarina, Cuneiform tablet
+
+Name something made of stone.
+Wall, Statue, House | Stone cold | Steps, Worktop, Gravestone | Castle, Bridge, Mortar | Millstone, Obelisk | Cairn, Quern
+
+Name something with legs that isn't alive.
+Table, Chair, Bed | Legs of wine | Sofa, Stool, Desk | Tripod, Trousers, Ladder | Easel, Piano | Trivet, Davit
+
+Name something with a door.
+House, Car, Fridge | Doorway | Oven, Cupboard, Shed | Washing machine, Plane, Lift | Safe, Cage, Advent calendar | Dolls' house, Airlock
+
+Name something with holes in it.
+Sieve, Net, Donut | An argument | Colander, Shoe, Belt | Flute, Button, Sponge | Crumpet, Golf course | Pegboard, Ocarina
+
+Name something with a screw top.
+Bottle, Jar | Screwdriver | Toothpaste, Jam jar, Flask | Petrol cap, Glue | Lipstick tube, Water filter | Film canister, Specimen pot
+
+Name something you push.
+Door, Button, Pram | Your luck | Trolley, Swing, Wheelbarrow | Lawnmower, Broom | Plunger, Drawing pin | Turnstile, Capstan
+
+Name something you squeeze.
+Toothpaste, Sponge, Lemon | Past a crowd | Stress ball, Ketchup bottle | Hand, Trigger, Tube | Accordion, Piping bag | Bellows, Honey bear
+
+Name something you twist.
+Lid, Knob, Cap | The truth | Doorknob, Towel, Key | Balloon animal, Ankle | Rubik's Cube, Pepper mill | Tourniquet, Spindle
+
+Name something you wash.
+Clothes, Hands, Car | Away your sins | Dishes, Hair, Face | Windows, Dog, Floor | Gravel for a tank, Rice | Fleece, Film negatives
+
+Name something you climb.
+Stairs, Tree, Ladder | The charts | Mountain, Wall, Hill | Rope, Fence, Rocks | Climbing frame, Mast | Rigging, Scree
+
+Name something you throw.
+Ball, Frisbee | A party | Stone, Dart, Rubbish | Confetti, Javelin, Dice | Boomerang, Bouquet | Caber, Welly
+
+Name something you kick.
+Ball | A habit | Door, Can, Legs | Leaves, Tyres | Punch bag, Stone | Hacky sack, Shuttlecock
+
+Name something you press.
+Button, Key, Doorbell | The press | Flowers, Shirt, Switch | Garlic, Grapes, Panini | Olives, Charm | Tofu, Seal
+
+Name something you ride.
+Bike, Horse, Bus | Your luck out | Motorbike, Train, Wave | Scooter, Lift, Rollercoaster | Camel, Unicycle | Pennyfarthing, Palanquin
+
+Name something you pour.
+Water, Tea, Milk | Scorn | Juice, Coffee, Wine | Cereal, Concrete, Gravy | Candle wax, Batter | Libation, Molten lead
+
+Name something you plant.
+Seeds, Trees, Flowers | A kiss | Bulbs, Vegetables | Flag, Feet | Hedge, Evidence | Landmine, Rice seedlings
+
+Name something you burn.
+Wood, Candle, Toast | Bridges | Paper, Coal, Incense | Calories, Rubber | Midnight oil, CD | Sage bundle, Yule log
+
+Name something that smells bad.
+Rubbish, Feet, Sewage | A fishy story | Rotten eggs, Skunk, Manure | Sweat, Wet dog | Stink bomb, Durian | Corpse flower, Ambergris fresh
+
+Name something that's hot.
+Sun, Fire, Oven | Hot gossip | Coffee, Kettle, Lava | Iron, Sauna, Chilli | Radiator, Exhaust pipe | Branding iron, Crucible
+
+Name something that's wet.
+Water, Rain, Sea | Wet blanket | Fish, Dog's nose, Towel | Paint, Grass | Sponge, Mop | Flannel, Bog
+
+Name something that's shiny.
+Diamond, Gold, Mirror | A shiner | Coin, Glass, Car | Foil, Star, Shoes | Sequins, Chrome | Mother of pearl, Pyrite
+
+Name something that's quiet.
+Library, Mouse, Night | Quiet quitting | Snow, Whisper, Church | Electric car, Cat | Feather, Cemetery | Owl flight, Anechoic room
+
+Name something that's sharp.
+Knife, Needle, Razor | Sharp dresser | Scissors, Pin, Glass | Thorn, Tooth, Pencil | Scalpel, Claw | Obsidian flake, Awl
+
+Name a job that starts with the letter E.
+Engineer, Electrician | Employee | Editor, Economist | Estate agent, Entertainer | Embalmer, Executive | Ecologist, Engraver
+
+Name a job that starts with the letter F.
+Farmer, Firefighter, Florist | Freelancer | Fisherman, Fashion designer | Flight attendant, Forester | Farrier, Fletcher | Fuller, Falconer
+
+Name a job that starts with the letter G.
+Gardener, Guard | Grandparent | Glazier, Geologist | Groom, Gamekeeper | Goldsmith, Graphic designer | Gondolier, Gilder
+
+Name a job that starts with the letter S.
+Scientist, Surgeon, Singer | Student | Soldier, Sailor, Secretary | Surveyor, Stuntman | Sommelier, Stonemason | Saddler, Scrivener
+
+Name a job that starts with the letter T.
+Teacher, Tailor | Tooth fairy | Taxi driver, Translator | Therapist, Trader | Taxidermist, Thatcher | Tanner, Toastmaster
+
+Name a job that starts with the letter H.
+Hairdresser, Headteacher | Housewife | Historian, Host | Herbalist, Hypnotist | Horologist, Haberdasher | Hydrologist, Hawker
+
+Name a job that starts with the letter W.
+Waiter, Writer | Worker | Welder, Window cleaner | Warden, Weaver | Web designer, Wrestler | Wheelwright, Wainwright
+
+Name something you'd see in a museum.
+Paintings, Statues, Fossils | Old man | Mummy, Skeleton, Gift shop | Guard, Plaques, Armour | Diorama, Coins | Astrolabe, Mourning jewellery
+
+Name something you'd see at a cinema.
+Screen, Popcorn, Seats | Film buff | Tickets, Posters, Projector | Usher, 3D glasses | Cup holder, Exit signs | Anamorphic lens, Curtain
+
+Name something you'd see at a laundrette.
+Washing machine, Clothes, Dryer | Money laundering | Soap, Basket, Bench | Change machine, Lint | Folding table, Service wash bag | Spin dryer token, Starch
+
+Name something you'd see at a butcher's.
+Meat, Knife, Sausages | Butchery of language | Apron, Scales, Counter | Cleaver, Hooks, Mincer | Block, Sawdust | Bone saw, Twine
+
+Name something you'd see at an optician's.
+Glasses, Eye chart, Mirror | Eyes | Frames, Lenses, Chair | Light, Contact lenses | Puff tester, Trial frame | Ophthalmoscope, Pupilometer
+
+Name something you'd see at a police station.
+Police, Cells, Desk | The Police band | Handcuffs, Uniforms, Posters | Evidence bags, Interview room | Breathalyser, Fingerprint kit | Custody clock, Lost property tags
+
+Name something you'd see in a science fiction spaceship.
+Controls, Screens, Windows | Science | Lasers, Captain's chair | Airlock, Robots, Pods | Teleporter, Warp drive | Replicator, Jefferies tube
+
+Name something you'd see at a building's entrance.
+Door, Sign, Mat | Entrancement | Bell, Lights, Steps | Intercom, Ramp, Bin | Security desk, Turnstile | Boot scraper, Foundation stone
+
+Name a supermarket chain.
+Tesco, Walmart, Aldi | Market Garden | Lidl, Sainsbury's, Costco | Kroger, Carrefour, Asda | Spar, Publix, Bonus | Kronan, Piggly Wiggly
+
+Name a coffee shop chain.
+Starbucks, Costa | The Coffee Bean | Dunkin', Tim Hortons, Caffe Nero | Pret, Peet's | Dutch Bros, Luckin | Te og Kaffi, Philz
+
+Name a camera brand.
+Canon, Nikon, Sony | Loose cannon | GoPro, Fujifilm, Kodak | Polaroid, Panasonic, Olympus | Leica, Pentax | Hasselblad, Lomography
+
+Name a television or electronics brand.
+Samsung, Sony, LG | Apple of TV | Panasonic, Philips, Toshiba | Hisense, TCL, Sharp | JVC, Grundig | Loewe, Bang and Olufsen
+
+Name a toy brand.
+Lego, Barbie, Hot Wheels | Toys R Us | Nerf, Playmobil, Fisher-Price | Play-Doh, Transformers, Sylvanian Families | Meccano, Brio | Steiff, Schleich
+
+Name something you'd pack for a ski trip.
+Skis, Jacket, Gloves | Ski nose | Goggles, Helmet, Boots | Thermals, Poles, Sunscreen | Balaclava, Hand warmers | Avalanche probe, Ski wax
+
+Name something you'd pack for a business trip.
+Laptop, Suit, Charger | Business | Phone, Documents, Toothbrush | Tie, Business cards | Adapter, Iron | Lint roller, Collar stiffeners
+
+Name a reason to go to hospital.
+Broken bone, Illness, Birth | To visit | Operation, Accident, Allergy | Burns, Chest pain | Stitches, Scan | Fishhook in finger, Swallowed object
+
+Name a reason to move house.
+New job, Bigger space | Boredom of walls | Marriage, School, Divorce | Retirement, Rent rise | Noisy neighbours, Flood | Subsidence, Ghosts
+
+Name a reason to phone a friend.
+Chat, News, Advice | Game show lifeline | Birthday, Plans, Lift | Upset, Gossip | Borrow something, Boredom | Settle a bet, Accidental dial
+
+Name a reason to queue at a counter.
+Pay, Order, Return | Counting | Post a parcel, Buy tickets | Exchange money, Collect order | Prescription, Complain | Claim a bet, Lost luggage
+
+Name something you might inherit.
+Money, House, Jewellery | Eye colour | Car, Furniture, Debt | Watch, Photos, Land | Title, Business | Piano, Stamp album
+
+Name something you might find on the ground.
+Leaves, Litter, Coins | Coffee grounds | Stones, Gum, Feathers | Keys, Gloves | Conkers, Receipts | Owl pellet, Sea glass
+
+Name something you might find in your shoe.
+Foot, Stone, Sock | Your sole | Sand, Insole | Lace, Dirt, Spider | Odour eater, Coin | Blister plaster, Orthotic
+
+Name something you might find in a coat pocket.
+Keys, Tissues, Money | A hole | Receipt, Gum, Phone | Gloves, Lip balm | Dog treats, Conker | Cloakroom ticket, Old mint
+
+Name something that comes in a box.
+Cereal, Shoes, Chocolates | Boxing | Pizza, Tissues, Matches | Toys, Juice, Crayons | Ring, Cigars | Bees, Snuff
+
+Name something that comes in a bottle.
+Water, Wine, Sauce | Bottle it | Shampoo, Medicine, Beer | Perfume, Ink, Message | Genie, Ship | Tears, Sand art
+
+Name something with a strap.
+Watch, Bag, Guitar | Strapped for cash | Sandal, Helmet, Camera | Bra, Binoculars | Dress, Mask | Sporran, Snowshoe
+
+Name something with a blade.
+Knife, Razor, Scissors | Blade of grass | Sword, Saw, Skate | Blender, Fan, Oar | Scythe, Windscreen wiper | Plough, Prosthetic runner
+
+Name something you switch off at night.
+Lights, TV, Phone | Your brain | Computer, Heating | Router, Fan | Fairy lights, Radio | Fish tank light, Immersion heater
+
+Name something you might find on a desk.
+Computer, Pen, Paper | Desk | Stapler, Lamp, Mug | Sticky notes, Calendar, Photo | Paperweight, Stress ball | Blotter, Letter opener
+
+Name something you might find on a bathroom shelf.
+Toothbrush, Shampoo, Soap | Shelf | Razor, Perfume, Deodorant | Cotton buds, Floss | Nail clippers, Candle | Pumice, Styptic pencil
+
+Name something you might find by the front door.
+Shoes, Keys, Mat | The door | Coats, Umbrella, Post | Dog lead, Bags | Shoehorn, Boot scraper | Bowl of spare change, Horseshoe
+
+Name something you might find on a kitchen wall.
+Clock, Calendar | Wallflower | Shelves, Tiles, Pans | Knife rack, Chalkboard | Plate display, Barometer | Spoon rack, Bellows
+
+Name something you might find in the back of a cupboard.
+Old tins, Dust, Jars | Narnia | Fondue set, Flour, Vase | Cables, Spices | Birthday candles, Jelly mould | Fondue forks, Egg cups
+
+Name something that makes a squeaking noise.
+Mouse, Door, Shoes | Squeaky clean | Toy, Bed, Chair | Brakes, Floorboard | Polystyrene, Marker pen | Cheese curds, Guinea pig wheel
+
+Name something you'd see in a stationery shop.
+Pens, Paper, Notebooks | Moving stationary car | Envelopes, Glue, Rulers | Staplers, Diaries, Folders | Sealing wax, Washi tape | Fountain pen nibs, Treasury tags
+
+Name something you'd see at a garden centre.
+Plants, Pots, Soil | Centre of a garden | Seeds, Tools, Gnomes | Cafe, Fountains, Bird feeders | Trellis, Koi | Bonsai wire, Bulb planter
+
+Name something you'd see in a charity shop.
+Clothes, Books, Toys | Charity | DVDs, Shoes, Crockery | Board games, Jewellery | Vinyl, Wedding dress | Commemorative thimble, Bread maker
+
+Name something you'd see on a motorway.
+Cars, Lorries, Signs | Motor | Bridge, Cones, Service station | Hard shoulder, Cameras | Gantry, Emergency phone | Cat's eyes, Gritter
+
+Name something you'd see in a car park.
+Cars, Ticket machine | Park bench | Barrier, Lines, Signs | Trolley bay, CCTV | Ramp, Charger | Wheel clamp, Height bar
+
+Name something you'd see at a harbour.
+Boats, Water, Seagulls | Harbouring a grudge | Ropes, Fishermen, Lighthouse | Crane, Buoys, Nets | Bollard, Slipway | Capstan, Lobster pots
+
+Name something that makes a buzzing sound.
+Bee, Phone, Fly | Buzz Aldrin | Doorbell, Razor, Alarm | Fridge, Clippers, Mosquito | Neon sign, Kazoo | Buzz wire game, Tattoo machine
+
+Name something that can float away.
+Balloon, Boat | Your thoughts | Feather, Bubble, Leaf | Kite, Lantern | Lilo, Cloud | Dandelion fluff, Zeppelin
+
+Name something that needs batteries changing.
+Remote, Clock, Smoke alarm | Battery farm | Toy, Torch, Key fob | Doorbell, Scales | Hearing aid, Thermostat | Metal detector, Singing fish
+
+Name something you lose the lid of.
+Pen, Tupperware | Your head | Bottle, Toothpaste, Jar | Glue stick, Lipstick | Camera lens, Marker | Salt cellar stopper, Teapot
+
+Name something you'd find at the bottom of a bag.
+Crumbs, Coins, Receipts | The bottom | Pen, Keys, Hair tie | Sweet wrapper, Sand | Loose mint, Bobby pin | Old bus ticket, Acorn
+
+Name something you might do on a long car journey.
+Sleep, Listen to music, Talk | Drive | Play games, Snack, Sing | Read, Watch a film | Count cars, Knit | Spot yellow cars, Audiobook
+
+[Geography]
+Name a country with the letter B in its name.
+Brazil, Belgium | Britain | Cuba, Lebanon, Colombia | Zimbabwe, Libya, Barbados | Gambia, Botswana, Serbia | Kiribati, Djibouti, Antigua and Barbuda
+
+Name a country with the letter G in its name.
+Germany, England | Great Britain | Argentina, Greece, Portugal | Egypt, Nigeria, Bulgaria | Ghana, Hungary, Algeria | Kyrgyzstan, Luxembourg, Tonga
+
+Name a country with the letter P in its name.
+Spain, Japan, Portugal | Europe | Poland, Peru, Egypt | Panama, Nepal, Cyprus | Philippines, Singapore, Paraguay | Palau, Cape Verde, Papua New Guinea
+
+Name a country with the letter R in its name.
+France, Russia, Brazil | Rome | Argentina, Ireland, Norway | Iran, Iraq, Peru, Greece | Morocco, Jordan, Serbia | Eritrea, Suriname, Nauru
+
+Name a country with the letter E in its name.
+England, France, Germany | Europe | Sweden, Greece, Mexico | Peru, Egypt, Kenya | Venezuela, Yemen, Niger | Seychelles, Eswatini, Timor-Leste
+
+Name a country whose name starts with D.
+Denmark | Deutschland | Dominican Republic | Djibouti | Dominica | Democratic Republic of the Congo
+
+Name a country whose name starts with H.
+Hungary | Holland | Haiti | Honduras | Bosnia and Herzegovina | Hayastan
+
+Name a country whose name starts with J.
+Japan | Jersey | Jamaica | Jordan | Jan Mayen | Jumhuriyat Misr
+
+Name a country whose name starts with K.
+Kenya | Korea | Kuwait, Kazakhstan | Kosovo, Kiribati | Kyrgyzstan | Kingdom of the Netherlands
+
+Name a country whose name starts with R.
+Russia, Romania | Rome | Rwanda | Republic of Ireland | Republic of the Congo | Rhodesia
+
+Name a country whose name starts with U.
+United States, United Kingdom | Ulster | Ukraine, Uruguay | Uganda, United Arab Emirates | Uzbekistan | USSR
+
+Name a capital city that starts with D.
+Dublin, Delhi | Dubai | Damascus, Dhaka | Doha, Dakar | Dushanbe, Djibouti | Dili, Dodoma
+
+Name a capital city that starts with H.
+Havana, Helsinki | Hong Kong | Hanoi, Harare | Honiara | Hargeisa | Hamilton
+
+Name a capital city that starts with K.
+Kyiv, Kabul | Krakow | Kathmandu, Kuala Lumpur | Kingston, Kigali | Kampala, Khartoum | Kinshasa, Kingstown
+
+Name a capital city that starts with P.
+Paris, Prague | Perth | Panama City, Port-au-Prince | Pretoria, Phnom Penh | Pyongyang, Podgorica, Port Louis | Paramaribo, Praia, Palikir
+
+Name a capital city that starts with R.
+Rome, Reykjavik | Rio de Janeiro | Riga, Riyadh | Rabat | Roseau | Road Town, Ramallah
+
+Name a city in Russia.
+Moscow, Saint Petersburg | Russian River | Kazan, Sochi, Vladivostok | Volgograd, Yekaterinburg | Novosibirsk, Murmansk | Yakutsk, Norilsk
+
+Name a city in South Africa.
+Cape Town, Johannesburg | South Africa | Durban, Pretoria | Bloemfontein, Port Elizabeth | Kimberley, East London | Polokwane, Stellenbosch
+
+Name a city in Turkey.
+Istanbul, Ankara | Constantinople | Antalya, Izmir | Bursa, Adana | Konya, Bodrum | Trabzon, Gaziantep
+
+Name a city in the Netherlands.
+Amsterdam, Rotterdam | New Amsterdam | The Hague, Utrecht | Eindhoven, Delft | Groningen, Maastricht, Leiden | Zwolle, Apeldoorn
+
+Name a city in Portugal.
+Lisbon, Porto | Port | Faro, Coimbra | Braga, Sintra | Evora, Albufeira | Guimaraes, Aveiro
+
+Name a city in Sweden.
+Stockholm, Gothenburg | Swedes | Malmo, Uppsala | Lund, Vasteras | Kiruna, Umea | Visby, Ostersund
+
+Name a city in Ireland.
+Dublin, Cork | Limerick poem | Galway, Waterford | Kilkenny, Killarney | Sligo, Drogheda | Dundalk, Athlone
+
+Name a city in Scotland.
+Edinburgh, Glasgow | New Scotland | Aberdeen, Dundee | Inverness, Stirling | Perth, St Andrews | Dunfermline, Paisley
+
+Name a city in Pakistan.
+Karachi, Lahore | Islam | Islamabad, Peshawar | Rawalpindi, Faisalabad | Multan, Quetta | Sialkot, Gwadar
+
+Name a city in Nigeria.
+Lagos, Abuja | Niger | Kano, Ibadan | Port Harcourt, Benin City | Enugu, Kaduna | Calabar, Jos
+
+Name a city in Colombia.
+Bogota, Medellin | Columbus | Cartagena, Cali | Barranquilla, Santa Marta | Bucaramanga, Pereira | Leticia, Mompox
+
+Name a city in Vietnam.
+Hanoi, Ho Chi Minh City | Saigon | Da Nang, Hue | Hoi An, Nha Trang | Haiphong, Can Tho | Dalat, Vinh
+
+Name a city in Thailand.
+Bangkok, Chiang Mai | Thai Town | Phuket, Pattaya | Chiang Rai, Krabi | Ayutthaya, Hua Hin | Udon Thani, Lampang
+
+Name a city in Texas.
+Houston, Dallas, Austin | Texarkana | San Antonio, El Paso | Fort Worth, Galveston | Lubbock, Waco, Amarillo | Marfa, Nacogdoches
+
+Name a city in California.
+Los Angeles, San Francisco | Hollywood | San Diego, Sacramento | Oakland, San Jose | Fresno, Santa Barbara | Eureka, Barstow
+
+Name a city in Florida.
+Miami, Orlando | Disney World | Tampa, Jacksonville | Tallahassee, Key West | Fort Lauderdale, Naples | Ocala, Pensacola
+
+Name a US state that starts with A.
+Alaska, Alabama | America | Arizona | Arkansas | American Samoa | Aztlan
+
+Name a US state that starts with N.
+New York, Nevada | New England | New Jersey, Nebraska | New Mexico, New Hampshire | North Carolina | North Dakota
+
+Name a US state that starts with O.
+Ohio | Ontario | Oklahoma | Oregon | Orleans Territory | Oregon Country
+
+Name a US state that starts with W.
+Washington | Washington DC | Wisconsin | West Virginia | Wyoming | Westsylvania
+
+Name a US state that starts with C.
+California, Colorado | Carolina | Connecticut | North Carolina | Canal Zone | Cimarron Territory
+
+Name a country that borders Austria.
+Germany, Italy | Australia | Switzerland, Hungary | Slovenia | Slovakia, Czechia | Liechtenstein
+
+Name a country that borders Turkey.
+Greece, Syria | Cyprus | Iran, Iraq | Bulgaria | Georgia, Armenia | Azerbaijan
+
+Name a country that borders South Africa.
+Botswana, Namibia | Madagascar | Zimbabwe | Mozambique | Lesotho | Eswatini
+
+Name a country that borders Poland.
+Germany | Sweden | Czechia, Ukraine | Belarus, Slovakia | Lithuania | Russia
+
+Name a country where Arabic is an official language.
+Egypt, Saudi Arabia | Arabia | Morocco, Iraq, Jordan | Lebanon, Qatar, Tunisia | Yemen, Oman, Sudan | Chad, Comoros, Djibouti
+
+Name a country with green on its flag.
+Ireland, Brazil, Italy | Greenland | Mexico, India, Nigeria | South Africa, Pakistan, Iran | Zambia, Bangladesh, Bulgaria | Turkmenistan, Vanuatu
+
+Name a country with a blue and white flag.
+Greece, Israel | Blue Peter | Finland, Argentina | Scotland, Somalia | Guatemala, Honduras | Micronesia, El Salvador
+
+Name a country with a famous prime minister or president's residence.
+United States, United Kingdom | White House paint | France, Russia | Canada, India, Japan | Argentina, South Africa, Ireland | Iceland, Singapore
+
+Name a country where people drive on the right.
+United States, France, Germany | Right | China, Spain, Italy | Brazil, Russia, Mexico | Iceland, Sweden, Egypt | Rwanda, Eritrea
+
+Name a country in the Middle East.
+Saudi Arabia, Israel, Iran | Middle Earth | Iraq, Jordan, Lebanon, Syria | Qatar, Kuwait, Oman, Yemen | Bahrain | Palestine, Cyprus
+
+Name a country in West Africa.
+Nigeria, Ghana | Western Sahara | Senegal, Ivory Coast, Mali | Liberia, Sierra Leone, Togo | Benin, Burkina Faso, Niger | Guinea-Bissau, Cape Verde
+
+[Arts & Entertainment]
+Name a movie starring Keanu Reeves.
+The Matrix, John Wick, Speed | Toy Story 4 | Point Break, Constantine | Bill and Ted's Excellent Adventure, The Lake House | My Own Private Idaho, River's Edge | The Night Before, Youngblood
+
+Name a movie starring Robin Williams.
+Mrs. Doubtfire, Aladdin, Jumanji | Happy Feet | Good Will Hunting, Dead Poets Society | Hook, Flubber, Patch Adams | One Hour Photo, Awakenings | The Survivors, Cadillac Man
+
+Name a movie starring Adam Sandler.
+Happy Gilmore, Big Daddy | Hotel Transylvania | Grown Ups, Click, 50 First Dates | Uncut Gems, Billy Madison | Punch-Drunk Love, Spanglish | Going Overboard, Bulletproof
+
+Name a movie starring Scarlett Johansson.
+The Avengers, Lucy | Her | Lost in Translation, Black Widow | Marriage Story, Jojo Rabbit | Under the Skin, Girl with a Pearl Earring | North, Eight Legged Freaks
+
+Name a movie starring Hugh Jackman.
+The Greatest Showman, Logan, X-Men | Flushed Away | Les Miserables, The Prestige | Australia, Real Steel | Prisoners, Bad Education | Paperback Hero, Erskineville Kings
+
+Name a movie starring Anne Hathaway.
+The Devil Wears Prada, The Princess Diaries | Rio | Les Miserables, Interstellar | The Intern, Ella Enchanted | Rachel Getting Married, Colossal | Havoc, The Other Side of Heaven
+
+Name a movie starring Samuel L. Jackson.
+Pulp Fiction, The Avengers | The Incredibles | Django Unchained, Snakes on a Plane | Jackie Brown, Coach Carter | Unbreakable, The Negotiator | Eve's Bayou, The Red Violin
+
+Name a movie starring Angelina Jolie.
+Maleficent, Mr. and Mrs. Smith | Kung Fu Panda | Salt, Lara Croft: Tomb Raider | Girl Interrupted, Wanted | Changeling, Gia | Hackers, Cyborg 2
+
+Name a movie starring Morgan Freeman.
+The Shawshank Redemption, Bruce Almighty | March of the Penguins | Se7en, Million Dollar Baby | Driving Miss Daisy, Invictus | Glory, Unforgiven | Street Smart, Brubaker
+
+Name a movie from the 2010s.
+Frozen, Inception, Black Panther | The 2010 sequel 2010 | Parasite, Get Out | La La Land, Whiplash | Paddington, Moonlight | The Handmaiden, Paterson
+
+Name a movie from the 1970s.
+Star Wars, Grease, Jaws | Dazed and Confused | The Godfather, Rocky, Alien | Halloween, Superman | Taxi Driver, Chinatown | Badlands, Killer of Sheep
+
+Name a TV show from the 1980s.
+Cheers, The A-Team | Stranger Things | Knight Rider, MacGyver | Dallas, Golden Girls, ALF | Blackadder, Moonlighting | Sapphire and Steel, Automan
+
+Name a TV show with a person's name in the title.
+Hannah Montana, Frasier | Big Brother | Sherlock, Ted Lasso | Dexter, Seinfeld | Luther, Monk | Quincy M.E., Lovejoy
+
+Name a movie set in a prison.
+The Shawshank Redemption, The Green Mile | Harry Potter and the Prisoner of Azkaban | Escape from Alcatraz, Paddington 2 | Cool Hand Luke, Chicago | A Prophet, Bronson | Le Trou, Brute Force
+
+Name a movie with vampires.
+Twilight, Dracula | Sesame Street's Count | Interview with the Vampire, Blade | Hotel Transylvania, Sinners, The Lost Boys | Let the Right One In, Nosferatu | Ganja and Hess, Vampyr
+
+Name a movie about time travel.
+Back to the Future, Tenet | Groundhog Day | The Terminator, Looper | About Time, 12 Monkeys | Time Bandits, Primer | La Jetee, Timecrimes
+
+Name a movie about boxing.
+Rocky, Creed | Boxing Day | Million Dollar Baby, Raging Bull | Southpaw, Cinderella Man | The Fighter, Ali | Fat City, The Set-Up
+
+Name a movie with a horse.
+War Horse, Black Beauty | The Godfather | Spirit, Seabiscuit | Hidalgo, The Horse Whisperer | Secretariat, The Black Stallion | Phar Lap, The Turin Horse
+
+Name a movie set in the snow.
+Frozen, The Revenant | Snow White | Fargo, The Thing | The Shining, Cool Runnings | The Hateful Eight, Snowpiercer | Wind River, The Great Silence
+
+Name a song by Beyonce.
+Halo, Single Ladies, Crazy in Love | Say My Name | Irreplaceable, Formation | If I Were a Boy, Texas Hold 'Em | XO, Sorry | Schoolin' Life, Superpower
+
+Name a song by the Bee Gees.
+Stayin' Alive | Grease | Night Fever, How Deep Is Your Love | Tragedy, Jive Talkin' | Massachusetts, To Love Somebody | Odessa, Holiday
+
+Name a song by Fleetwood Mac.
+Dreams, The Chain | Fleet Street | Go Your Own Way, Everywhere | Landslide, Rhiannon | Little Lies, Albatross | Hypnotized, Oh Well
+
+Name a song by David Bowie.
+Heroes, Space Oddity | Under Pressure | Starman, Life on Mars | Let's Dance, Changes | Ashes to Ashes, Sound and Vision | The Laughing Gnome, Warszawa
+
+Name a song by Bruno Mars.
+Uptown Funk, Just the Way You Are | Mars | Grenade, 24K Magic | Locked Out of Heaven, Treasure | Leave the Door Open, Marry You | Runaway Baby, Talking to the Moon
+
+Name a song by Katy Perry.
+Roar, Firework | Perry Mason | Teenage Dream, California Gurls | Hot n Cold, Dark Horse | E.T., Unconditionally | Ur So Gay, Harleys in Hawaii
+
+Name a character from Stranger Things.
+Eleven, Mike, Dustin | Netflix | Will, Lucas, Hopper, Max | Steve, Nancy, Joyce, Eddie | Robin, Vecna, Barb | Mr. Clarke, Argyle
+
+Name a character from Game of Thrones.
+Jon Snow, Daenerys, Tyrion | George R.R. Martin | Arya, Cersei, Sansa | Jaime, Ned Stark, Hodor | Brienne, Varys, Tormund | Dolorous Edd, Septa Mordane
+
+Name a character from Breaking Bad.
+Walter White, Jesse Pinkman | Heisenberg's uncertainty | Saul, Skyler, Hank | Gus Fring, Mike, Marie | Tuco, Todd, Lydia | Badger, Huell
+
+Name a character from Winnie the Pooh.
+Pooh, Tigger, Piglet | A.A. Milne | Eeyore, Christopher Robin | Rabbit, Owl, Kanga, Roo | Gopher, Lumpy | Alexander Beetle, Small
+
+Name a character from Peanuts.
+Snoopy, Charlie Brown | Nuts | Lucy, Linus, Woodstock | Sally, Schroeder, Peppermint Patty | Marcie, Pig-Pen, Franklin | Spike, Violet
+
+Name a character from Tom and Jerry or Looney Tunes.
+Bugs Bunny, Tom, Jerry | Mel Blanc | Daffy, Tweety, Porky | Road Runner, Taz, Sylvester | Foghorn Leghorn, Marvin | Gossamer, Witch Hazel
+
+Name a movie starring Harrison Ford.
+Indiana Jones, Star Wars, Blade Runner | Apocalypse Now | The Fugitive, Air Force One | Witness, Patriot Games | The Mosquito Coast, Frantic | Heroes, Force 10 from Navarone
+
+Name a movie starring Natalie Portman.
+Black Swan, Star Wars | Thor | Leon, V for Vendetta | Jackie, Closer | Annihilation, Garden State | Vox Lux, Goya's Ghosts
+
+Name a movie starring Cameron Diaz.
+The Mask, Charlie's Angels | Shrek | There's Something About Mary, The Holiday | Bad Teacher, Gangs of New York | Being John Malkovich, Vanilla Sky | Feeling Minnesota, The Box
+
+Name a movie starring Matt Damon.
+The Bourne Identity, The Martian | Team America | Good Will Hunting, Ocean's Eleven | The Departed, Interstellar | Rounders, Dogma | Gerry, Promised Land
+
+Name a movie directed by Chris Columbus.
+Home Alone | 1492: Conquest of Paradise | Harry Potter and the Philosopher's Stone, Mrs. Doubtfire | Stepmom, Percy Jackson | Adventures in Babysitting, Rent | Heartbreak Hotel, Pixels
+
+Name a movie directed by Quentin Tarantino.
+Pulp Fiction, Django Unchained | Quentin | Kill Bill, Inglourious Basterds | Reservoir Dogs, Once Upon a Time in Hollywood | Jackie Brown, Death Proof | Four Rooms, My Best Friend's Birthday
+
+Name a movie directed by James Cameron.
+Titanic, Avatar | Cameron Diaz | Aliens, The Terminator | Terminator 2, True Lies | The Abyss | Piranha II, Ghosts of the Abyss
+
+Name a movie with a wizard in it.
+Harry Potter, The Lord of the Rings | Wizard of Menlo Park | The Wizard of Oz, Fantasia | The Sword in the Stone, Doctor Strange | Willow, Excalibur | Dragonslayer, Krull
+
+Name a movie with a pirate in it.
+Pirates of the Caribbean | Movie piracy | Hook, Peter Pan | Treasure Island, Muppet Treasure Island | The Princess Bride, The Goonies | Cutthroat Island, The Crimson Pirate
+
+Name a movie with a dinosaur-sized monster.
+Godzilla, King Kong | Jurassic Park | Pacific Rim, Cloverfield | The Host, Rampage | Colossal, Shin Godzilla | Gorgo, Q
+
+Name a movie with a train robbery or a hijacking.
+Die Hard 2, Speed | Highway robbery | Captain Phillips, Air Force One | Con Air, The Great Train Robbery | The Taking of Pelham 123, Unstoppable | Silver Streak, Kontroll
+
+[Food & Drink]
+Name a food from Vietnam.
+Pho, Spring rolls | Vietnamese coffee | Banh mi, Bun cha | Banh xeo, Goi cuon | Cao lau, Com tam | Banh cuon, Cha ca
+
+Name a food from Brazil.
+Feijoada, Brigadeiro | Brazil nut | Pao de queijo, Acai bowl | Coxinha, Farofa | Moqueca, Picanha | Acaraje, Tacaca
+
+Name a food from Morocco.
+Tagine, Couscous | Moroccan leather | Harira, Pastilla | Merguez, Zaalouk | Msemen, Chebakia | Tanjia, Rfissa
+
+Name a food from the Caribbean.
+Jerk chicken, Rice and peas | Rum | Ackee and saltfish, Plantain | Curry goat, Roti, Patties | Callaloo, Festival | Doubles, Mofongo
+
+Name a food from Poland.
+Pierogi, Kielbasa | Polish | Bigos, Paczki | Zurek, Golabki | Zapiekanka, Oscypek | Flaki, Kopytka
+
+Name a food from Australia or New Zealand.
+Meat pie, Vegemite | Kangaroo | Lamington, Pavlova | Anzac biscuit, Fairy bread | Sausage sizzle, Hangi | Dim sim, Lolly cake
+
+Name a food from Indonesia.
+Satay, Nasi goreng | Java coffee | Rendang, Gado-gado | Mie goreng, Tempeh | Bakso, Martabak | Rawon, Pempek
+
+Name a food from Ethiopia or West Africa.
+Injera, Jollof rice | Africa | Fufu, Egusi soup | Doro wat, Suya | Kitfo, Waakye | Shiro, Kelewele
+
+Name a dish made with chicken.
+Chicken curry, Nuggets, Roast chicken | Chicken feed | Chicken soup, Wings | Kiev, Fajitas, Katsu | Coq au vin, Jerk chicken | Larb gai, Circassian chicken
+
+Name a dish made with beef.
+Burger, Steak, Meatballs | Beef with someone | Stew, Lasagne, Chilli | Wellington, Stroganoff | Bulgogi, Carpaccio | Rendang, Pastrami
+
+Name a dish made with pork.
+Bacon, Sausages, Ham | Porky pie | Pulled pork, Ribs | Carnitas, Schnitzel | Tonkatsu, Porchetta | Vindaloo, Scrapple
+
+Name a dish made with tomatoes.
+Ketchup, Tomato soup, Salsa | Tomato tomahto | Pasta sauce, Bruschetta | Gazpacho, Shakshuka | Caprese, Panzanella | Pa amb tomaquet, Matbucha
+
+Name a dish made with bananas.
+Banana bread, Banana split | Banana republic | Smoothie, Pancakes | Banoffee pie, Fritters | Bananas Foster, Matoke | Kluai buat chi, Banana ketchup
+
+Name a dish made with coconut.
+Curry, Macaroons | Coconut shy | Pina colada, Coconut rice | Laksa, Bounty bar | Pol sambol, Tom kha | Palusami, Quindim
+
+Name a dish made with mushrooms.
+Mushroom soup, Risotto | Mushroom cloud | Stroganoff, Stuffed mushrooms | Duxelles, Pate | Julienne, Wild mushroom tart | Fungi chowder, Tinola
+
+Name a dish made with fish.
+Fish and chips, Fish fingers | Fishy | Sushi, Fish pie, Ceviche | Kedgeree, Fishcakes | Bouillabaisse, Gefilte fish | Lutefisk, Amok
+
+Name a food that's white.
+Rice, Milk, Bread | White elephant | Cauliflower, Mozzarella, Sugar | Coconut, Parsnip, Tofu | Meringue, Blancmange | Daikon, Lard
+
+Name a food that's brown.
+Chocolate, Bread, Coffee beans | Brownie guide | Potato skin, Gravy, Nuts | Mushroom, Lentils | Date, Tamarind | Brunost, Morel
+
+Name a food that starts with the letter A.
+Apple, Avocado | A la carte | Apricot, Almond, Asparagus | Artichoke, Anchovy | Arancini, Aioli | Ackee, Amaretti
+
+Name a food that starts with the letter B.
+Banana, Bread, Burger | Buffet | Bacon, Broccoli, Butter | Bagel, Brownie, Burrito | Biryani, Blini | Bottarga, Bannock
+
+Name a food that starts with the letter P.
+Pizza, Pasta, Potato | Pantry | Pancake, Pear, Peas | Pineapple, Pie, Prawn | Paella, Pierogi | Pemmican, Persimmon
+
+Name a food that starts with the letter S.
+Sausage, Soup, Sushi | Supper | Sandwich, Strawberry, Salad | Scone, Spinach, Steak | Samosa, Satsuma | Salsify, Syllabub
+
+Name a drink that starts with the letter C.
+Coffee, Coke, Cider | Cup | Cappuccino, Champagne, Cocoa | Chai, Cocktail, Cordial | Cortado, Campari | Chicha, Calvados
+
+Name a food that's best eaten hot.
+Soup, Pizza, Fries | Hot potato | Roast, Curry, Porridge | Toast, Ramen, Pie | Fondue, Souffle | Raclette, Xiaolongbao
+
+Name a food you might make at home from flour.
+Bread, Cake, Pancakes | Flower arrangement | Pasta, Cookies, Pastry | Pizza base, Gravy, Scones | Dumplings, Crumpets | Spatzle, Play dough
+
+Name a food or drink linked with Halloween.
+Pumpkin pie, Candy corn | Trick | Toffee apple, Sweets | Pumpkin spice latte, Cider | Soul cake, Barmbrack | Colcannon, Fave dei morti
+
+Name a food or drink linked with Easter.
+Chocolate egg, Hot cross bun | Easter Bunny | Lamb, Simnel cake | Creme egg, Jelly beans | Colomba, Kulich | Mazurek, Capirotada
+
+Name a food that's orange.
+Carrot, Orange, Pumpkin | Orange chicken | Cheddar, Sweet potato, Mango | Apricot, Cheese puffs | Persimmon, Salmon roe | Mimolette, Kumquat
+
+Name a food you'd eat at a fairground.
+Candyfloss, Hot dog | Fair | Toffee apple, Doughnuts, Popcorn | Burger, Churros | Corn dog, Fudge | Brandy snaps, Hog roast
+
+Name a food you eat from a bowl.
+Cereal, Soup, Rice | Bowling | Ramen, Porridge, Salad | Poke, Stew, Ice cream | Congee, Acai | Laksa, Muesli
+
+Name a dessert served cold.
+Ice cream, Cheesecake | Just deserts | Trifle, Jelly, Mousse | Panna cotta, Sorbet | Semifreddo, Halo-halo | Kulfi, Parfait glace
+
+Name a food you might find at a buffet.
+Sandwiches, Sausage rolls | Buffet the vampire slayer | Salad, Chicken wings, Quiche | Vol-au-vents, Samosas | Coronation chicken, Devilled eggs | Cheese hedgehog, Aspic
+
+Name a food that's usually eaten raw in Japan.
+Salmon, Tuna | Raw talent | Scallop, Shrimp | Sea urchin, Egg | Octopus, Horse meat | Shirako, Fugu
+
+Name a food that goes well with cheese.
+Crackers, Wine, Bread | Chalk | Grapes, Ham, Apple | Chutney, Pickle | Honey, Quince | Fruitcake, Membrillo
+
+Name a food you might cook for breakfast at a weekend.
+Pancakes, Bacon, Eggs | Weekend | Waffles, French toast | Full English, Omelette | Kippers, Shakshuka | Kedgeree, Drop scones
+
+Name a food that comes in a packet.
+Crisps, Biscuits | Pay packet | Pasta, Noodles, Sweets | Soup mix, Rice | Jerky, Seaweed | Pork scratchings, Space ice cream
+
+[Sports & Games]
+Name a famous cricketer.
+Sachin Tendulkar, Shane Warne | Jiminy Cricket | Virat Kohli, Ben Stokes, Ian Botham | Don Bradman, Brian Lara, MS Dhoni | Wasim Akram, Ellyse Perry | W.G. Grace, Sydney Barnes
+
+Name a famous baseball player.
+Babe Ruth, Shohei Ohtani | Casey at the Bat | Jackie Robinson, Derek Jeter, Aaron Judge | Mickey Mantle, Hank Aaron | Ted Williams, Ichiro Suzuki | Cy Young, Satchel Paige
+
+Name a famous American football player.
+Tom Brady, Patrick Mahomes | David Beckham | Peyton Manning, Travis Kelce | Joe Montana, Jerry Rice, O.J. Simpson | Walter Payton, Jim Brown | Sammy Baugh, Night Train Lane
+
+Name a famous figure skater.
+Tonya Harding, Nancy Kerrigan | Elsa | Torvill and Dean, Michelle Kwan | Yuzuru Hanyu, Ilia Malinin | Katarina Witt, Scott Hamilton | Sonja Henie, Ulrich Salchow
+
+Name a famous football manager.
+Alex Ferguson, Pep Guardiola | Ted Lasso | Jose Mourinho, Jurgen Klopp | Arsene Wenger, Carlo Ancelotti | Brian Clough, Johan Cruyff | Valeriy Lobanovskyi, Herbert Chapman
+
+Name a team in the NHL.
+Maple Leafs, Canadiens, Rangers | Mighty Ducks | Bruins, Blackhawks, Penguins | Oilers, Red Wings, Kraken | Sabres, Predators, Senators | Blue Jackets, Mammoth
+
+Name a team in La Liga.
+Real Madrid, Barcelona | Ligue 1 | Atletico Madrid, Sevilla, Valencia | Villarreal, Athletic Bilbao, Real Betis | Real Sociedad, Celta Vigo, Getafe | Alaves, Rayo Vallecano
+
+Name a team in Serie A.
+Juventus, AC Milan, Inter Milan | Serie B | Napoli, Roma | Lazio, Fiorentina, Atalanta | Torino, Bologna, Como | Udinese, Lecce
+
+Name a team in the Bundesliga.
+Bayern Munich, Borussia Dortmund | Austrian Bundesliga | Bayer Leverkusen, RB Leipzig | Eintracht Frankfurt, Stuttgart | Freiburg, Werder Bremen, Mainz | Augsburg, Hoffenheim
+
+Name a game in the Legend of Zelda series.
+Breath of the Wild, Ocarina of Time | Zelda Williams | Tears of the Kingdom, The Wind Waker | Majora's Mask, A Link to the Past | Twilight Princess, Skyward Sword, Echoes of Wisdom | The Minish Cap, Spirit Tracks
+
+Name a game in the Pokemon series.
+Pokemon Red, Pokemon Go | Digimon | Sword and Shield, Scarlet and Violet | Gold and Silver, Legends: Arceus, Snap | Emerald, Diamond and Pearl, Stadium | Colosseum, Pokemon Ranger
+
+Name a game in the Call of Duty series.
+Modern Warfare, Black Ops | Jury duty | Warzone, Modern Warfare 2, Black Ops 6 | World at War, Advanced Warfare | Ghosts, Infinite Warfare, WWII | Finest Hour, Roads to Victory
+
+Name a sport that starts with the letter B.
+Basketball, Baseball, Boxing | Bridge | Badminton, Bowling | Billiards, Bobsleigh, BMX | Biathlon, Bowls | Buzkashi, Bandy
+
+Name a sport that starts with the letter S.
+Soccer, Swimming, Skiing | Sleeping | Surfing, Snooker, Skateboarding | Squash, Sailing, Softball | Shooting, Sumo | Shinty, Sepak takraw
+
+Name a sport that starts with the letter H.
+Hockey, Horse racing | Hide and seek | Handball, Hurling, High jump | Heptathlon, Hang gliding | Hammer throw, Harness racing | Haggis hurling, Horseball
+
+Name a sport that starts with the letter F.
+Football, Fencing | Fighting | Figure skating, Formula 1, Fishing | Futsal, Freestyle skiing | Floorball, Field hockey | Footgolf, Fives
+
+Name a sport with a ball smaller than a fist.
+Golf, Table tennis, Tennis | Marbles | Squash, Snooker, Pool | Hockey, Cricket, Baseball | Lacrosse, Padel | Jai alai, Fives
+
+Name a sport that's usually played on a court.
+Tennis, Basketball | Royal court | Badminton, Volleyball, Squash | Netball, Pickleball, Padel | Racquetball, Korfball | Real tennis, Pelota
+
+Name a sport that uses a board.
+Surfing, Skateboarding, Chess | Board meeting | Snowboarding, Darts | Paddleboarding, Wakeboarding, Diving | Kiteboarding, Shuffleboard | Shove ha'penny, Skimboarding
+
+Name a field event in athletics.
+High jump, Long jump, Javelin | Field hockey | Shot put, Discus, Pole vault | Hammer throw, Triple jump | Weight throw | Standing long jump, Softball throw
+
+Name a thing you might find in a sports bag.
+Trainers, Towel, Water bottle | Bag | Shorts, Deodorant, Shirt | Shin pads, Goggles, Racket | Tape, Protein bar | Chalk, Resistance band
+
+Name a sports award or trophy.
+World Cup, Ballon d'Or | Participation medal | Super Bowl trophy, Stanley Cup, Ashes urn | Golden Boot, Claret Jug, Green Jacket | America's Cup, Davis Cup | Calcutta Cup, Borg-Warner Trophy
+
+Name a thing you'd do in a video game.
+Jump, Shoot, Run | Lose | Save, Collect coins, Level up | Craft, Trade, Upgrade | Fast travel, Speedrun | Clip through walls, Fish
+
+Name a sport where players wear padding.
+American football, Ice hockey | Padding out an essay | Cricket, Boxing | Lacrosse, Fencing | Taekwondo, Kendo | Sledge hockey, Chase boxing pads
+
+Name a sport where you might get very muddy.
+Rugby, Football | Mudslinging | Motocross, Cross country | Obstacle racing, Gaelic football | Cyclocross, Tough Mudder | Swamp football, Bog snorkelling
+
+Name a sport that needs a lot of strength.
+Weightlifting, Wrestling | Strength of character | Rugby, Shot put, Boxing | Rowing, Climbing | Strongman, Tug of war | Caber toss, Stone lifting
+
+Name a sport that needs a lot of balance.
+Gymnastics, Surfing, Skating | Bank balance | Skateboarding, Skiing | Slacklining, Snowboarding | Equestrian vaulting, Paddleboarding | Log rolling, Tightrope walking
+
+Name a sport that takes place on a mountain.
+Skiing, Climbing, Hiking | Sporting a mountain | Snowboarding, Mountain biking | Trail running, Paragliding | Ice climbing, Ski jumping | Skyrunning, Speed riding
+
+Name something you might see at a horse race.
+Horses, Jockeys, Hats | Horseplay | Bookies, Finish line, Track | Starting stalls, Binoculars | Paddock, Silks, Winner's enclosure | Tic-tac signals, Furlong pole
+
+Name something you might see at a tennis match.
+Racket, Ball, Net | Tennis elbow | Umpire, Ball kids, Crowd | Scoreboard, Towels | Challenge screen, Line judges | Net cord, Umbrella holder
+
+Name a card game often played with friends at home.
+Uno, Poker | Christmas card | Rummy, Snap, Blackjack | Cheat, Go Fish, President | Cribbage, Hearts | Palace, Nertz
+
+Name a thing you'd shout when playing a game.
+Goal, Yes, Bingo | Shout | Checkmate, Uno, Snap | House, Fore, Yahtzee | Jenga, Sorry, Tag | Kabaddi, Gin
+
+Name a sport people play in the summer.
+Cricket, Tennis, Swimming | Sunbathing | Rounders, Golf, Volleyball | Surfing, Sailing | Bowls, Croquet | Stoolball, Water skiing
+
+[Science & Math]
+Name a part of your body that starts with B.
+Brain, Back, Bum | Body | Bone, Blood, Belly | Bladder, Bicep | Buttock, Brow | Bronchus, Bile duct
+
+Name a part of your body that starts with L.
+Leg, Lip, Lung | Life line | Liver, Little finger | Larynx, Lymph node | Ligament, Lens | Lobule, Lumbar vertebra
+
+Name a part of your body that starts with N.
+Nose, Neck, Nail | Noggin | Navel, Nostril, Nerve | Nipple, Nape | Nasal septum | Nephron, Navicular
+
+Name a part of your body that starts with A.
+Arm, Ankle | Achilles heel | Abdomen, Armpit, Artery | Appendix, Adam's apple | Aorta, Areola | Alveolus, Atlas
+
+Name a part of your body that starts with K.
+Knee, Kidney | Kneesies | Knuckle | Kneecap | Keratin | Kupffer cell
+
+Name a part of your body that starts with P.
+Palm, Pinky | Pins and needles | Pelvis, Pupil | Pancreas, Prostate | Patella, Pharynx | Philtrum, Perineum
+
+Name an element that starts with C.
+Carbon, Calcium, Copper | Clean | Chlorine, Cobalt | Chromium, Caesium | Cadmium, Curium | Californium, Copernicium
+
+Name an element that starts with B.
+Boron | Brass | Bromine, Barium | Beryllium, Bismuth | Berkelium | Bohrium
+
+Name an element that starts with A.
+Aluminium, Argon | Air | Arsenic, Americium | Antimony | Actinium | Astatine
+
+Name an element that starts with P.
+Potassium, Platinum, Phosphorus | Pewter | Plutonium | Palladium, Polonium | Protactinium | Praseodymium, Promethium
+
+Name an element that starts with N.
+Nitrogen, Neon, Nickel | Nylon | Neptunium | Niobium | Nobelium | Neodymium, Nihonium
+
+Name an element that starts with T.
+Tin, Titanium | Teflon | Tungsten | Thorium, Tellurium | Thallium, Technetium | Terbium, Tennessine
+
+Name something you might study in physics class.
+Gravity, Energy, Forces | Physical education | Light, Electricity, Motion | Waves, Magnetism | Thermodynamics, Optics | Quarks, Entropy
+
+Name something you might study in chemistry class.
+Elements, Reactions | Chemistry between people | Periodic table, Acids, Atoms | Bonds, Moles | Titration, Electrolysis | Chirality, Stoichiometry
+
+Name something that's measured in kilograms or pounds.
+Weight, Food, People | Money | Luggage, Babies, Mass | Dumbbells, Cargo | Dog, Coal | Newborn lambs, Caught carp
+
+Name something that's measured in litres or pints.
+Milk, Beer, Petrol | A pint-sized person | Water, Juice, Blood | Paint, Fish tank, Fridge capacity | Engine size, Rucksack | Lung capacity, Compost
+
+Name something found in space.
+Stars, Planets, Moons | Nothing | Black hole, Asteroid, Comet | Galaxy, Nebula, Satellite | Quasar, Pulsar | Magnetar, Rogue planet
+
+Name a scientific process that ends in "-ation".
+Evaporation, Condensation | Vacation | Filtration, Precipitation, Respiration | Distillation, Oxidation | Fermentation, Germination | Nucleation, Saponification
+
+Name a thing you'd find in a first aid kit.
+Plasters, Bandage | Help | Scissors, Wipes, Gloves | Tweezers, Antiseptic, Tape | Safety pins, Sling | Eye wash, Foil blanket
+
+Name a machine that helps people.
+Washing machine, Car, Computer | Time machine | Dishwasher, Wheelchair, Tractor | Crane, Lift, Vacuum | Dialysis machine, Loom | Iron lung, Seed drill
+
+Name a thing you'd find on a periodic table.
+Element, Symbol, Number | Table | Hydrogen, Gold, Iron | Group, Period, Atomic mass | Noble gases, Halogens | Lanthanides, Metalloids
+
+[Animals & Nature]
+Name an animal that starts with the letter A.
+Ant, Alligator | Animal | Ape, Antelope | Anteater, Armadillo, Alpaca | Axolotl, Albatross | Aye-aye, Addax
+
+Name an animal that starts with the letter E.
+Elephant, Eagle | Easter Bunny | Eel, Emu | Elk, Echidna | Egret, Ermine | Eland, Earwig
+
+Name an animal that starts with the letter F.
+Fox, Frog, Fish | Fur baby | Flamingo, Ferret | Falcon, Firefly | Fennec fox, Finch | Fossa, Frigatebird
+
+Name an animal that starts with the letter K.
+Kangaroo, Koala | King of the jungle | Kiwi, Kingfisher | Komodo dragon, Krill | Kookaburra, Kite | Kinkajou, Kudu
+
+Name an animal that starts with the letter L.
+Lion, Leopard | Loan shark | Llama, Lizard, Lobster | Lemur, Lynx | Ladybird, Leech | Loris, Limpet
+
+Name an animal that starts with the letter R.
+Rabbit, Rat, Rhino | Road hog | Raccoon, Raven, Reindeer | Robin, Rattlesnake | Ram, Roadrunner | Remora, Ratel
+
+Name an animal that starts with the letter T.
+Tiger, Turtle | Teddy bear | Toad, Turkey, Toucan | Tortoise, Tapir | Tarantula, Termite | Tenrec, Tuatara
+
+Name an animal that starts with the letter W.
+Wolf, Whale | Werewolf | Walrus, Wombat, Worm | Wasp, Warthog, Weasel | Woodpecker, Wallaby | Weevil, Wrasse
+
+Name an animal found in Asia.
+Panda, Tiger, Elephant | Asian fusion | Orangutan, Komodo dragon, Camel | Snow leopard, Red panda | Gibbon, Tapir | Saola, Proboscis monkey
+
+Name an animal found in North America.
+Bear, Deer, Raccoon | Bald eagle statue | Bison, Moose, Coyote | Beaver, Skunk, Rattlesnake | Cougar, Armadillo | Pronghorn, Hellbender
+
+Name an animal found in Antarctica or its seas.
+Penguin, Seal, Whale | Polar bear | Orca, Albatross, Krill | Leopard seal, Skua | Weddell seal, Petrel | Icefish, Wingless midge
+
+Name an animal that's a baby's favourite toy.
+Teddy bear, Rabbit | Baby shark | Elephant, Giraffe, Duck | Dog, Monkey, Lamb | Lion, Owl | Sloth, Hippo
+
+Name an animal that lives in a tree.
+Monkey, Squirrel, Bird | Family tree | Koala, Sloth, Owl | Tree frog, Leopard, Woodpecker | Orangutan, Kinkajou | Tree kangaroo, Potto
+
+Name an animal with a famous cartoon version.
+Mouse, Duck, Dog | Human | Cat, Rabbit, Bear | Lion, Pig, Elephant | Woodpecker, Coyote | Armadillo, Aardvark
+
+Name an animal that lays its eggs in water.
+Frog, Fish | Easter egg | Toad, Newt, Salmon | Mosquito, Dragonfly, Crab | Salamander, Octopus | Caddisfly, Hellbender
+
+[Books & Language]
+Name a way to say "sorry" in any language.
+Sorry, Perdon | My bad | Lo siento, Desole, Pardon | Entschuldigung, Scusa | Gomen, Duibuqi, Desculpa | Fyrirgefdu, Pole
+
+Name a way to say "cheers" in any language.
+Cheers, Salud | Bottoms up | Sante, Prost, Salute | Kanpai, Ganbei, Skal | Na zdrowie, Slainte, Saude | Geonbae, Egeszsegedre
+
+Name a way to say "mother" in any language.
+Mum, Mama | Motherboard | Madre, Mere, Mutter | Mae, Ammi, Haha | Matka, Moeder, Ana | Mamae, Eomma
+
+Name a way to say "father" in any language.
+Dad, Papa | Father Christmas | Padre, Pere, Vater | Baba, Abba, Pai | Otosan, Ojciec, Vader | Appa, Pabbi
+
+Name a way to say "cat" in any language.
+Cat, Gato | Catapult | Chat, Katze, Gatto | Neko, Mao, Billi | Kot, Koshka, Kedi | Paka, Kottur
+
+Name a way to say "dog" in any language.
+Dog, Perro | Hot dog | Chien, Hund, Cane | Inu, Gou, Kutta | Pies, Sobaka, Kopek | Mbwa, Cachorro
+
+Name a word that rhymes with "tree".
+Bee, Sea, Knee | Three | Me, Free, Key | Tea, Flea, Agree | Degree, Chimpanzee | Jubilee, Filigree
+
+Name a word that rhymes with "blue".
+Shoe, Glue, True | Blew | You, Two, New | Flew, Zoo, Crew | Canoe, Bamboo | Shampoo, Kangaroo
+
+Name a word that rhymes with "moon".
+Spoon, June, Soon | Moan | Tune, Noon, Balloon | Dune, Prune, Raccoon | Cartoon, Monsoon | Harpoon, Bassoon
+
+Name a word with three syllables.
+Banana, Elephant | Syllable | Computer, Tomato, Holiday | Umbrella, Beautiful | Butterfly, Potato | Magazine, Telescope
+
+Name a word that means "big" but starts with G.
+Giant, Great | Grand | Gigantic, Gargantuan | Ginormous | Goliath | Galumphing
+
+Name a way to say "good luck" in any language.
+Good luck, Buena suerte | Break a leg | Bonne chance, Viel Gluck | Buona fortuna, Boa sorte | Ganbatte, Powodzenia | Gangi ther vel, Toi toi toi
+
+Name a word that means "small".
+Little, Tiny, Mini | Small | Petite, Wee, Teeny | Minute, Compact, Micro | Diminutive, Minuscule | Lilliputian, Exiguous
+
+Name a word that means "fast".
+Quick, Rapid, Speedy | Fasting | Swift, Brisk, Fleet | Nippy, Hasty, Express | Expeditious, Breakneck | Celeritous, Tantivy
+
+Name a word you might use to describe the weather.
+Sunny, Rainy, Cold | Weathered | Windy, Cloudy, Warm | Humid, Foggy, Icy | Drizzly, Muggy, Balmy | Blustery, Dreich
+
+[History & Mythology]
+Name a person from history whose name starts with B.
+Beethoven, Buddha | Batman | Boudica, Brunel | Bach, Lord Byron, Bismarck | Simon Bolivar, Anne Boleyn | Babur, Bede
+
+Name a person from history whose name starts with D.
+Darwin, Diana | Dracula | Da Vinci, Dickens | Descartes, Francis Drake | Douglass, Dante | Darius, Diogenes
+
+Name a person from history whose name starts with G.
+Gandhi, Galileo | God | Genghis Khan, Gutenberg | Goethe, Garibaldi | Geronimo, Guy Fawkes | Gilgamesh, Grace O'Malley
+
+Name a person from history whose name starts with J.
+Julius Caesar, Joan of Arc | Jesus | Jane Austen, Jefferson | James Watt, Jenner | Justinian, Josephine | Jadwiga, Jahangir
+
+Name a person from history whose name starts with L.
+Lincoln, Leonardo da Vinci | Lassie | Louis XIV, Lenin | Louis Pasteur, Livingstone | Lafayette, Ada Lovelace | Leif Erikson, Liliuokalani
+
+Name a person from history whose name starts with S.
+Shakespeare, Socrates | Superman | Stalin, Spartacus | Susan B. Anthony, Shackleton | Saladin, Sitting Bull | Sappho, Suleiman
+
+Name a person from history whose name starts with T.
+Tesla, Tutankhamun | Tarzan | Teresa, Mark Twain | Turing | Thatcher, Tolstoy | Tamerlane, Thucydides
+
+Name a person from history whose name starts with V.
+Van Gogh, Queen Victoria | Voldemort | Voltaire, Vivaldi | Vasco da Gama, Vlad the Impaler | Virgil, Vermeer | Vercingetorix, Vesalius
+
+Name a god or goddess from Hinduism.
+Shiva, Vishnu, Ganesha | Avatar | Brahma, Krishna, Lakshmi | Kali, Hanuman, Durga | Saraswati, Parvati, Rama | Kartikeya, Ayyappan
